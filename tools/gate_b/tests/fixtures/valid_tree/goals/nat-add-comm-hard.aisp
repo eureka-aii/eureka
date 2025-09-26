@@ -1,0 +1,19 @@
+𝔸5.1.goal.nat-add-comm-hard@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜nat-add-comm-hard
+  phase≜prove
+  status≜blocked
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/nat-add-comm.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/nat-add-comm-hard.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

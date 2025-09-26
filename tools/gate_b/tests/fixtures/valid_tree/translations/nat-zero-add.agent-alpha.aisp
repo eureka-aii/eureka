@@ -1,0 +1,9 @@
+𝔸5.1.tr.nat-zero-add.agent-alpha@2026-06-10
+γ≔eureka.translation
+⟦Ω:Tr⟧{goal≜nat-zero-add; agent≜agent-alpha}
+⟦Σ:Stmt⟧{
+  stmt≜∀n∈ℕ:0+n≡n
+}
+⟦Γ:Provenance⟧{src≜backlog/nat-zero-add.md; independent≜⊤}
+⟦Λ:Norm⟧{norm≜tools/fidelity}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

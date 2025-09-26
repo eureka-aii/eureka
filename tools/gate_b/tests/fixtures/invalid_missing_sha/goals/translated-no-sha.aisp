@@ -1,0 +1,19 @@
+𝔸5.1.goal.translated-no-sha@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜translated-no-sha
+  phase≜translate
+  status≜translated
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/translated-no-sha.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜∅
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
