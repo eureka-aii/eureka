@@ -1,0 +1,19 @@
+𝔸5.1.goal.nat-zero-lt-succ@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜nat-zero-lt-succ
+  phase≜translate
+  status≜open
+  difficulty≜0
+}
+⟦Σ:Source⟧{
+  src≜backlog/nat-zero-lt-succ.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜∅
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
