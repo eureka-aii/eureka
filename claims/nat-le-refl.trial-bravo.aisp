@@ -1,0 +1,7 @@
+𝔸5.1.claim.nat-le-refl.trial-bravo@2026-06-10
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜nat-le-refl; agent≜trial-bravo}
+⟦Σ:Times⟧{ts≜2026-06-10T03:07:09Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
