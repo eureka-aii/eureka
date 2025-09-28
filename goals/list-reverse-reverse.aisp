@@ -1,0 +1,19 @@
+𝔸5.1.goal.list-reverse-reverse@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜list-reverse-reverse
+  phase≜prove
+  status≜open
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/list-reverse-reverse.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/list-reverse-reverse.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

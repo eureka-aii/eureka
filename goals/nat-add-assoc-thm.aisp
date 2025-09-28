@@ -1,0 +1,19 @@
+𝔸5.1.goal.nat-add-assoc-thm@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜nat-add-assoc-thm
+  phase≜prove
+  status≜open
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/nat-add-assoc-thm.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/nat-add-assoc-thm.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

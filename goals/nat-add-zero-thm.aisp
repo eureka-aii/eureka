@@ -1,0 +1,19 @@
+𝔸5.1.goal.nat-add-zero-thm@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜nat-add-zero-thm
+  phase≜prove
+  status≜open
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/nat-add-zero-thm.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/nat-add-zero-thm.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
