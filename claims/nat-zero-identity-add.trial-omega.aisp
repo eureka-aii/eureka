@@ -1,7 +1,0 @@
-𝔸5.1.claim.nat-zero-identity-add.trial-omega@2026-06-10
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜nat-zero-identity-add; agent≜trial-omega}
-⟦Σ:Times⟧{ts≜2026-06-10T03:13:15Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
