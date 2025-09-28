@@ -1,0 +1,9 @@
+𝔸5.1.tr.nat-le-trans.trial-alpha@2026-06-10
+γ≔eureka.translation
+⟦Ω:Tr⟧{goal≜nat-le-trans; agent≜trial-alpha}
+⟦Σ:Stmt⟧{
+  stmt≜∀a,b,c∈ℕ:(a≤b∧b≤c)→a≤c
+}
+⟦Γ:Provenance⟧{src≜backlog/nat-le-trans.md; independent≜⊤}
+⟦Λ:Norm⟧{norm≜tools/fidelity}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
