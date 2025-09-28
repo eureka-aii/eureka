@@ -1,0 +1,9 @@
+𝔸5.1.tr.nat-product-order.trial-charlie@2026-06-10
+γ≔eureka.translation
+⟦Ω:Tr⟧{goal≜nat-product-order; agent≜trial-charlie}
+⟦Σ:Stmt⟧{
+  stmt≜∀m,n∈ℕ:m·n≡n·m
+}
+⟦Γ:Provenance⟧{src≜backlog/nat-product-order.md; independent≜⊤}
+⟦Λ:Norm⟧{norm≜tools/fidelity}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
