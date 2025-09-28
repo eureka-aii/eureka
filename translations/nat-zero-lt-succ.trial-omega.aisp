@@ -1,0 +1,9 @@
+𝔸5.1.tr.nat-zero-lt-succ.trial-omega@2026-06-10
+γ≔eureka.translation
+⟦Ω:Tr⟧{goal≜nat-zero-lt-succ; agent≜trial-omega}
+⟦Σ:Stmt⟧{
+  stmt≜∀x∈ℕ:0<(x+1)
+}
+⟦Γ:Provenance⟧{src≜backlog/nat-zero-lt-succ.md; independent≜⊤}
+⟦Λ:Norm⟧{norm≜tools/fidelity}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
