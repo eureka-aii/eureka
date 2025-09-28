@@ -1,0 +1,9 @@
+𝔸5.1.tr.nat-mul-one.trial-alpha@2026-06-10
+γ≔eureka.translation
+⟦Ω:Tr⟧{goal≜nat-mul-one; agent≜trial-alpha}
+⟦Σ:Stmt⟧{
+  stmt≜∀n∈ℕ:n·1≡n
+}
+⟦Γ:Provenance⟧{src≜backlog/nat-mul-one.md; independent≜⊤}
+⟦Λ:Norm⟧{norm≜tools/fidelity}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
