@@ -1,0 +1,9 @@
+𝔸5.1.tr.nat-le-refl.trial-bravo@2026-06-10
+γ≔eureka.translation
+⟦Ω:Tr⟧{goal≜nat-le-refl; agent≜trial-bravo}
+⟦Σ:Stmt⟧{
+  stmt≜∀x∈ℕ:x≤x
+}
+⟦Γ:Provenance⟧{src≜backlog/nat-le-refl.md; independent≜⊤}
+⟦Λ:Norm⟧{norm≜tools/fidelity}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
