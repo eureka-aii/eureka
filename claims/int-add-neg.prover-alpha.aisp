@@ -1,7 +1,0 @@
-𝔸5.1.claim.int-add-neg.prover-alpha@2026-06-10
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜int-add-neg; agent≜prover-alpha}
-⟦Σ:Times⟧{ts≜2026-06-10T05:57:41Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
