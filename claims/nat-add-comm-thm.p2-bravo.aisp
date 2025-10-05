@@ -1,7 +1,0 @@
-𝔸5.1.claim.nat-add-comm-thm.p2-bravo@2026-06-10
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜nat-add-comm-thm; agent≜p2-bravo}
-⟦Σ:Times⟧{ts≜2026-06-10T18:41:55Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
