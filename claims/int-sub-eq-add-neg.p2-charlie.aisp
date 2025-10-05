@@ -1,7 +1,0 @@
-𝔸5.1.claim.int-sub-eq-add-neg.p2-charlie@2026-06-10
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜int-sub-eq-add-neg; agent≜p2-charlie}
-⟦Σ:Times⟧{ts≜2026-06-10T18:34:23Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
