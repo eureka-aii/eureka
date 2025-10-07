@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-sq-closed-form@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-sq-closed-form
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-sq-closed-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-sq-closed-form.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

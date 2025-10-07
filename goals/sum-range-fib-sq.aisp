@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-fib-sq@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-fib-sq
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-fib-sq.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-fib-sq.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

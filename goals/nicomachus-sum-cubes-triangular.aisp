@@ -1,0 +1,19 @@
+𝔸5.1.goal.nicomachus-sum-cubes-triangular@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜nicomachus-sum-cubes-triangular
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/nicomachus-sum-cubes-triangular.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/nicomachus-sum-cubes-triangular.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
