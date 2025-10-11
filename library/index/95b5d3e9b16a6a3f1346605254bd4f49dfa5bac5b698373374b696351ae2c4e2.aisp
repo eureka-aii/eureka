@@ -1,0 +1,7 @@
+𝔸5.1.lemma.95b5d3e9b16a@2026-06-11
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜95b5d3e9b16a6a3f1346605254bd4f49dfa5bac5b698373374b696351ae2c4e2; goal≜nicomachus-sum-cubes-triangular; name≜sum_range_cube_eq_triangular_sq}
+⟦Σ:Source⟧{src≜goals/nicomachus-sum-cubes-triangular.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
