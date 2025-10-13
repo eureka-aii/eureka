@@ -1,0 +1,7 @@
+𝔸5.1.claim.platonic-schlafli-core-s1-s3.p3-bravo@2026-06-11
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜platonic-schlafli-core-s1-s3; agent≜p3-bravo}
+⟦Σ:Times⟧{ts≜2026-06-11T10:24:21Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
