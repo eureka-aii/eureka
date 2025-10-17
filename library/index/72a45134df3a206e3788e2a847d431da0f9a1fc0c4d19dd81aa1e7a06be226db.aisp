@@ -1,0 +1,7 @@
+𝔸5.1.lemma.72a45134df3a@2026-06-11
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜72a45134df3a206e3788e2a847d431da0f9a1fc0c4d19dd81aa1e7a06be226db; goal≜platonic-schlafli-core-s1-s3; name≜nat_six_le_of_not_lt_six}
+⟦Σ:Source⟧{src≜goals/platonic-schlafli-core-s1-s3.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
