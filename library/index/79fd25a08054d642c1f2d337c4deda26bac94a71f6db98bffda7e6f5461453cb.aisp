@@ -1,0 +1,7 @@
+𝔸5.1.lemma.79fd25a08054@2026-06-12
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜79fd25a08054d642c1f2d337c4deda26bac94a71f6db98bffda7e6f5461453cb; goal≜sum-range-sq-closed-form; name≜sum_range_sq_closed_form}
+⟦Σ:Source⟧{src≜goals/sum-range-sq-closed-form.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
