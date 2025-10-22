@@ -1,0 +1,7 @@
+𝔸5.1.lemma.602dda5142dc@2026-06-12
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜602dda5142dcdbf63321aec11798b1ba4163c778bbe95ea04334209ba294e2be; goal≜nat-zero-le; name≜nat_zero_le_thm}
+⟦Σ:Source⟧{src≜goals/nat-zero-le.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
