@@ -1,7 +1,0 @@
-𝔸5.1.claim.nat-zero-le.p3-a1@2026-06-12
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜nat-zero-le; agent≜p3-a1}
-⟦Σ:Times⟧{ts≜2026-06-12T05:11:17Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
