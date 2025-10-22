@@ -1,7 +1,0 @@
-𝔸5.1.claim.not-prime-pow-four-add-four.binto-labs@2026-06-12
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜not-prime-pow-four-add-four; agent≜binto-labs}
-⟦Σ:Times⟧{ts≜2026-06-12T03:00:34Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
