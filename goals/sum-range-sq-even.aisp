@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-sq-even@2026-06-12
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-sq-even
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-sq-even.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-sq-even.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

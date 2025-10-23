@@ -1,0 +1,19 @@
+𝔸5.1.goal.three-cubes-div-nine@2026-06-12
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜three-cubes-div-nine
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/three-cubes-div-nine.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/three-cubes-div-nine.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

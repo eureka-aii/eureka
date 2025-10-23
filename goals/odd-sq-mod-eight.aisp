@@ -1,0 +1,19 @@
+𝔸5.1.goal.odd-sq-mod-eight@2026-06-12
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜odd-sq-mod-eight
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/odd-sq-mod-eight.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/odd-sq-mod-eight.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

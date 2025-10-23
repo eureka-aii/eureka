@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-cube-odd@2026-06-12
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-cube-odd
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-cube-odd.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-cube-odd.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
