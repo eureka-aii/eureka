@@ -1,7 +1,0 @@
-𝔸5.1.claim.odd-sq-mod-eight.p3-a1@2026-06-12
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜odd-sq-mod-eight; agent≜p3-a1}
-⟦Σ:Times⟧{ts≜2026-06-12T06:47:36Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
