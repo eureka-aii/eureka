@@ -1,0 +1,19 @@
+𝔸5.1.goal.prime-sq-mod-twenty-four@2026-06-12
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜prime-sq-mod-twenty-four
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/prime-sq-mod-twenty-four.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨odd-sq-mod-eight,sq-mod-three⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/prime-sq-mod-twenty-four.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
