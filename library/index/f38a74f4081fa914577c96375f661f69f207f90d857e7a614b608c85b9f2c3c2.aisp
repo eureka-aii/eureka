@@ -1,0 +1,7 @@
+𝔸5.1.lemma.f38a74f4081f@2026-06-12
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜f38a74f4081fa914577c96375f661f69f207f90d857e7a614b608c85b9f2c3c2; goal≜prime-sq-mod-twenty-four; name≜prime_sq_mod_twenty_four}
+⟦Σ:Source⟧{src≜goals/prime-sq-mod-twenty-four.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
