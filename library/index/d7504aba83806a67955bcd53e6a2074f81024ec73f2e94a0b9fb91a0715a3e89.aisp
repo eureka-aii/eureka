@@ -1,0 +1,7 @@
+𝔸5.1.lemma.d7504aba8380@2026-06-12
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜d7504aba83806a67955bcd53e6a2074f81024ec73f2e94a0b9fb91a0715a3e89; goal≜odd-sq-mod-eight; name≜odd_sq_mod_eight}
+⟦Σ:Source⟧{src≜goals/odd-sq-mod-eight.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
