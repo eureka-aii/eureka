@@ -1,0 +1,7 @@
+𝔸5.1.lemma.eab96a0af1f5@2026-06-12
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜eab96a0af1f5d7b3057d87636fb05b2ed3ea1c877df453db5baeb0e0115d98be; goal≜sum-range-mul-two-pow; name≜sum_range_mul_two_pow}
+⟦Σ:Source⟧{src≜goals/sum-range-mul-two-pow.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
