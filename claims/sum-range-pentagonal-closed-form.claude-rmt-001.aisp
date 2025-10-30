@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-range-pentagonal-closed-form.claude-rmt-001@2026-06-12
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-range-pentagonal-closed-form; agent≜claude-rmt-001}
+⟦Σ:Times⟧{ts≜2026-06-12T21:52:38Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
