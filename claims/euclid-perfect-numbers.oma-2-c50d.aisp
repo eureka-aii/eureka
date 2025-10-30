@@ -1,0 +1,7 @@
+𝔸5.1.claim.euclid-perfect-numbers.oma-2-c50d@2026-06-12
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜euclid-perfect-numbers; agent≜oma-2-c50d}
+⟦Σ:Times⟧{ts≜2026-06-12T21:42:12Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
