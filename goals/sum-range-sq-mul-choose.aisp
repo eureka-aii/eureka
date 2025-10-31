@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-sq-mul-choose@2026-06-12
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-sq-mul-choose
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-sq-mul-choose.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-sq-mul-choose.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

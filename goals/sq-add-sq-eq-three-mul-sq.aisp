@@ -1,0 +1,19 @@
+𝔸5.1.goal.sq-add-sq-eq-three-mul-sq@2026-06-12
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sq-add-sq-eq-three-mul-sq
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/sq-add-sq-eq-three-mul-sq.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sq-add-sq-eq-three-mul-sq.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
