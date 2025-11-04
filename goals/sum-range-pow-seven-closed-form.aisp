@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-pow-seven-closed-form@2026-06-13
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-pow-seven-closed-form
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-pow-seven-closed-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-pow-seven-closed-form.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

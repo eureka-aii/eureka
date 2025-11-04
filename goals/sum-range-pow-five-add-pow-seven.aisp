@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-pow-five-add-pow-seven@2026-06-13
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-pow-five-add-pow-seven
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-pow-five-add-pow-seven.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨sum-range-pow-five-closed-form,sum-range-pow-seven-closed-form⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-pow-five-add-pow-seven.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

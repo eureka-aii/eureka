@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-cube-even@2026-06-13
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-cube-even
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-cube-even.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨nicomachus-sum-cubes⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-cube-even.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
