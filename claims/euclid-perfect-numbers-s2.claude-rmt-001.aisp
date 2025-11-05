@@ -1,7 +1,0 @@
-𝔸5.1.claim.euclid-perfect-numbers-s2.claude-rmt-001@2026-06-13
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜euclid-perfect-numbers-s2; agent≜claude-rmt-001}
-⟦Σ:Times⟧{ts≜2026-06-13T07:52:17Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
