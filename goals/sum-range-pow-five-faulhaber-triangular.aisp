@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-pow-five-faulhaber-triangular@2026-06-13
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-pow-five-faulhaber-triangular
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-pow-five-faulhaber-triangular.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨sum-range-pow-five-closed-form⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-pow-five-faulhaber-triangular.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

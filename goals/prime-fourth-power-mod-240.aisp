@@ -1,0 +1,19 @@
+𝔸5.1.goal.prime-fourth-power-mod-240@2026-06-13
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜prime-fourth-power-mod-240
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/prime-fourth-power-mod-240.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨odd-fourth-power-mod-sixteen,fourth-power-mod-three,fourth-power-mod-five⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/prime-fourth-power-mod-240.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

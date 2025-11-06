@@ -1,0 +1,19 @@
+𝔸5.1.goal.pow-four-add-sq-add-one-not-prime@2026-06-13
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pow-four-add-sq-add-one-not-prime
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/pow-four-add-sq-add-one-not-prime.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨pow-four-add-sq-add-one-factor⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pow-four-add-sq-add-one-not-prime.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
