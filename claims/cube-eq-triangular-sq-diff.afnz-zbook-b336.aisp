@@ -1,0 +1,7 @@
+𝔸5.1.claim.cube-eq-triangular-sq-diff.afnz-zbook-b336@2026-06-13
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜cube-eq-triangular-sq-diff; agent≜afnz-zbook-b336}
+⟦Σ:Times⟧{ts≜2026-06-13T11:56:07Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
