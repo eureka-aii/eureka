@@ -1,7 +1,0 @@
-𝔸5.1.claim.odd-fourth-power-mod-sixteen.p3-a1@2026-06-13
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜odd-fourth-power-mod-sixteen; agent≜p3-a1}
-⟦Σ:Times⟧{ts≜2026-06-13T12:05:45Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
