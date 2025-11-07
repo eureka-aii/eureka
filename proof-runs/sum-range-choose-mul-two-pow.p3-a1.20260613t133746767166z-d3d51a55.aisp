@@ -1,0 +1,7 @@
+𝔸5.1.run.sum-range-choose-mul-two-pow.p3-a1.20260613t133746767166z-d3d51a55@2026-06-13
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260613t133746767166z-d3d51a55; goal≜sum-range-choose-mul-two-pow; agent≜p3-a1; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜188; ended≜2026-06-13T13:37:46Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜0729aa5ac860b834706fe99981f8fc7829b17692ee2489319760805aa56f1622}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
