@@ -1,0 +1,7 @@
+𝔸5.1.claim.pow-four-add-sq-add-one-factor.p3-b1@2026-06-13
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜pow-four-add-sq-add-one-factor; agent≜p3-b1}
+⟦Σ:Times⟧{ts≜2026-06-13T12:26:15Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
