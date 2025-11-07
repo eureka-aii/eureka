@@ -1,0 +1,7 @@
+𝔸5.1.run.pow-four-add-sq-add-one-not-prime.p3-b1.20260613t133628083693z-1791c05c@2026-06-13
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260613t133628083693z-1791c05c; goal≜pow-four-add-sq-add-one-not-prime; agent≜p3-b1; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜max}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜1458; ended≜2026-06-13T13:36:28Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜c8e63b53fff3b35cc1bbf189956a539b795c5ace1ed0972dd695465cc8092dcc}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
