@@ -1,7 +1,0 @@
-𝔸5.1.claim.sq-add-sq-eq-three-mul-sq-s4.p3-a1@2026-06-13
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sq-add-sq-eq-three-mul-sq-s4; agent≜p3-a1}
-⟦Σ:Times⟧{ts≜2026-06-13T13:12:51Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
