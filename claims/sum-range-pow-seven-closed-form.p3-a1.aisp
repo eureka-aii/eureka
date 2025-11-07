@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-range-pow-seven-closed-form.p3-a1@2026-06-13
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-range-pow-seven-closed-form; agent≜p3-a1}
+⟦Σ:Times⟧{ts≜2026-06-13T13:48:21Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
