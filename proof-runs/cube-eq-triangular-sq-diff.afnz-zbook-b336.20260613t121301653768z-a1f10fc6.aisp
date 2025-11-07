@@ -1,0 +1,8 @@
+𝔸5.1.run.cube-eq-triangular-sq-diff.afnz-zbook-b336.20260613t121301653768z-a1f10fc6@2026-06-13
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260613t121301653768z-a1f10fc6; goal≜cube-eq-triangular-sq-diff; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜max}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜889; ended≜2026-06-13T12:13:01Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8538/8540] Building Eureka.CubeEqTriangularSqDiff (1.1s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-cube-eq-triangular-sq-diff-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-cube-eq-triangular-sq-diff-afnz-zbook-b336/.lake/pac}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
