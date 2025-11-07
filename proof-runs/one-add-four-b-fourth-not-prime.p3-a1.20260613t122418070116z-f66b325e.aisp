@@ -2,6 +2,7 @@
 γ≔eureka.proof.run
 ⟦Ω:Run⟧{id≜20260613t122418070116z-f66b325e; goal≜one-add-four-b-fourth-not-prime; agent≜p3-a1; outcome≜proved}
 ⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜one-add-four-b-fourth-not-prime}
 ⟦Λ:Metrics⟧{attempts≜2; solve_s≜547; ended≜2026-06-13T12:24:18Z; lessons≜0}
 ⟦Σ:Artifact⟧{sha≜f568a037349b8d060e322541615263e026717353b86aa49cb79a33141731bcab}
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
