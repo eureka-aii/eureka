@@ -1,0 +1,8 @@
+𝔸5.1.lemma.5cf1cc9f3fe5@2026-06-13
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜5cf1cc9f3fe556fea6bbede7c85c34fbdbcdecec308d7b1eda8a329d0ea68e27; goal≜sum-range-cube-mul-choose; name≜sum_range_cube_mul_choose}
+⟦Σ:Source⟧{src≜goals/sum-range-cube-mul-choose.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜p3-b1; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜556}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
