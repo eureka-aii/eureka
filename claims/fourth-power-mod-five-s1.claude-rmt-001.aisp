@@ -1,7 +1,0 @@
-𝔸5.1.claim.fourth-power-mod-five-s1.claude-rmt-001@2026-06-13
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜fourth-power-mod-five-s1; agent≜claude-rmt-001}
-⟦Σ:Times⟧{ts≜2026-06-13T14:16:59Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
