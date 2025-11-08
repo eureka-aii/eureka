@@ -1,7 +1,0 @@
-𝔸5.1.claim.sum-range-pow-seven-faulhaber-triangular.p3-b1@2026-06-13
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sum-range-pow-seven-faulhaber-triangular; agent≜p3-b1}
-⟦Σ:Times⟧{ts≜2026-06-13T14:06:08Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
