@@ -1,7 +1,0 @@
-𝔸5.1.claim.prime-fourth-power-mod-240.p3-b1@2026-06-13
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜prime-fourth-power-mod-240; agent≜p3-b1}
-⟦Σ:Times⟧{ts≜2026-06-13T14:01:01Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
