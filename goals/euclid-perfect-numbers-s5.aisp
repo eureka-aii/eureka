@@ -1,9 +1,9 @@
-𝔸5.1.goal.euclid-perfect-numbers-s5@2026-06-12
+𝔸5.1.goal.euclid-perfect-numbers-s5@2026-06-13
 γ≔eureka.goal
 ⟦Ω:Goal⟧{
   id≜euclid-perfect-numbers-s5
   phase≜prove
-  status≜proved
+  status≜open
   difficulty≜1
 }
 ⟦Σ:Source⟧{
@@ -14,8 +14,7 @@
 }
 ⟦Λ:Artifact⟧{
   lean≜goals/euclid-perfect-numbers-s5.lean
-  sha≜31c9b7e6c5f577789882ecd0b0189e74be703dedfb04437e0260cf31df90c4ed
-  aff≜1
+  sha≜∅
   depth≜1
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
