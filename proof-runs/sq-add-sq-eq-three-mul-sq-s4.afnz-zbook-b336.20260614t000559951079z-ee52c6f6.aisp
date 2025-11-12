@@ -1,0 +1,9 @@
+𝔸5.1.run.sq-add-sq-eq-three-mul-sq-s4.afnz-zbook-b336.20260614t000559951079z-ee52c6f6@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t000559951079z-ee52c6f6; goal≜sq-add-sq-eq-three-mul-sq-s4; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜max}
+⟦Γ:Goal⟧{goal≜sq-add-sq-eq-three-mul-sq-s4}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜2390; ended≜2026-06-14T00:05:59Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
