@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-range-fib-even-index@2026-06-13
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-fib-even-index
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-fib-even-index.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨sum-range-fib-odd-index⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-fib-even-index.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
