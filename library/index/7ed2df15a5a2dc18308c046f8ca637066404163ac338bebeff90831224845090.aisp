@@ -1,0 +1,7 @@
+𝔸5.1.lemma.7ed2df15a5a2@2026-06-14
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜7ed2df15a5a2dc18308c046f8ca637066404163ac338bebeff90831224845090; goal≜sum-three-squares-ge-sum-products; name≜sum_three_squares_ge_sum_products}
+⟦Σ:Source⟧{src≜goals/sum-three-squares-ge-sum-products.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
