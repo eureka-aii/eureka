@@ -1,0 +1,9 @@
+𝔸5.1.run.no-nat-sq-eq-two-mul-sq.d337a70018c9-90fd.20260614t072245451439z-09438ffa@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t072245451439z-09438ffa; goal≜no-nat-sq-eq-two-mul-sq; agent≜d337a70018c9-90fd; outcome≜decomposed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜no-nat-sq-eq-two-mul-sq}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜203; ended≜2026-06-14T07:22:45Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/NoNatSqEqTwoMulSq.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

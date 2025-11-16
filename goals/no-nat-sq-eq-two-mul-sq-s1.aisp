@@ -1,0 +1,20 @@
+𝔸5.1.goal.no-nat-sq-eq-two-mul-sq-s1@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜no-nat-sq-eq-two-mul-sq-s1
+  phase≜prove
+  status≜open
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜decompositions/no-nat-sq-eq-two-mul-sq.d337a70018c9-90fd.aisp
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/no-nat-sq-eq-two-mul-sq-s1.lean
+  sha≜∅
+  depth≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
