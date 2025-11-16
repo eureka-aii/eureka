@@ -1,0 +1,9 @@
+𝔸5.1.run.nat-sq-lt-two-pow.d337a70018c9-90fd.20260614t063826614356z-2f83e7c0@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t063826614356z-2f83e7c0; goal≜nat-sq-lt-two-pow; agent≜d337a70018c9-90fd; outcome≜decomposed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜nat-sq-lt-two-pow}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜130; ended≜2026-06-14T06:38:26Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/NatSqLtTwoPow.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
