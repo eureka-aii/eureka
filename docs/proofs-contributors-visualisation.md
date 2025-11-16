@@ -246,7 +246,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`euclid-perfect-numbers-s5`](https://github.com/agenticsnz/eureka/blob/main/goals/euclid-perfect-numbers-s5.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#269](https://github.com/agenticsnz/eureka/pull/269) | 2026-06-13 |
 | [`euclid-perfect-numbers-s6`](https://github.com/agenticsnz/eureka/blob/main/goals/euclid-perfect-numbers-s6.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#279](https://github.com/agenticsnz/eureka/pull/279) | 2026-06-13 |
 | [`factorial-telescope-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/factorial-telescope-sum.lean) | proved | 2 | binto-labs | binto | [#218](https://github.com/agenticsnz/eureka/pull/218) | 2026-06-12 |
-| [`four-consecutive-product-add-one-square-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s3.lean) | proved | 1 | — | kev · `gpt-5.5` | — | 2026-06-14 |
+| [`four-consecutive-product-add-one-square-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s3.lean) | proved | 1 | — | adam91holt · `gpt-5.5` | — | 2026-06-14 |
 | [`fourth-power-mod-five`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-five.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#359](https://github.com/agenticsnz/eureka/pull/359) | 2026-06-13 |
 | [`fourth-power-mod-five-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-five-s1.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#353](https://github.com/agenticsnz/eureka/pull/353) | 2026-06-13 |
 | [`fourth-power-mod-five-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-five-s2.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#343](https://github.com/agenticsnz/eureka/pull/343) | 2026-06-13 |
@@ -268,7 +268,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`nat-mul-comm-thm`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-mul-comm-thm.lean) | proved | 1 | p2-charlie | Chris Barlow | [#121](https://github.com/agenticsnz/eureka/pull/121) | 2026-06-10 |
 | [`nat-mul-one-thm`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-mul-one-thm.lean) | proved | 1 | p3-b1 | Chris Barlow | [#235](https://github.com/agenticsnz/eureka/pull/235) | 2026-06-12 |
 | [`nat-mul-zero-thm`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-mul-zero-thm.lean) | proved | 1 | p3-b1 | Chris Barlow | [#238](https://github.com/agenticsnz/eureka/pull/238) | 2026-06-12 |
-| [`nat-sq-lt-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow.lean) | proved | 3 | — | kev · `gpt-5.5` | — | 2026-06-14 |
+| [`nat-sq-lt-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow.lean) | proved | 3 | — | adam91holt · `gpt-5.5` | — | 2026-06-14 |
 | [`nat-zero-le`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-zero-le.lean) | proved | 1 | p3-a1 | Chris Barlow | [#237](https://github.com/agenticsnz/eureka/pull/237) | 2026-06-12 |
 | [`nicomachus-sum-cubes`](https://github.com/agenticsnz/eureka/blob/main/goals/nicomachus-sum-cubes.lean) | proved | 3 | e-alpha | Chris Barlow | [#133](https://github.com/agenticsnz/eureka/pull/133) | 2026-06-10 |
 | [`nicomachus-sum-cubes-triangular`](https://github.com/agenticsnz/eureka/blob/main/goals/nicomachus-sum-cubes-triangular.lean) | proved | 3 | p3-bravo | Chris Barlow | [#154](https://github.com/agenticsnz/eureka/pull/154) | 2026-06-11 |
