@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eureka Leaderboard Integration"
+  short_description: "Wire Eureka leaderboard data and UI."
+  default_prompt: "Use this skill to connect Eureka proof-run and index telemetry to generated leaderboard data, HTML views, GitHub profile links, and README-ready preview artifacts."

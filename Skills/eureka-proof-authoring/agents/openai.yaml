@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eureka Proof Authoring"
+  short_description: "Prove Eureka goals safely."
+  default_prompt: "Use this skill to choose a goal, inspect its Lean statement and AISP metadata, write or repair the verified library proof, update proof metadata, and run the relevant local checks."

@@ -10,13 +10,22 @@ from __future__ import annotations
 
 import json
 import math
+import re
 import statistics
+import subprocess
 import sys
 from collections import Counter, defaultdict
 from dataclasses import asdict, dataclass
+from html import escape as html_escape
 from pathlib import Path
 
 from tools.gate_b.records import parse_record
+
+
+SCORE_POLICY = (
+    "rank by credited verified proofs desc, difficulty_points desc; "
+    "score = difficulty_points * 100 + credited_proofs * 25"
+)
 
 
 @dataclass(frozen=True)
@@ -28,6 +37,8 @@ class Goal:
 
 @dataclass(frozen=True)
 class Proof:
+    path: str
+    sha: str
     goal: str
     date: str
     solver: str | None
@@ -71,6 +82,21 @@ class Dataset:
     runs: list[Run]
 
 
+@dataclass(frozen=True)
+class GitAuthor:
+    commit: str
+    name: str
+    email: str
+    date: str
+
+    @property
+    def key(self) -> str:
+        return f"{self.name} <{self.email}>"
+
+
+_GITHUB_HANDLE = re.compile(r"^[A-Za-z0-9](?:[A-Za-z0-9-]{0,37}[A-Za-z0-9])?$")
+
+
 def _optional(value: str | None) -> str | None:
     return None if not value or value == "∅" else value
 
@@ -103,6 +129,8 @@ def proofs(root: Path, known_goals: list[Goal] | None = None) -> list[Proof]:
         goal = record.fields.get("goal", path.stem)
         result.append(
             Proof(
+                path=path.relative_to(root).as_posix(),
+                sha=path.stem,
                 goal=goal,
                 date=record.header.date if record.header else "",
                 solver=_optional(record.fields.get("solver")),
@@ -151,6 +179,309 @@ def runs(root: Path, known_goals: list[Goal] | None = None) -> list[Run]:
 def load_dataset(root: Path) -> Dataset:
     goal_data = goals(root)
     return Dataset(goal_data, proofs(root, goal_data), runs(root, goal_data))
+
+
+def _valid_github_handle(value: str | None) -> str | None:
+    if value and _GITHUB_HANDLE.fullmatch(value):
+        return value
+    return None
+
+
+def _profile_url(handle: str | None) -> str | None:
+    handle = _valid_github_handle(handle)
+    return f"https://github.com/{handle}" if handle else None
+
+
+def _avatar_url(handle: str | None) -> str | None:
+    handle = _valid_github_handle(handle)
+    return f"https://github.com/{handle}.png?size=96" if handle else None
+
+
+def contributor_aliases(root: Path) -> dict[str, dict[str, str]]:
+    path = root / "docs" / "metrics" / "contributor-aliases.json"
+    if not path.is_file():
+        return {}
+    data = json.loads(path.read_text(encoding="utf-8"))
+    if data.get("schema_version") != 1:
+        return {}
+    aliases = data.get("git_authors", {})
+    if not isinstance(aliases, dict):
+        return {}
+    return {
+        str(key): value
+        for key, value in aliases.items()
+        if isinstance(value, dict)
+    }
+
+
+def git_add_authors(root: Path, proof_data: list[Proof]) -> dict[str, GitAuthor]:
+    paths = sorted({proof.path for proof in proof_data})
+    if not paths:
+        return {}
+    command = [
+        "git",
+        "-C",
+        str(root),
+        "log",
+        "--diff-filter=A",
+        "--name-only",
+        "--format=\x1e%H\x1f%an\x1f%ae\x1f%cs",
+        "--",
+        *paths,
+    ]
+    result = subprocess.run(
+        command,
+        check=False,
+        stdout=subprocess.PIPE,
+        stderr=subprocess.DEVNULL,
+        text=True,
+    )
+    if result.returncode != 0:
+        return {}
+
+    authors: dict[str, GitAuthor] = {}
+    current: GitAuthor | None = None
+    wanted = set(paths)
+    for raw_line in result.stdout.split("\n"):
+        line = raw_line.rstrip("\n\r")
+        if not line:
+            continue
+        if line.startswith("\x1e"):
+            fields = line[1:].split("\x1f")
+            if len(fields) == 4:
+                current = GitAuthor(
+                    commit=fields[0],
+                    name=fields[1],
+                    email=fields[2],
+                    date=fields[3],
+                )
+            else:
+                current = None
+            continue
+        path = line.strip()
+        if current and path in wanted:
+            # `git log` is newest-first. Assigning through the stream leaves the
+            # earliest add commit if a path was deleted and later re-added.
+            authors[path] = current
+    return authors
+
+
+def _alias_for(
+    aliases: dict[str, dict[str, str]], author: GitAuthor | None
+) -> tuple[str | None, str | None]:
+    if author is None:
+        return None, None
+    alias = aliases.get(author.key, {})
+    display_name = str(alias.get("display_name") or author.name)
+    github = _valid_github_handle(str(alias.get("github") or ""))
+    return display_name, github
+
+
+def historical_attribution(root: Path, data: Dataset | None = None) -> dict:
+    data = load_dataset(root) if data is None else data
+    aliases = contributor_aliases(root)
+    authors_by_path = git_add_authors(root, data.proofs)
+    by_author: dict[str, dict] = {}
+    author_objects: dict[str, GitAuthor] = {}
+    for proof in data.proofs:
+        author = authors_by_path.get(proof.path)
+        if author is None:
+            continue
+        author_objects.setdefault(author.key, author)
+        row = by_author.setdefault(
+            author.key,
+            {
+                "git_author": author.key,
+                "git_author_name": author.name,
+                "sample_add_commit": author.commit,
+                "sample_add_date": author.date,
+                "index_files_added": 0,
+                "missing_solver_provenance": 0,
+                "solver_provenance_proofs": 0,
+                "difficulty_points": 0,
+            },
+        )
+        row["index_files_added"] += 1
+        row["difficulty_points"] += proof.difficulty
+        if proof.solver:
+            row["solver_provenance_proofs"] += 1
+        else:
+            row["missing_solver_provenance"] += 1
+
+    authors = []
+    for key, row in by_author.items():
+        author = author_objects[key]
+        display_name, github = _alias_for(aliases, author)
+        authors.append(
+            {
+                **row,
+                "display_name": display_name or row["git_author_name"],
+                "github": github,
+                "profile_url": _profile_url(github),
+                "avatar_url": _avatar_url(github),
+                "attribution_source": "git-add-author",
+                "solver_credit": False,
+            }
+        )
+    authors.sort(
+        key=lambda row: (
+            -int(row["index_files_added"]),
+            str(row["display_name"]).lower(),
+            str(row["git_author"]).lower(),
+        )
+    )
+    return {
+        "source": "git-add-author",
+        "scope": "library/index/*.aisp",
+        "records": len(data.proofs),
+        "git_attributed_index_files": sum(
+            int(row["index_files_added"]) for row in authors
+        ),
+        "unattributed_index_files": len(data.proofs)
+        - sum(int(row["index_files_added"]) for row in authors),
+        "author_count": len(authors),
+        "alias_file": (
+            "docs/metrics/contributor-aliases.json"
+            if (root / "docs" / "metrics" / "contributor-aliases.json").is_file()
+            else None
+        ),
+        "authors": authors,
+    }
+
+
+def credited_contributors(
+    root: Path,
+    data: Dataset,
+    contributor_runs: dict[str, list[Run]],
+) -> list[dict]:
+    aliases = contributor_aliases(root)
+    authors_by_path = git_add_authors(root, data.proofs)
+    rows: dict[str, dict] = {}
+
+    for proof in data.proofs:
+        source = "explicit-solver"
+        github = _valid_github_handle(proof.solver)
+        display_name = f"@{github}" if github else None
+        key = github
+        git_author = None
+
+        if key is None:
+            author = authors_by_path.get(proof.path)
+            if author is None:
+                continue
+            display, mapped_github = _alias_for(aliases, author)
+            github = mapped_github
+            display_name = f"@{mapped_github}" if mapped_github else display
+            key = mapped_github or f"git:{author.key}"
+            git_author = author.key
+            source = "inferred-git-add-author"
+
+        row = rows.setdefault(
+            key,
+            {
+                "solver": github,
+                "github": github,
+                "display_name": display_name or str(key),
+                "profile_url": _profile_url(github),
+                "avatar_url": _avatar_url(github),
+                "git_author": git_author,
+                "verified_proofs": 0,
+                "credited_proofs": 0,
+                "explicit_solver_proofs": 0,
+                "inferred_git_proofs": 0,
+                "difficulty_points": 0,
+                "credit_sources": [],
+            },
+        )
+        if row["github"] is None and github:
+            row["solver"] = github
+            row["github"] = github
+            row["profile_url"] = _profile_url(github)
+            row["avatar_url"] = _avatar_url(github)
+        if row["display_name"].startswith("git:") and display_name:
+            row["display_name"] = display_name
+        if git_author and not row.get("git_author"):
+            row["git_author"] = git_author
+
+        row["verified_proofs"] += 1
+        row["credited_proofs"] += 1
+        row["difficulty_points"] += proof.difficulty
+        if source == "explicit-solver":
+            row["explicit_solver_proofs"] += 1
+        else:
+            row["inferred_git_proofs"] += 1
+        if source not in row["credit_sources"]:
+            row["credit_sources"].append(source)
+
+    for row in rows.values():
+        handle = row.get("github") or row.get("solver")
+        run_stats = _group_stats(contributor_runs.get(str(handle), []))
+        row.update(run_stats)
+        row["credit_sources"].sort()
+        if row["explicit_solver_proofs"] and row["inferred_git_proofs"]:
+            row["credit_source_summary"] = "explicit + inferred"
+        elif row["explicit_solver_proofs"]:
+            row["credit_source_summary"] = "explicit"
+        else:
+            row["credit_source_summary"] = "inferred"
+
+    result = list(rows.values())
+    result.sort(
+        key=lambda row: (
+            -int(row["credited_proofs"]),
+            -int(row["difficulty_points"]),
+            str(row["display_name"]).lower(),
+        )
+    )
+    return result
+
+
+def attribution_gaps_payload(root: Path) -> dict:
+    data = load_dataset(root)
+    aliases = contributor_aliases(root)
+    authors_by_path = git_add_authors(root, data.proofs)
+    gaps = []
+    for proof in sorted(data.proofs, key=lambda item: item.path):
+        if proof.solver:
+            continue
+        author = authors_by_path.get(proof.path)
+        display_name, github = _alias_for(aliases, author)
+        gaps.append(
+            {
+                "path": proof.path,
+                "sha": proof.sha,
+                "goal": proof.goal,
+                "date": proof.date,
+                "difficulty": proof.difficulty,
+                "git_author": author.key if author else None,
+                "git_author_name": author.name if author else None,
+                "git_add_commit": author.commit if author else None,
+                "git_add_date": author.date if author else None,
+                "display_name": display_name,
+                "mapped_github": github,
+                "alias_mapped": bool(github),
+                "review_status": "candidate" if author else "needs-git-history",
+            }
+        )
+    mapped = sum(1 for gap in gaps if gap["alias_mapped"])
+    return {
+        "schema_version": 1,
+        "generated_from": [
+            "library/index/*.aisp",
+            "docs/metrics/contributor-aliases.json",
+            "git add-author history",
+        ],
+        "source": "git-add-author",
+        "summary": {
+            "missing_solver_provenance": len(gaps),
+            "git_attributed_missing_solver": sum(
+                1 for gap in gaps if gap["git_author"]
+            ),
+            "mapped_missing_solver": mapped,
+            "unmapped_missing_solver": len(gaps) - mapped,
+        },
+        "missing_solver_provenance": gaps,
+    }
 
 
 def _rate(numerator: int, denominator: int) -> float | None:
@@ -236,6 +567,17 @@ def base_stats(root: Path) -> dict:
             str(row["solver"]).lower(),
         )
     )
+    credited = credited_contributors(root, data, contributor_runs)
+    credit_summary = {
+        "credited_proofs": sum(int(row["credited_proofs"]) for row in credited),
+        "explicit_solver_proofs": sum(
+            int(row["explicit_solver_proofs"]) for row in credited
+        ),
+        "inferred_git_proofs": sum(int(row["inferred_git_proofs"]) for row in credited),
+        "uncredited_proofs": len(data.proofs)
+        - sum(int(row["credited_proofs"]) for row in credited),
+        "credited_contributors": len(credited),
+    }
 
     models = []
     for label in sorted(set(model_runs) | set(model_proofs)):
@@ -305,10 +647,13 @@ def base_stats(root: Path) -> dict:
             ),
         },
         "contributors": contributors,
+        "credited_contributors": credited,
+        "credit": credit_summary,
         "models": models,
         "difficulty": difficulty,
         "effort": effort,
         "daily": daily,
+        "historical_attribution": historical_attribution(root, data),
         "goal_effort": goal_effort,
         "recent_runs": [
             asdict(run)
@@ -421,20 +766,43 @@ def render(root: Path) -> str:
 
     lines.extend([
         "",
-        "## Contributors",
+        "## Contributor Leaderboard",
         "",
-        "| Rank | GitHub solver | Verified proofs | Runs | Run success | Failed attempts | Difficulty points | Median time |",
-        "|-----:|---------------|----------------:|-----:|------------:|----------------:|------------------:|------------:|",
+        "Rank uses credited verified proofs. Explicit `solver≜...` provenance wins; "
+        "older proof records without solver provenance use git add-author attribution "
+        "as inferred historical credit.",
+        "",
+        "| Rank | Contributor | Proof credit | Explicit | Inferred | Runs | Run success | Difficulty points | Score |",
+        "|-----:|-------------|-------------:|---------:|---------:|-----:|------------:|------------------:|------:|",
     ])
-    if not stats["contributors"]:
-        lines.append("| — | No attributed work yet | — | — | — | — | — | — |")
-    for rank, row in enumerate(stats["contributors"], 1):
-        lines.append(
-            f"| {rank} | [@{row['solver']}](https://github.com/{row['solver']}) | "
-            f"{row['verified_proofs']} | {row['runs']} | "
-            f"{_percent(row['run_success_rate'])} | {row['failed_attempts']} | "
-            f"{row['difficulty_points']} | {_duration(row['median_solve_s'])} |"
+    if not stats["credited_contributors"]:
+        lines.append("| — | No credited work yet | — | — | — | — | — | — | — |")
+    for rank, row in enumerate(stats["credited_contributors"], 1):
+        contributor = (
+            f"[@{row['github']}]({row['profile_url']})"
+            if row.get("github") and row.get("profile_url")
+            else str(row["display_name"])
         )
+        lines.append(
+            f"| {rank} | {contributor} | {row['credited_proofs']} | "
+            f"{row['explicit_solver_proofs']} | {row['inferred_git_proofs']} | "
+            f"{row['runs']} | {_percent(row['run_success_rate'])} | "
+            f"{row['difficulty_points']} | {_score(row)} |"
+        )
+
+    historical = stats["historical_attribution"]
+    lines.extend([
+        "",
+        "## Attribution Notes",
+        "",
+        f"**{stats['credit']['explicit_solver_proofs']} explicit solver credits · "
+        f"{stats['credit']['inferred_git_proofs']} inferred git credits · "
+        f"{stats['credit']['uncredited_proofs']} uncredited proof records.**",
+        "",
+        f"Git add-author attribution covers {historical['git_attributed_index_files']} "
+        f"of {historical['records']} proof index files. It is used only where explicit "
+        "`solver≜` provenance is missing.",
+    ])
 
     lines.extend([
         "",
@@ -487,6 +855,183 @@ def render_json(root: Path) -> str:
     return json.dumps(base_stats(root), ensure_ascii=False, indent=2, sort_keys=True) + "\n"
 
 
+def _score(row: dict) -> int:
+    return int(row["difficulty_points"]) * 100 + int(row["verified_proofs"]) * 25
+
+
+def _success_rate_percent(value: float | None) -> float | None:
+    return None if value is None else round(value * 100, 2)
+
+
+def ui_payload(root: Path) -> dict:
+    stats = base_stats(root)
+    coverage = stats["coverage"]
+    historical = stats["historical_attribution"]
+    contributors = []
+    for rank, row in enumerate(stats["credited_contributors"], 1):
+        contributors.append(
+            {
+                "rank": rank,
+                "solver": row["solver"],
+                "github": row["github"],
+                "display_name": row["display_name"],
+                "profile_url": row["profile_url"],
+                "avatar_url": row["avatar_url"],
+                "score": _score(row),
+                "verified_proofs": row["credited_proofs"],
+                "credited_proofs": row["credited_proofs"],
+                "explicit_solver_proofs": row["explicit_solver_proofs"],
+                "inferred_git_proofs": row["inferred_git_proofs"],
+                "difficulty_points": row["difficulty_points"],
+                "runs": row["runs"],
+                "successes": row["successes"],
+                "run_success_rate": row["run_success_rate"],
+                "attempt_yield": row["attempt_yield"],
+                "failed_attempts": row["failed_attempts"],
+                "median_solve_s": row["median_solve_s"],
+                "credit_sources": row["credit_sources"],
+                "credit_source_summary": row["credit_source_summary"],
+                "badges": {
+                    "proofs": row["credited_proofs"],
+                    "difficulty": row["difficulty_points"],
+                    "success_rate_percent": _success_rate_percent(row["run_success_rate"]),
+                },
+            }
+        )
+    historical_contributors = []
+    for rank, row in enumerate(historical["authors"], 1):
+        historical_contributors.append(
+            {
+                "rank": rank,
+                "display_name": row["display_name"],
+                "github": row["github"],
+                "profile_url": row["profile_url"],
+                "avatar_url": row["avatar_url"],
+                "index_files_added": row["index_files_added"],
+                "missing_solver_provenance": row["missing_solver_provenance"],
+                "solver_provenance_proofs": row["solver_provenance_proofs"],
+                "difficulty_points": row["difficulty_points"],
+                "attribution_source": row["attribution_source"],
+                "solver_credit": False,
+            }
+        )
+    return {
+        "schema_version": 1,
+        "generated_from": "docs/metrics/community-stats.json",
+        # Deterministic by design: this is the latest recorded terminal-run
+        # timestamp, not wall-clock generation time.
+        "generated_at": (
+            stats["recent_runs"][0]["ended"] if stats["recent_runs"] else None
+        ),
+        "score_policy": SCORE_POLICY,
+        "summary": {
+            "verified_proofs": coverage["verified_proofs"],
+            "attributed_proofs": coverage["attributed_proofs"],
+            "historical_unknown_proofs": coverage["historical_unknown_proofs"],
+            "terminal_runs": coverage["terminal_runs"],
+            "proof_run_coverage": coverage["proof_run_coverage"],
+            "credited_proofs": stats["credit"]["credited_proofs"],
+            "explicit_solver_proofs": stats["credit"]["explicit_solver_proofs"],
+            "inferred_git_proofs": stats["credit"]["inferred_git_proofs"],
+            "uncredited_proofs": stats["credit"]["uncredited_proofs"],
+            "credited_contributors": stats["credit"]["credited_contributors"],
+            "git_attributed_index_files": historical["git_attributed_index_files"],
+            "historical_contributors": historical["author_count"],
+            "attribution_gap_count": coverage["historical_unknown_proofs"],
+        },
+        "contributors": contributors,
+        "historical_contributors": historical_contributors,
+    }
+
+
+def render_ui_json(root: Path) -> str:
+    return json.dumps(ui_payload(root), ensure_ascii=False, indent=2, sort_keys=True) + "\n"
+
+
+def render_svg(root: Path) -> str:
+    payload = ui_payload(root)
+    contributors = payload["contributors"][:5]
+    width = 900
+    row_h = 64
+    top = 112
+    rows = max(1, len(contributors))
+    height = top + rows * row_h + 54
+    max_score = max([int(row["score"]) for row in contributors] + [100])
+    summary = payload["summary"]
+    lines = [
+        f'<svg xmlns="http://www.w3.org/2000/svg" width="{width}" height="{height}" viewBox="0 0 {width} {height}" role="img" aria-labelledby="title desc">',
+        "<title id=\"title\">Eureka leaderboard</title>",
+        "<desc id=\"desc\">Gamified Eureka contributor leaderboard ranked by credited verified proofs and difficulty points.</desc>",
+        "<rect width=\"900\" height=\"100%\" rx=\"18\" fill=\"#ffffff\"/>",
+        "<rect x=\"0.5\" y=\"0.5\" width=\"899\" height=\"{h}\" rx=\"18\" fill=\"none\" stroke=\"#e2e8f0\"/>".format(h=height - 1),
+        "<text x=\"32\" y=\"44\" font-family=\"Inter, system-ui, sans-serif\" font-size=\"28\" font-weight=\"700\" fill=\"#334155\">Eureka Leaderboard</text>",
+        (
+            "<text x=\"32\" y=\"72\" font-family=\"Inter, system-ui, sans-serif\" "
+            "font-size=\"13\" fill=\"#64748b\">"
+            f"{summary['credited_proofs']} credited proofs · "
+            f"{summary['explicit_solver_proofs']} explicit · "
+            f"{summary['inferred_git_proofs']} inferred from git · "
+            f"{summary['credited_contributors']} contributors"
+            "</text>"
+        ),
+    ]
+    if not contributors:
+        lines.extend([
+            f"<rect x=\"32\" y=\"{top}\" width=\"836\" height=\"58\" rx=\"10\" fill=\"#f8fafc\" stroke=\"#cbd5e1\" stroke-dasharray=\"4 4\"/>",
+            f"<text x=\"56\" y=\"{top + 36}\" font-family=\"Inter, system-ui, sans-serif\" font-size=\"16\" fill=\"#64748b\">No credited proofs yet.</text>",
+        ])
+    for index, row in enumerate(contributors):
+        y = top + index * row_h
+        bar_w = max(6, int(390 * int(row["score"]) / max_score))
+        rank_color = "#fbbf24" if row["rank"] == 1 else "#94a3b8" if row["rank"] == 2 else "#b45309" if row["rank"] == 3 else "#cbd5e1"
+        solver = html_escape(str(row["display_name"]))
+        profile = row.get("profile_url")
+        profile = html_escape(str(profile)) if profile else None
+        source = html_escape(str(row["credit_source_summary"]))
+        explicit = int(row["explicit_solver_proofs"])
+        inferred = int(row["inferred_git_proofs"])
+        lines.extend([
+            f"<text x=\"34\" y=\"{y + 36}\" font-family=\"Georgia, serif\" font-size=\"24\" font-style=\"italic\" font-weight=\"700\" fill=\"{rank_color}\">{row['rank']}</text>",
+        ])
+        if profile:
+            lines.extend([
+                f"<a href=\"{profile}\">",
+                f"<text x=\"82\" y=\"{y + 26}\" font-family=\"Inter, system-ui, sans-serif\" font-size=\"17\" font-weight=\"650\" fill=\"#334155\">{solver}</text>",
+                "</a>",
+            ])
+        else:
+            lines.append(
+                f"<text x=\"82\" y=\"{y + 26}\" font-family=\"Inter, system-ui, sans-serif\" font-size=\"17\" font-weight=\"650\" fill=\"#334155\">{solver}</text>"
+            )
+        lines.extend([
+            (
+                f"<text x=\"82\" y=\"{y + 46}\" font-family=\"Inter, system-ui, sans-serif\" "
+                f"font-size=\"12\" fill=\"#64748b\">{row['credited_proofs']} proofs · "
+                f"{row['difficulty_points']} difficulty · {explicit} explicit · "
+                f"{inferred} inferred · {row['runs']} runs</text>"
+            ),
+            f"<rect x=\"320\" y=\"{y + 15}\" width=\"420\" height=\"26\" rx=\"13\" fill=\"#f1f5f9\"/>",
+            f"<rect x=\"320\" y=\"{y + 15}\" width=\"{bar_w}\" height=\"26\" rx=\"13\" fill=\"#e0f2fe\"/>",
+            f"<text x=\"760\" y=\"{y + 34}\" font-family=\"Inter, system-ui, sans-serif\" font-size=\"14\" font-weight=\"700\" fill=\"#334155\">{row['score']} pts</text>",
+            f"<text x=\"760\" y=\"{y + 50}\" font-family=\"Inter, system-ui, sans-serif\" font-size=\"10\" fill=\"#64748b\">{source}</text>",
+        ])
+    footer_y = top + rows * row_h + 22
+    lines.append(
+        f"<text x=\"32\" y=\"{footer_y}\" font-family=\"Inter, system-ui, sans-serif\" font-size=\"12\" fill=\"#64748b\">Inferred credits use git add-author history only when explicit solver provenance is missing.</text>"
+    )
+    lines.append("</svg>")
+    return "\n".join(lines) + "\n"
+
+
+def render_attribution_gaps_json(root: Path) -> str:
+    return json.dumps(
+        attribution_gaps_payload(root),
+        ensure_ascii=False,
+        indent=2,
+        sort_keys=True,
+    ) + "\n"
+
+
 def main(argv: list[str] | None = None) -> int:
     argv = sys.argv[1:] if argv is None else argv
     modes = [flag for flag in ("--check", "--write", "--json") if flag in argv]
@@ -498,14 +1043,26 @@ def main(argv: list[str] | None = None) -> int:
     root = Path(rest[0]) if rest else Path.cwd()
     markdown = render(root)
     payload = render_json(root)
+    ui_payload_json = render_ui_json(root)
+    svg = render_svg(root)
+    gaps_payload = render_attribution_gaps_json(root)
     markdown_path = root / "docs" / "leaderboard.md"
     json_path = root / "docs" / "metrics" / "community-stats.json"
+    ui_json_path = root / "docs" / "metrics" / "leaderboard-ui.json"
+    gaps_json_path = root / "docs" / "metrics" / "attribution-gaps.json"
+    svg_path = root / "docs" / "leaderboard.svg"
     if mode == "--check":
         stale = []
         if not markdown_path.is_file() or markdown_path.read_text(encoding="utf-8") != markdown:
             stale.append(markdown_path.relative_to(root).as_posix())
         if not json_path.is_file() or json_path.read_text(encoding="utf-8") != payload:
             stale.append(json_path.relative_to(root).as_posix())
+        if not ui_json_path.is_file() or ui_json_path.read_text(encoding="utf-8") != ui_payload_json:
+            stale.append(ui_json_path.relative_to(root).as_posix())
+        if not gaps_json_path.is_file() or gaps_json_path.read_text(encoding="utf-8") != gaps_payload:
+            stale.append(gaps_json_path.relative_to(root).as_posix())
+        if not svg_path.is_file() or svg_path.read_text(encoding="utf-8") != svg:
+            stale.append(svg_path.relative_to(root).as_posix())
         if stale:
             print(
                 f"{', '.join(stale)} stale — regenerate with "
@@ -519,6 +1076,9 @@ def main(argv: list[str] | None = None) -> int:
         json_path.parent.mkdir(parents=True, exist_ok=True)
         markdown_path.write_text(markdown, encoding="utf-8")
         json_path.write_text(payload, encoding="utf-8")
+        ui_json_path.write_text(ui_payload_json, encoding="utf-8")
+        gaps_json_path.write_text(gaps_payload, encoding="utf-8")
+        svg_path.write_text(svg, encoding="utf-8")
         return 0
     sys.stdout.write(payload if mode == "--json" else markdown)
     return 0

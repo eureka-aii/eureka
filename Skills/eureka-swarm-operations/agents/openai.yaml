@@ -1,0 +1,4 @@
+interface:
+  display_name: "Eureka Swarm Operations"
+  short_description: "Use Eureka swarm and run telemetry."
+  default_prompt: "Use this skill to work with the Eureka swarm protocol, agent scripts, provider adapters, prompts, and proof-run telemetry without disturbing validation gates."
