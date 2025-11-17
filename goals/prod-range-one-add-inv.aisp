@@ -1,0 +1,19 @@
+𝔸5.1.goal.prod-range-one-add-inv@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜prod-range-one-add-inv
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/prod-range-one-add-inv.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/prod-range-one-add-inv.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
