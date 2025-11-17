@@ -1,0 +1,19 @@
+𝔸5.1.goal.realization-edge-in-set@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜realization-edge-in-set
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/realization-edge-in-set.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/realization-edge-in-set.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

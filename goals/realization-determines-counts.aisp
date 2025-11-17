@@ -1,0 +1,19 @@
+𝔸5.1.goal.realization-determines-counts@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜realization-determines-counts
+  phase≜prove
+  status≜open
+  difficulty≜5
+}
+⟦Σ:Source⟧{
+  src≜backlog/realization-determines-counts.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/realization-determines-counts.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
