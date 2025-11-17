@@ -1,0 +1,9 @@
+𝔸5.1.run.four-consecutive-product-add-one-square.afnz-zbook-b336.20260614t095858710957z-c8a83ddb@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t095858710957z-c8a83ddb; goal≜four-consecutive-product-add-one-square; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜four-consecutive-product-add-one-square}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1892; ended≜2026-06-14T09:58:58Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/FourConsecutiveProductAddOneSquare.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
