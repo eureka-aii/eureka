@@ -1,0 +1,19 @@
+𝔸5.1.goal.six-dvd-three-consecutive-int@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜six-dvd-three-consecutive-int
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/six-dvd-three-consecutive-int.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/six-dvd-three-consecutive-int.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

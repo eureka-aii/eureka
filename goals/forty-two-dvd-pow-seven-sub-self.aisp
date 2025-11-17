@@ -1,0 +1,19 @@
+𝔸5.1.goal.forty-two-dvd-pow-seven-sub-self@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜forty-two-dvd-pow-seven-sub-self
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/forty-two-dvd-pow-seven-sub-self.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/forty-two-dvd-pow-seven-sub-self.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

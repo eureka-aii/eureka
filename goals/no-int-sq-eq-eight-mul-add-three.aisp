@@ -1,0 +1,19 @@
+𝔸5.1.goal.no-int-sq-eq-eight-mul-add-three@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜no-int-sq-eq-eight-mul-add-three
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/no-int-sq-eq-eight-mul-add-three.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/no-int-sq-eq-eight-mul-add-three.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
