@@ -1,0 +1,19 @@
+𝔸5.1.goal.cauchy-schwarz-three-term@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜cauchy-schwarz-three-term
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/cauchy-schwarz-three-term.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/cauchy-schwarz-three-term.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

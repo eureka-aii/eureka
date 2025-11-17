@@ -1,0 +1,19 @@
+𝔸5.1.goal.constrained-sum-sq-ge-three@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜constrained-sum-sq-ge-three
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/constrained-sum-sq-ge-three.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/constrained-sum-sq-ge-three.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
