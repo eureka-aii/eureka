@@ -1,7 +1,0 @@
-𝔸5.1.claim.four-consecutive-product-add-one-square-s1.oma-2-c50d@2026-06-14
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜four-consecutive-product-add-one-square-s1; agent≜oma-2-c50d}
-⟦Σ:Times⟧{ts≜2026-06-14T08:34:55Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
