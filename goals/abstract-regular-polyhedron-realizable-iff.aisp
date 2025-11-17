@@ -1,0 +1,19 @@
+𝔸5.1.goal.abstract-regular-polyhedron-realizable-iff@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜abstract-regular-polyhedron-realizable-iff
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/abstract-regular-polyhedron-realizable-iff.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/abstract-regular-polyhedron-realizable-iff.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
