@@ -6,7 +6,7 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**144 goals — 26 open · 4 blocked · 10 translated · 104 proved.** 12 decomposition families shown below; standalone goals are listed in the table.
+**149 goals — 31 open · 4 blocked · 10 translated · 104 proved.** 12 decomposition families shown below; standalone goals are listed in the table.
 
 Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (100 of 104 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
@@ -233,11 +233,16 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`no-nat-sq-eq-two-mul-sq-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s4.lean) | open | 1 | claude-rmt-001 | chat-bit-01 | [#440](https://github.com/agenticsnz/eureka/pull/440) | 2026-06-14 |
 | [`platonic-pairs-realizable`](https://github.com/agenticsnz/eureka/blob/main/goals/platonic-pairs-realizable.lean) | open | 3 | — | — | — | — |
 | [`prod-one-sub-inv-sq-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-one-sub-inv-sq-telescope.lean) | open | 4 | — | — | — | — |
+| [`prod-range-one-add-inv`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-range-one-add-inv.lean) | open | 3 | — | — | — | — |
 | [`product-le-quarter-of-sum-one`](https://github.com/agenticsnz/eureka/blob/main/goals/product-le-quarter-of-sum-one.lean) | open | 2 | — | — | — | — |
 | [`qm-am-three-var`](https://github.com/agenticsnz/eureka/blob/main/goals/qm-am-three-var.lean) | open | 2 | — | — | — | — |
 | [`six-dvd-three-consecutive-int`](https://github.com/agenticsnz/eureka/blob/main/goals/six-dvd-three-consecutive-int.lean) | open | 2 | — | — | — | — |
 | [`sq-add-sq-eq-three-mul-sq-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4.lean) | open | 1 | — | — | — | — |
 | [`square-of-sum-ge-three-pairwise`](https://github.com/agenticsnz/eureka/blob/main/goals/square-of-sum-ge-three-pairwise.lean) | open | 2 | — | — | — | — |
+| [`sum-icc-choose-hockey-stick`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-choose-hockey-stick.lean) | open | 3 | — | — | — | — |
+| [`sum-range-choose-sq-eq-central`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-choose-sq-eq-central.lean) | open | 4 | — | — | — | — |
+| [`sum-range-odd-cubes`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-odd-cubes.lean) | open | 3 | — | — | — | — |
+| [`sum-range-triangular-eq-tetrahedral`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-triangular-eq-tetrahedral.lean) | open | 3 | — | — | — | — |
 | [`thirty-dvd-pow-five-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/thirty-dvd-pow-five-sub-self.lean) | open | 2 | — | — | — | — |
 | [`weighted-am-gm-cubed`](https://github.com/agenticsnz/eureka/blob/main/goals/weighted-am-gm-cubed.lean) | open | 2 | — | — | — | — |
 | [`nat-sq-lt-two-pow-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow-s2.lean) | blocked | 1 | — | — | — | — |
