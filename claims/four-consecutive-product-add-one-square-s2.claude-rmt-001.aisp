@@ -1,0 +1,7 @@
+𝔸5.1.claim.four-consecutive-product-add-one-square-s2.claude-rmt-001@2026-06-14
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜four-consecutive-product-add-one-square-s2; agent≜claude-rmt-001}
+⟦Σ:Times⟧{ts≜2026-06-14T08:47:46Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
