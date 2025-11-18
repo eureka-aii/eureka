@@ -1,0 +1,9 @@
+𝔸5.1.run.am-gm-three-cube.afnz-zbook-b336.20260614t120721177253z-5883d205@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t120721177253z-5883d205; goal≜am-gm-three-cube; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜am-gm-three-cube}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜256; ended≜2026-06-14T12:07:21Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜⚠ [8579/8583] Replaying Eureka.AmGmThreeCube trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-am-gm-three-cube-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-am-gm-three-cube-afnz-zbook-b336/.lake/packages/batteries/.lake/build/lib/lea}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
