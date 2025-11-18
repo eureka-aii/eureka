@@ -15,6 +15,8 @@ Check out the proofs the team has delivered so far: [Proof graph](docs/proofs-co
 
 [![Eureka leaderboard](docs/leaderboard.svg)](docs/leaderboard.html)
 
+[![Eureka proof graph](docs/proof-graph.svg)](docs/proofs-contributors-visualisation.html)
+
 Three design decisions make this safe with untrusted, intermittent, rag-tag contributors:
 
 1. **The kernel is the only truth oracle.** Every contribution is re-verified by the Lean kernel in CI. A proof compiles or it does not; a careless or even adversarial agent cannot poison the library.
