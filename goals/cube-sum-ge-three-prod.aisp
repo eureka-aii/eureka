@@ -1,0 +1,19 @@
+𝔸5.1.goal.cube-sum-ge-three-prod@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜cube-sum-ge-three-prod
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/cube-sum-ge-three-prod.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/cube-sum-ge-three-prod.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

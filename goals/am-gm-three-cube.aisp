@@ -1,0 +1,19 @@
+𝔸5.1.goal.am-gm-three-cube@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜am-gm-three-cube
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/am-gm-three-cube.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/am-gm-three-cube.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
