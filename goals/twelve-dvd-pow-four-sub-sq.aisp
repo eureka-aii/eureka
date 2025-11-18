@@ -1,0 +1,19 @@
+𝔸5.1.goal.twelve-dvd-pow-four-sub-sq@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜twelve-dvd-pow-four-sub-sq
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/twelve-dvd-pow-four-sub-sq.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/twelve-dvd-pow-four-sub-sq.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

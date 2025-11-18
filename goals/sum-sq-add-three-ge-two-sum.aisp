@@ -1,0 +1,19 @@
+𝔸5.1.goal.sum-sq-add-three-ge-two-sum@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-sq-add-three-ge-two-sum
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-sq-add-three-ge-two-sum.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-sq-add-three-ge-two-sum.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
