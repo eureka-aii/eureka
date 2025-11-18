@@ -1,0 +1,9 @@
+𝔸5.1.run.nat-sq-lt-two-pow-s2-s3.afnz-zbook-b336.20260614t104906410055z-7d8b1152@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t104906410055z-7d8b1152; goal≜nat-sq-lt-two-pow-s2-s3; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜nat-sq-lt-two-pow-s2-s3}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜178; ended≜2026-06-14T10:49:06Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8550/8584] Running Mathlib.Data.Nat.Prime error: no such file or directory (error code: 4294967294) file: /home/chris/.eureka/work/prove-nat-sq-lt-two-pow-s2-s3-afnz-zbook-b336/.lake/packages/mathlib/Mathlib/Data/Nat/Prime.lean ✖ [8551/8584] Running Eureka.NatSqLtTwoPowS2S3 }
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
