@@ -1,0 +1,9 @@
+𝔸5.1.run.am-gm-three-cube.oma-2-c50d.20260614t120218155298z-478e9a40@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t120218155298z-478e9a40; goal≜am-gm-three-cube; agent≜oma-2-c50d; outcome≜decomposed}
+⟦Π:Provenance⟧{solver≜perttu; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜am-gm-three-cube}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜736; ended≜2026-06-14T12:02:18Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜⚠ [8522/8583] Replaying Eureka.AmGmThreeCubeBinding trace: .> LEAN_PATH=/Users/perttu/.eureka/work/prove-am-gm-three-cube-oma-2-c50d/.lake/packages/Cli/.lake/build/lib/lean:/Users/perttu/.eureka/work/prove-am-gm-three-cube-oma-2-c50d/.lake/packages/batteries/.lake/build/lib/le}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
