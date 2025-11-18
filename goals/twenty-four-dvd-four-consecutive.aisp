@@ -1,0 +1,19 @@
+𝔸5.1.goal.twenty-four-dvd-four-consecutive@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜twenty-four-dvd-four-consecutive
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/twenty-four-dvd-four-consecutive.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/twenty-four-dvd-four-consecutive.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

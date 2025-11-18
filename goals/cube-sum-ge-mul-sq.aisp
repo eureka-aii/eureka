@@ -1,0 +1,19 @@
+𝔸5.1.goal.cube-sum-ge-mul-sq@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜cube-sum-ge-mul-sq
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/cube-sum-ge-mul-sq.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/cube-sum-ge-mul-sq.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
