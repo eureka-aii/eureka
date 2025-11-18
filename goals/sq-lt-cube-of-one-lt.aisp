@@ -1,0 +1,19 @@
+𝔸5.1.goal.sq-lt-cube-of-one-lt@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sq-lt-cube-of-one-lt
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sq-lt-cube-of-one-lt.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sq-lt-cube-of-one-lt.lean
+  sha≜∅
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
