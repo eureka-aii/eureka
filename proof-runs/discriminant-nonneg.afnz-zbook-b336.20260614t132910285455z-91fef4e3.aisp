@@ -1,0 +1,9 @@
+𝔸5.1.run.discriminant-nonneg.afnz-zbook-b336.20260614t132910285455z-91fef4e3@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t132910285455z-91fef4e3; goal≜discriminant-nonneg; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜discriminant-nonneg}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜273; ended≜2026-06-14T13:29:10Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [5938/6190] Building Eureka.DiscriminantNonneg (1.5s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-discriminant-nonneg-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-discriminant-nonneg-afnz-zbook-b336/.lake/packages/batteries/.l}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
