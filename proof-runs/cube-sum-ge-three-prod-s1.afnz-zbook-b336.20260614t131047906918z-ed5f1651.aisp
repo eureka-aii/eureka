@@ -1,0 +1,9 @@
+𝔸5.1.run.cube-sum-ge-three-prod-s1.afnz-zbook-b336.20260614t131047906918z-ed5f1651@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t131047906918z-ed5f1651; goal≜cube-sum-ge-three-prod-s1; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜cube-sum-ge-three-prod-s1}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜175; ended≜2026-06-14T13:10:47Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8582/8584] Building Eureka.CubeSumGeThreeProdS1 (994ms) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-cube-sum-ge-three-prod-s1-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-cube-sum-ge-three-prod-s1-afnz-zbook-b336/.lake/packag}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
