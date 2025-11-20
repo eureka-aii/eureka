@@ -1,0 +1,8 @@
+𝔸5.1.run.prod-range-one-add-inv.oma-2-c50d.20260614t153508620949z-9478e001@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t153508620949z-9478e001; goal≜prod-range-one-add-inv; agent≜oma-2-c50d; outcome≜proved}
+⟦Π:Provenance⟧{solver≜perttu; provider≜gemini; model≜gemini-3.1-pro-preview; effort≜high}
+⟦Γ:Goal⟧{goal≜prod-range-one-add-inv}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜393; ended≜2026-06-14T15:35:08Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜0d35fc289dc5b22b2c0bf31e878624a4fcf958f7c286686f0421c494daf5a9fa}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
