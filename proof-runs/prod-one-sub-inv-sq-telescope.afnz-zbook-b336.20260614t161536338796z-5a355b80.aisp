@@ -1,0 +1,9 @@
+𝔸5.1.run.prod-one-sub-inv-sq-telescope.afnz-zbook-b336.20260614t161536338796z-5a355b80@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t161536338796z-5a355b80; goal≜prod-one-sub-inv-sq-telescope; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜prod-one-sub-inv-sq-telescope}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1953; ended≜2026-06-14T16:15:36Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8586/8588] Building Eureka.ProdOneSubInvSqTelescope (3.1s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-prod-one-sub-inv-sq-telescope-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-prod-one-sub-inv-sq-telescope-afnz-zbook-b336/.}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
