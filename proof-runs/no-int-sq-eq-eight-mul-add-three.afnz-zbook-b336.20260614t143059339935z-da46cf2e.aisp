@@ -1,0 +1,9 @@
+𝔸5.1.run.no-int-sq-eq-eight-mul-add-three.afnz-zbook-b336.20260614t143059339935z-da46cf2e@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t143059339935z-da46cf2e; goal≜no-int-sq-eq-eight-mul-add-three; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜no-int-sq-eq-eight-mul-add-three}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜153; ended≜2026-06-14T14:30:59Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/NoIntSqEqEightMulAddThree.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
