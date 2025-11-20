@@ -1,0 +1,9 @@
+𝔸5.1.run.no-nat-sq-eq-two-mul-sq-s1.afnz-zbook-b336.20260614t143648021050z-52a67bc7@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t143648021050z-52a67bc7; goal≜no-nat-sq-eq-two-mul-sq-s1; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜no-nat-sq-eq-two-mul-sq-s1}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜244; ended≜2026-06-14T14:36:48Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8586/8588] Building Eureka.NoNatSqEqTwoMulSqS1 (3.1s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-no-nat-sq-eq-two-mul-sq-s1-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-no-nat-sq-eq-two-mul-sq-s1-afnz-zbook-b336/.lake/packag}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
