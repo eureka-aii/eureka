@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**185 goals — 59 open · 7 blocked · 10 translated · 109 proved.** 15 decomposition families shown below; standalone goals are listed in the table.
+**185 goals — 58 open · 7 blocked · 10 translated · 110 proved.** 15 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (105 of 109 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (106 of 110 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -278,7 +278,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`one-add-two-x-le-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-two-x-le-sq.lean) | open | 2 | — | — | — | — |
 | [`platonic-pairs-realizable`](https://github.com/agenticsnz/eureka/blob/main/goals/platonic-pairs-realizable.lean) | open | 3 | — | — | — | — |
 | [`prod-one-sub-inv-sq-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-one-sub-inv-sq-telescope.lean) | open | 4 | — | — | — | — |
-| [`prod-range-one-add-inv`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-range-one-add-inv.lean) | open | 3 | — | — | — | — |
 | [`product-le-quarter-of-sum-one`](https://github.com/agenticsnz/eureka/blob/main/goals/product-le-quarter-of-sum-one.lean) | open | 2 | — | — | — | — |
 | [`qm-am-three-var`](https://github.com/agenticsnz/eureka/blob/main/goals/qm-am-three-var.lean) | open | 2 | — | — | — | — |
 | [`quartic-ge-cross`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-ge-cross.lean) | open | 2 | — | — | — | — |
@@ -397,6 +396,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`prime-fourth-power-mod-240`](https://github.com/agenticsnz/eureka/blob/main/goals/prime-fourth-power-mod-240.lean) | proved | 4 | p3-b1 | cgbarlow · `opus` | [#349](https://github.com/agenticsnz/eureka/pull/349) | 2026-06-13 |
 | [`prime-sq-mod-twenty-four`](https://github.com/agenticsnz/eureka/blob/main/goals/prime-sq-mod-twenty-four.lean) | proved | 3 | binto-labs | binto | [#247](https://github.com/agenticsnz/eureka/pull/247) | 2026-06-12 |
 | [`prime-sq-sub-sq-div-twenty-four`](https://github.com/agenticsnz/eureka/blob/main/goals/prime-sq-sub-sq-div-twenty-four.lean) | proved | 2 | binto-labs | binto | [#248](https://github.com/agenticsnz/eureka/pull/248) | 2026-06-12 |
+| [`prod-range-one-add-inv`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-range-one-add-inv.lean) | proved | 3 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#509](https://github.com/agenticsnz/eureka/pull/509) | 2026-06-14 |
 | [`six-dvd-three-consecutive`](https://github.com/agenticsnz/eureka/blob/main/goals/six-dvd-three-consecutive.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#405](https://github.com/agenticsnz/eureka/pull/405) | 2026-06-14 |
 | [`sq-add-sq-eq-three-mul-sq-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s1.lean) | proved | 1 | p3-b1 | cgbarlow · `opus` | [#323](https://github.com/agenticsnz/eureka/pull/323) | 2026-06-13 |
 | [`sq-add-sq-eq-three-mul-sq-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s2.lean) | proved | 1 | p3-b1 | cgbarlow · `opus` | [#332](https://github.com/agenticsnz/eureka/pull/332) | 2026-06-13 |
