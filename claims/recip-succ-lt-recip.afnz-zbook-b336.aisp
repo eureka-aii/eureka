@@ -1,7 +1,0 @@
-𝔸5.1.claim.recip-succ-lt-recip.afnz-zbook-b336@2026-06-14
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜recip-succ-lt-recip; agent≜afnz-zbook-b336}
-⟦Σ:Times⟧{ts≜2026-06-14T17:48:51Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
