@@ -1,0 +1,9 @@
+𝔸5.1.run.realization-edge-in-set.afnz-zbook-b336.20260614t171458177433z-2568db02@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t171458177433z-2568db02; goal≜realization-edge-in-set; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜realization-edge-in-set}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜225; ended≜2026-06-14T17:14:58Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/RealizationEdgeInSet.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
