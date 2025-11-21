@@ -1,0 +1,9 @@
+𝔸5.1.run.quartic-ge-cross.afnz-zbook-b336.20260614t163125597905z-dacaeeca@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t163125597905z-dacaeeca; goal≜quartic-ge-cross; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜quartic-ge-cross}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜181; ended≜2026-06-14T16:31:25Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8509/8590] Running Mathlib.Algebra.Order.Ring.ZeroLEOne error: no such file or directory (error code: 4294967294) file: /home/chris/.eureka/work/prove-quartic-ge-cross-afnz-zbook-b336/.lake/packages/mathlib/Mathlib/Algebra/Order/Ring/ZeroLEOne.lean ✖ [8510/8590] Running Unsor}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
