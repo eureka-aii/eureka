@@ -1,0 +1,9 @@
+𝔸5.1.run.sum-icc-choose-hockey-stick.adam91holt.20260614t190436696195z-fe70d1d3@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t190436696195z-fe70d1d3; goal≜sum-icc-choose-hockey-stick; agent≜adam91holt; outcome≜decomposed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜sum-icc-choose-hockey-stick}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜160; ended≜2026-06-14T19:04:36Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/SumIccChooseHockeyStick.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
