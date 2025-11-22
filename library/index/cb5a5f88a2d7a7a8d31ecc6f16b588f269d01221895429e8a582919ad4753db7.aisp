@@ -1,0 +1,8 @@
+𝔸5.1.lemma.cb5a5f88a2d7@2026-06-14
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜cb5a5f88a2d7a7a8d31ecc6f16b588f269d01221895429e8a582919ad4753db7; goal≜sum-four-pow-ge-sq-prod-s2; name≜cyclic_half_sum_fourth_eq_sum_fourth}
+⟦Σ:Source⟧{src≜goals/sum-four-pow-ge-sq-prod-s2.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜afnz-zbook-b336; provider≜openai; model≜leanstral-2603; effort≜high; attempts≜1; solve_s≜1061}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
