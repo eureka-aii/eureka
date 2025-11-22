@@ -1,0 +1,9 @@
+𝔸5.1.run.sum-four-sq-ge-two-cross.adam91holt.20260614t190244980318z-17e4f609@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t190244980318z-17e4f609; goal≜sum-four-sq-ge-two-cross; agent≜adam91holt; outcome≜decomposed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜sum-four-sq-ge-two-cross}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜109; ended≜2026-06-14T19:02:45Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/SumFourSqGeTwoCross.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
