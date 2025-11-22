@@ -1,0 +1,19 @@
+𝔸5.1.goal.nat-add-left-cancel@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜nat-add-left-cancel
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/nat-add-left-cancel.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/nat-add-left-cancel.lean
+  sha≜380a0ee8fbc944d64f493c3752a64c931dffeec0ab3155c7ae3b4fc185682718
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

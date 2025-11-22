@@ -1,0 +1,20 @@
+𝔸5.1.goal.nat-mul-add-distrib@2026-06-10
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜nat-mul-add-distrib
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/nat-mul-add-distrib.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/nat-mul-add-distrib.lean
+  sha≜2166b87af84d786d8ef505ccdb44469764492cc72dbb54b3e1b0d40af58559f1
+  aff≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

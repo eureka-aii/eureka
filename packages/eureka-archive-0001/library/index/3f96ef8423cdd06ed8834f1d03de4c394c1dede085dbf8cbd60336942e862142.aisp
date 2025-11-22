@@ -1,0 +1,7 @@
+𝔸5.1.lemma.3f96ef8423cd@2026-06-12
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜3f96ef8423cdd06ed8834f1d03de4c394c1dede085dbf8cbd60336942e862142; goal≜sum-range-sq-even; name≜sum_range_sq_even}
+⟦Σ:Source⟧{src≜goals/sum-range-sq-even.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

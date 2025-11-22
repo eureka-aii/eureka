@@ -1,0 +1,7 @@
+𝔸5.1.lemma.2059c57d9a7b@2026-06-10
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜2059c57d9a7b198bfadc35a77687708d459d91fa4c8b8612211d9fbfa0260508; goal≜nat-add-assoc-thm; name≜nat_add_assoc_thm}
+⟦Σ:Source⟧{src≜goals/nat-add-assoc-thm.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

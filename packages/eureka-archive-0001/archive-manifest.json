@@ -1,0 +1,109 @@
+{
+  "block_id": "eureka-archive-0001",
+  "target_size": 40,
+  "proof_count": 40,
+  "status": "draft",
+  "source_commit": "a5dc131f20a90b56d35b471c0afe0b6d645d2ab2",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "Initial ADR-041 proof archive block.",
+    "This draft copies the selected proofs and provenance metadata but does not remove them from the active package.",
+    "Validation remains pending until archive-boundary Gate A support lands."
+  ],
+  "goals": [
+    {"goal": "alternating-sum-naturals", "module": "Eureka.AlternatingSumNaturals"},
+    {"goal": "and-comm-imp", "module": "Eureka.AndCommImp"},
+    {"goal": "factorial-telescope-sum", "module": "Eureka.FactorialTelescopeSum"},
+    {"goal": "int-add-neg", "module": "Eureka.IntAddNeg"},
+    {"goal": "int-neg-neg", "module": "Eureka.IntNegNeg"},
+    {"goal": "int-sub-eq-add-neg", "module": "Eureka.IntSubEqAddNeg"},
+    {"goal": "list-reverse-reverse", "module": "Eureka.ListReverseReverse"},
+    {"goal": "nat-add-assoc-thm", "module": "Eureka.NatAddAssocThm"},
+    {"goal": "nat-add-comm-thm", "module": "Eureka.NatAddCommThm"},
+    {"goal": "nat-add-left-cancel", "module": "Eureka.NatAddLeftCancel"},
+    {"goal": "nat-add-zero-thm", "module": "Eureka.NatAddZeroThm"},
+    {"goal": "nat-dvd-refl", "module": "Eureka.NatDvdRefl"},
+    {"goal": "nat-even-or-odd", "module": "Eureka.NatEvenOrOdd"},
+    {"goal": "nat-gcd-comm", "module": "Eureka.NatGcdComm"},
+    {"goal": "nat-le-add-right", "module": "Eureka.NatLeAddRight"},
+    {"goal": "nat-le-succ", "module": "Eureka.NatLeSucc"},
+    {"goal": "nat-mul-add-distrib", "module": "Eureka.NatMulAddDistrib"},
+    {"goal": "nat-mul-comm-thm", "module": "Eureka.NatMulCommThm"},
+    {"goal": "nat-mul-one-thm", "module": "Eureka.NatMulOneThm"},
+    {"goal": "nat-mul-zero-thm", "module": "Eureka.NatMulZeroThm"},
+    {"goal": "nat-zero-le", "module": "Eureka.NatZeroLe"},
+    {"goal": "nicomachus-sum-cubes", "module": "Eureka.NicomachusSumCubes"},
+    {"goal": "nicomachus-sum-cubes-triangular", "module": "Eureka.NicomachusSumCubesTriangular"},
+    {"goal": "cube-eq-triangular-sq-diff", "module": "Eureka.CubeEqTriangularSqDiff"},
+    {"goal": "sum-range-cube-even", "module": "Eureka.SumRangeCubeEven"},
+    {"goal": "not-prime-pow-four-add-four", "module": "Eureka.NotPrimePowFourAddFour"},
+    {"goal": "or-comm-imp", "module": "Eureka.OrCommImp"},
+    {"goal": "sum-range-fib-sq", "module": "Eureka.SumRangeFibSq"},
+    {"goal": "sum-range-odd-eq-sq", "module": "Eureka.SumRangeOddEqSq"},
+    {"goal": "sum-range-pow-four-closed-form", "module": "Eureka.SumRangePowFourClosedForm"},
+    {"goal": "sum-range-pow-four-triangular-form", "module": "Eureka.SumRangePowFourTriangularForm"},
+    {"goal": "sum-range-sq-closed-form", "module": "Eureka.SumRangeSqClosedForm"},
+    {"goal": "sum-range-sq-triangular-form", "module": "Eureka.SumRangeSqTriangularForm"},
+    {"goal": "sum-range-sq-odd-closed-form", "module": "Eureka.SumRangeSqOddClosedForm"},
+    {"goal": "binder-shape-canary", "module": "Eureka.BinderShapeCanary"},
+    {"goal": "sum-range-cube-odd", "module": "Eureka.SumRangeCubeOdd"},
+    {"goal": "sum-range-mul-two-pow", "module": "Eureka.SumRangeMulTwoPow"},
+    {"goal": "sum-range-pentagonal-closed-form", "module": "Eureka.SumRangePentagonalClosedForm"},
+    {"goal": "sum-range-pronic", "module": "Eureka.SumRangePronic"},
+    {"goal": "sum-range-sq-even", "module": "Eureka.SumRangeSqEven"}
+  ],
+  "deferred_groups": [
+    [
+      "platonic-schlafli-core",
+      "platonic-schlafli-core-s1",
+      "platonic-schlafli-core-s1-s1",
+      "platonic-schlafli-core-s1-s1-s1",
+      "platonic-schlafli-core-s1-s1-s2",
+      "platonic-schlafli-core-s1-s2",
+      "platonic-schlafli-core-s1-s3",
+      "platonic-schlafli-core-s2",
+      "platonic-schlafli-core-s2-s1",
+      "platonic-schlafli-core-s2-s2",
+      "platonic-schlafli-core-s2-s3",
+      "platonic-schlafli-core-s3",
+      "platonic-schlafli-core-s4",
+      "abstract-regular-polyhedron-classification"
+    ],
+    [
+      "euclid-perfect-numbers-s1",
+      "euclid-perfect-numbers-s2",
+      "euclid-perfect-numbers-s3",
+      "euclid-perfect-numbers-s4",
+      "euclid-perfect-numbers-s5",
+      "euclid-perfect-numbers-s6",
+      "euclid-perfect-numbers"
+    ],
+    [
+      "odd-sq-mod-eight",
+      "prime-sq-mod-twenty-four",
+      "prime-sq-sub-sq-div-twenty-four",
+      "sq-mod-three",
+      "fourth-power-mod-five",
+      "fourth-power-mod-five-s1",
+      "fourth-power-mod-five-s2",
+      "fourth-power-mod-three",
+      "odd-fourth-power-mod-sixteen",
+      "prime-fourth-power-mod-240"
+    ],
+    [
+      "sum-range-pow-five-closed-form",
+      "sum-range-pow-seven-faulhaber-triangular",
+      "sum-range-pow-five-faulhaber-triangular",
+      "sum-range-pow-seven-closed-form",
+      "sum-range-pow-five-add-pow-seven"
+    ],
+    [
+      "sum-range-recip-pronic",
+      "sum-range-recip-triangular"
+    ]
+  ]
+}

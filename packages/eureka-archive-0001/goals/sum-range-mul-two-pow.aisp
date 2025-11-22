@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-mul-two-pow@2026-06-12
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-mul-two-pow
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-mul-two-pow.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-mul-two-pow.lean
+  sha≜eab96a0af1f5d7b3057d87636fb05b2ed3ea1c877df453db5baeb0e0115d98be
+  aff≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
