@@ -1,0 +1,8 @@
+𝔸5.1.lemma.32a80d4111eb@2026-06-14
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜32a80d4111ebbcabab758b7e86fb01c4a3792c8f69b37d66ec904bd6dd702d51; goal≜sum-four-sq-ge-two-cross-s1; name≜real_two_mul_le_add_sq}
+⟦Σ:Source⟧{src≜goals/sum-four-sq-ge-two-cross-s1.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜yarcles; agent≜steves-mac-mini-50c1; provider≜claude; model≜opus; attempts≜1; solve_s≜463}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
