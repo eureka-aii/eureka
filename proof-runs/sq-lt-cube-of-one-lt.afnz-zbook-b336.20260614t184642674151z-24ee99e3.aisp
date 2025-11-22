@@ -1,0 +1,9 @@
+𝔸5.1.run.sq-lt-cube-of-one-lt.afnz-zbook-b336.20260614t184642674151z-24ee99e3@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t184642674151z-24ee99e3; goal≜sq-lt-cube-of-one-lt; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜sq-lt-cube-of-one-lt}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜231; ended≜2026-06-14T18:46:42Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜⚠ [8583/8589] Replaying Eureka.SqLtCubeOfOneLtBinding trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-sq-lt-cube-of-one-lt-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-sq-lt-cube-of-one-lt-afnz-zbook-b336/.lake/packages/batteries/.l}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
