@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-icc-choose-hockey-stick-s1.sovereign-engine@2026-06-14
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-icc-choose-hockey-stick-s1; agent≜sovereign-engine}
+⟦Σ:Times⟧{ts≜2026-06-14T19:58:19Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
