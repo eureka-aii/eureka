@@ -1,0 +1,9 @@
+𝔸5.1.run.square-of-sum-ge-three-pairwise.afnz-zbook-b336.20260614t190040354045z-36632fee@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t190040354045z-36632fee; goal≜square-of-sum-ge-three-pairwise; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜square-of-sum-ge-three-pairwise}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜390; ended≜2026-06-14T19:00:40Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8540/8569] Running Mathlib.Algebra.Order.Ring error: no such file or directory (error code: 4294967294) file: /home/chris/.eureka/work/prove-square-of-sum-ge-three-pairwise-afnz-zbook-b336/.lake/packages/mathlib/Mathlib/Algebra/Order/Ring.lean ✖ [8541/8569] Running Eureka.Sq}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
