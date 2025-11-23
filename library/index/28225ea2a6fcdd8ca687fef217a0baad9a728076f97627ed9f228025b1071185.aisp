@@ -1,0 +1,8 @@
+𝔸5.1.lemma.28225ea2a6fc@2026-06-14
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜28225ea2a6fcdd8ca687fef217a0baad9a728076f97627ed9f228025b1071185; goal≜sum-four-sq-ge-two-cross-s2; name≜add_pairwise_cross_bounds}
+⟦Σ:Source⟧{src≜goals/sum-four-sq-ge-two-cross-s2.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜afnz-zbook-b336; provider≜openai; model≜leanstral-2603; effort≜high; attempts≜1; solve_s≜487}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

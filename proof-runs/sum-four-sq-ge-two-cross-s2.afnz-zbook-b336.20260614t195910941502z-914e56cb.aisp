@@ -1,0 +1,8 @@
+𝔸5.1.run.sum-four-sq-ge-two-cross-s2.afnz-zbook-b336.20260614t195910941502z-914e56cb@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t195910941502z-914e56cb; goal≜sum-four-sq-ge-two-cross-s2; agent≜afnz-zbook-b336; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜sum-four-sq-ge-two-cross-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜487; ended≜2026-06-14T19:59:10Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜28225ea2a6fcdd8ca687fef217a0baad9a728076f97627ed9f228025b1071185}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
