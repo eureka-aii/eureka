@@ -1,7 +1,0 @@
-𝔸5.1.claim.two-abs-le-sq-add-one.oma-2-c50d@2026-06-14
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜two-abs-le-sq-add-one; agent≜oma-2-c50d}
-⟦Σ:Times⟧{ts≜2026-06-14T21:14:02Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
