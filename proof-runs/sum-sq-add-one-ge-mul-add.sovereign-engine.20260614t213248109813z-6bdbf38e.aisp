@@ -1,0 +1,9 @@
+𝔸5.1.run.sum-sq-add-one-ge-mul-add.sovereign-engine.20260614t213248109813z-6bdbf38e@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t213248109813z-6bdbf38e; goal≜sum-sq-add-one-ge-mul-add; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜sum-sq-add-one-ge-mul-add}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1932; ended≜2026-06-14T21:32:48Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/SumSqAddOneGeMulAdd.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
