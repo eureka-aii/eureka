@@ -1,7 +1,0 @@
-𝔸5.1.claim.sum-sq-add-one-ge-mul-add.sovereign-engine@2026-06-14
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sum-sq-add-one-ge-mul-add; agent≜sovereign-engine}
-⟦Σ:Times⟧{ts≜2026-06-14T20:58:56Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
