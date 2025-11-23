@@ -1,0 +1,8 @@
+𝔸5.1.run.thirty-dvd-pow-five-sub-self.oma-2-c50d.20260614t211053590718z-bfb92c07@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t211053590718z-bfb92c07; goal≜thirty-dvd-pow-five-sub-self; agent≜oma-2-c50d; outcome≜proved}
+⟦Π:Provenance⟧{solver≜perttu; provider≜gemini; model≜gemini-3.1-pro-preview; effort≜high}
+⟦Γ:Goal⟧{goal≜thirty-dvd-pow-five-sub-self}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜230; ended≜2026-06-14T21:10:53Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜b67301de97d17cb508b78c10b5685c3f4e522be557ad2ebf8930f025783cf836}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
