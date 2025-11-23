@@ -1,0 +1,9 @@
+𝔸5.1.run.sum-range-choose-sq-eq-central.afnz-zbook-b336.20260614t205237923917z-3a970afe@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t205237923917z-3a970afe; goal≜sum-range-choose-sq-eq-central; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜sum-range-choose-sq-eq-central}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜174; ended≜2026-06-14T20:52:37Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8590/8592] Building Eureka.SumRangeChooseSqEqCentral (1.4s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-sum-range-choose-sq-eq-central-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-sum-range-choose-sq-eq-central-afnz-zbook-b33}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
