@@ -1,7 +1,0 @@
-𝔸5.1.claim.sq-sum-le-two-mul-sum-sq.claude-rmt-001@2026-06-14
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sq-sum-le-two-mul-sum-sq; agent≜claude-rmt-001}
-⟦Σ:Times⟧{ts≜2026-06-14T21:18:43Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
