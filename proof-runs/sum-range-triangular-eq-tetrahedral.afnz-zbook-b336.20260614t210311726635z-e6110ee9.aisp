@@ -1,0 +1,8 @@
+𝔸5.1.run.sum-range-triangular-eq-tetrahedral.afnz-zbook-b336.20260614t210311726635z-e6110ee9@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t210311726635z-e6110ee9; goal≜sum-range-triangular-eq-tetrahedral; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜sum-range-triangular-eq-tetrahedral}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜198; ended≜2026-06-14T21:03:11Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
