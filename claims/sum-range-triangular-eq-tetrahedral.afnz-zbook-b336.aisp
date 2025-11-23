@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-range-triangular-eq-tetrahedral.afnz-zbook-b336@2026-06-14
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-range-triangular-eq-tetrahedral; agent≜afnz-zbook-b336}
+⟦Σ:Times⟧{ts≜2026-06-14T20:58:21Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
