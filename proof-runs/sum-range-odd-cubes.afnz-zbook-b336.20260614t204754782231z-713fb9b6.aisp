@@ -1,0 +1,9 @@
+𝔸5.1.run.sum-range-odd-cubes.afnz-zbook-b336.20260614t204754782231z-713fb9b6@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t204754782231z-713fb9b6; goal≜sum-range-odd-cubes; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜sum-range-odd-cubes}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1967; ended≜2026-06-14T20:47:54Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8589/8591] Building Eureka.SumRangeOddCubes (3.4s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-sum-range-odd-cubes-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-sum-range-odd-cubes-afnz-zbook-b336/.lake/packages/batteries/.lak}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
