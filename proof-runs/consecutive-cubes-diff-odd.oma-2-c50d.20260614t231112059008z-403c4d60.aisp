@@ -1,0 +1,9 @@
+𝔸5.1.run.consecutive-cubes-diff-odd.oma-2-c50d.20260614t231112059008z-403c4d60@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t231112059008z-403c4d60; goal≜consecutive-cubes-diff-odd; agent≜oma-2-c50d; outcome≜failed}
+⟦Π:Provenance⟧{solver≜perttu; provider≜gemini; model≜gemini-3.1-pro-preview; effort≜max}
+⟦Γ:Goal⟧{goal≜consecutive-cubes-diff-odd}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜926; ended≜2026-06-14T23:11:12Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(could not emit binding obligation)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
