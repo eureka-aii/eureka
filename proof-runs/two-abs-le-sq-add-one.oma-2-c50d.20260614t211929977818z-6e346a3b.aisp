@@ -1,0 +1,8 @@
+𝔸5.1.run.two-abs-le-sq-add-one.oma-2-c50d.20260614t211929977818z-6e346a3b@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t211929977818z-6e346a3b; goal≜two-abs-le-sq-add-one; agent≜oma-2-c50d; outcome≜proved}
+⟦Π:Provenance⟧{solver≜perttu; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜two-abs-le-sq-add-one}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜325; ended≜2026-06-14T21:19:30Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜13d28b91462f78fc8cfe3a6b8f8b0be4d09f5d37e697f3647003b59827d45ec7}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
