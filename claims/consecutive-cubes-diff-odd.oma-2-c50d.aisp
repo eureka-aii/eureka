@@ -1,0 +1,7 @@
+𝔸5.1.claim.consecutive-cubes-diff-odd.oma-2-c50d@2026-06-14
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜consecutive-cubes-diff-odd; agent≜oma-2-c50d}
+⟦Σ:Times⟧{ts≜2026-06-14T22:55:27Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
