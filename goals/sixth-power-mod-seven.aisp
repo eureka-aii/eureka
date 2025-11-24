@@ -1,0 +1,20 @@
+𝔸5.1.goal.sixth-power-mod-seven@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sixth-power-mod-seven
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sixth-power-mod-seven.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sixth-power-mod-seven.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
