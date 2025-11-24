@@ -1,7 +1,0 @@
-𝔸5.1.lemma.799e2d333a98@2026-06-12
-γ≔eureka.lemma.index
-⟦Ω:Lemma⟧{sha≜799e2d333a987a15f4a2561140f0db1d7e791ec1b60178340deea88edbbe8b1b; goal≜binder-shape-canary; name≜binder_shape_canary}
-⟦Σ:Source⟧{src≜goals/binder-shape-canary.lean}
-⟦Γ:Tags⟧{tags≜⟨⟩}
-⟦Λ:Meta⟧{use≜0; aff≜0}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

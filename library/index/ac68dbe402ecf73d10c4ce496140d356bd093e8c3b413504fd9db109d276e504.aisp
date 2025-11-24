@@ -1,7 +1,0 @@
-𝔸5.1.lemma.ac68dbe402ec@2026-06-12
-γ≔eureka.lemma.index
-⟦Ω:Lemma⟧{sha≜ac68dbe402ecf73d10c4ce496140d356bd093e8c3b413504fd9db109d276e504; goal≜sum-range-pronic; name≜sum_range_pronic}
-⟦Σ:Source⟧{src≜goals/sum-range-pronic.lean}
-⟦Γ:Tags⟧{tags≜⟨⟩}
-⟦Λ:Meta⟧{use≜0; aff≜0}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

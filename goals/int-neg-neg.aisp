@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜int-neg-neg
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/int-neg-neg.md
+  src≜packages/eureka-archive-0001/backlog/int-neg-neg.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/int-neg-neg.lean
+  lean≜packages/eureka-archive-0001/goals/int-neg-neg.lean
   sha≜de428d34a5ec356cde53158021c48abdb48b8ebb9bf82f9f7e9ba5d822e8b1db
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-range-pow-four-triangular-form
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-range-pow-four-triangular-form.md
+  src≜packages/eureka-archive-0001/backlog/sum-range-pow-four-triangular-form.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨sum-range-pow-four-closed-form⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-range-pow-four-triangular-form.lean
+  lean≜packages/eureka-archive-0001/goals/sum-range-pow-four-triangular-form.lean
   sha≜32ff577c2342b4224b3b5e649950158456ff35633e292f242e39574e36244a3a
   aff≜1
 }

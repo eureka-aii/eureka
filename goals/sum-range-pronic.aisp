@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-range-pronic
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-range-pronic.md
+  src≜packages/eureka-archive-0001/backlog/sum-range-pronic.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-range-pronic.lean
+  lean≜packages/eureka-archive-0001/goals/sum-range-pronic.lean
   sha≜ac68dbe402ecf73d10c4ce496140d356bd093e8c3b413504fd9db109d276e504
   aff≜1
 }

@@ -1,7 +1,0 @@
-𝔸5.1.lemma.5000dc0c5697@2026-06-10
-γ≔eureka.lemma.index
-⟦Ω:Lemma⟧{sha≜5000dc0c5697859b78f31e4174bac15885a37a19e2ded99ec0ede13b6a9e9459; goal≜list-reverse-reverse; name≜list_reverse_reverse_thm}
-⟦Σ:Source⟧{src≜goals/list-reverse-reverse.lean}
-⟦Γ:Tags⟧{tags≜⟨⟩}
-⟦Λ:Meta⟧{use≜0; aff≜0}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

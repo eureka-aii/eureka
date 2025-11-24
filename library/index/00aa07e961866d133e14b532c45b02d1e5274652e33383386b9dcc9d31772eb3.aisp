@@ -1,7 +1,0 @@
-𝔸5.1.lemma.00aa07e96186@2026-06-12
-γ≔eureka.lemma.index
-⟦Ω:Lemma⟧{sha≜00aa07e961866d133e14b532c45b02d1e5274652e33383386b9dcc9d31772eb3; goal≜nat-mul-zero-thm; name≜nat_mul_zero_thm}
-⟦Σ:Source⟧{src≜goals/nat-mul-zero-thm.lean}
-⟦Γ:Tags⟧{tags≜⟨⟩}
-⟦Λ:Meta⟧{use≜0; aff≜0}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

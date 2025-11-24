@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜nat-gcd-comm
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/nat-gcd-comm.md
+  src≜packages/eureka-archive-0001/backlog/nat-gcd-comm.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/nat-gcd-comm.lean
+  lean≜packages/eureka-archive-0001/goals/nat-gcd-comm.lean
   sha≜18f94bd0f4fba1e5e9dd9cbb158f5cb6e930a753213730c3b8f172c012a112a8
   aff≜1
 }

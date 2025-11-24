@@ -1,7 +1,0 @@
-𝔸5.1.lemma.a3b8137ff8c8@2026-06-12
-γ≔eureka.lemma.index
-⟦Ω:Lemma⟧{sha≜a3b8137ff8c8b23a93a31ebd23d581c5c5f3db5a1893d6d551db699b5ed45370; goal≜or-comm-imp; name≜or_comm_imp_thm}
-⟦Σ:Source⟧{src≜goals/or-comm-imp.lean}
-⟦Γ:Tags⟧{tags≜⟨⟩}
-⟦Λ:Meta⟧{use≜0; aff≜0}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

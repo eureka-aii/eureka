@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-range-odd-eq-sq
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-range-odd-eq-sq.md
+  src≜packages/eureka-archive-0001/backlog/sum-range-odd-eq-sq.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-range-odd-eq-sq.lean
+  lean≜packages/eureka-archive-0001/goals/sum-range-odd-eq-sq.lean
   sha≜0bbf083499b5a543d4cb95dac7de281a80fe85d8be9f637637909a1df7459a54
   aff≜1
 }

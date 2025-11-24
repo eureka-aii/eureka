@@ -1,7 +1,0 @@
-𝔸5.1.lemma.0bbf083499b5@2026-06-12
-γ≔eureka.lemma.index
-⟦Ω:Lemma⟧{sha≜0bbf083499b5a543d4cb95dac7de281a80fe85d8be9f637637909a1df7459a54; goal≜sum-range-odd-eq-sq; name≜sum_range_odd_eq_sq}
-⟦Σ:Source⟧{src≜goals/sum-range-odd-eq-sq.lean}
-⟦Γ:Tags⟧{tags≜⟨⟩}
-⟦Λ:Meta⟧{use≜0; aff≜0}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
