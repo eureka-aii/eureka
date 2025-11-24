@@ -1,0 +1,9 @@
+𝔸5.1.run.am-gm-three-cube-s2-s2.afnz-zbook-b336.20260614t233042440062z-56b1fe83@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t233042440062z-56b1fe83; goal≜am-gm-three-cube-s2-s2; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜am-gm-three-cube-s2-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜2083; ended≜2026-06-14T23:30:42Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
