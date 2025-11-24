@@ -1,0 +1,9 @@
+𝔸5.1.run.abstract-regular-polyhedron-realizable-iff.afnz-zbook-b336.20260614t225402934544z-f3c0928b@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t225402934544z-f3c0928b; goal≜abstract-regular-polyhedron-realizable-iff; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜abstract-regular-polyhedron-realizable-iff}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1902; ended≜2026-06-14T22:54:02Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
