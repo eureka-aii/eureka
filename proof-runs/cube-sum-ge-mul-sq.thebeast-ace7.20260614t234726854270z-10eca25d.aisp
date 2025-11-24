@@ -1,0 +1,9 @@
+𝔸5.1.run.cube-sum-ge-mul-sq.thebeast-ace7.20260614t234726854270z-10eca25d@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t234726854270z-10eca25d; goal≜cube-sum-ge-mul-sq; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; model≜gpt-5.3-codex-spark; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜cube-sum-ge-mul-sq}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜94; ended≜2026-06-14T23:47:26Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/CubeSumGeMulSq.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
