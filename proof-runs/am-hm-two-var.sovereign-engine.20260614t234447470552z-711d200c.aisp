@@ -1,0 +1,9 @@
+𝔸5.1.run.am-hm-two-var.sovereign-engine.20260614t234447470552z-711d200c@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t234447470552z-711d200c; goal≜am-hm-two-var; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜am-hm-two-var}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1914; ended≜2026-06-14T23:44:47Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
