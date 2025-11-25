@@ -1,0 +1,8 @@
+𝔸5.1.lemma.d4a223eb361a@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜d4a223eb361aaf45b716fc3bd1129ecb3da9d343eaca7603c0f4d99bfedd0d14; goal≜am-gm-three-cube-s2-s2-s1; name≜weighted_am_gm_two_one_cube_factor_sq_nonneg}
+⟦Σ:Source⟧{src≜goals/am-gm-three-cube-s2-s2-s1.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜192}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
