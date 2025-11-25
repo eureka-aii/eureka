@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**99 open · 139 proved · 249 total prove-goals.**
+**98 open · 140 proved · 249 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -104,7 +104,6 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `sum-two-k-sub-one-mul-two-pow` — The sum over k<n of (2k−1)·2^k equals (2n−5)·2^n + 5. | open | 2 | — | #400 Identity Engine (ADR-043) — closed-form-sums family. | The sum over k<n of (2k−1)·2^k equals (2n−5)·2^n + 5. Not a named mathlib lemma in this form. |
 | `sum-two-squares-zmod-eight-ne-six` — A sum of two integer squares is never congruent to 6 modulo 8. | open | 3 | — | #400 Identity Engine (ADR-043) — modular-arith family. | A sum of two integer squares is never congruent to 6 modulo 8. Not a named mathlib lemma in this form. |
 | `sym-deg-three-ge-six-mul` — For nonnegative a,b,c, a²b+ab²+b²c+bc²+c²a+ca² ≥ 6abc. | open | 3 | — | #400 Identity Engine (ADR-043) — inequalities family. | For nonnegative a,b,c, a²b+ab²+b²c+bc²+c²a+ca² ≥ 6abc. Not a named mathlib lemma in this form. |
-| `two-abs-mul-le-sq-add-sq` — For all real a,b, 2 | open | 2 | — | Classic elementary real inequality (#400 plan Phase 3 — library growth). | For all real a,b, 2 Not a named mathlib lemma in this concrete polynomial/abs form. |
 | `two-sum-cubes-ge-sym-quadratics` — For nonnegative a,b,c, 2(a³+b³+c³) ≥ ab(a+b)+bc(b+c)+ca(c+a). | open | 3 | — | #400 Identity Engine (ADR-043) — inequalities family. | For nonnegative a,b,c, 2(a³+b³+c³) ≥ ab(a+b)+bc(b+c)+ca(c+a). Not a named mathlib lemma in this form. |
 | `weighted-am-gm-cubed` — For nonneg reals x,y, 2x³+y³ ≥ 3x²y — a weighted AM–GM, since 2x³+y³−3x²y = (x−y)²(2x+y). | open | 2 | — | Classic real inequality (library-growth batch, #400 plan Phase 3). The project had almost no inequalities; this seeds the SOS/nlinarith family. | For nonneg reals x,y, 2x³+y³ ≥ 3x²y — a weighted AM–GM, since 2x³+y³−3x²y = (x−y)²(2x+y). mathlib has the abstract Cauchy–Schwarz / power-mean lemmas but not this concrete polynomial form as a named lemma. |
 | `am-gm-three-cube` — For nonneg reals, 27abc ≤ (a+b+c)³ — AM-GM for three terms (polynomial form). | blocked | 3 | — | Classic elementary real inequality (#400 plan Phase 3 — library growth). | For nonneg reals, 27abc ≤ (a+b+c)³ — AM-GM for three terms (polynomial form). Not a named mathlib lemma in this concrete polynomial/abs form. |
@@ -257,3 +256,4 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `twelve-dvd-pow-four-sub-sq` — For every integer n, 12 ∣ n⁴ − n². | proved | 2 | — | Classic elementary inequality / number-theory fact (#400 plan Phase 3). | For every integer n, 12 ∣ n⁴ − n². Not a named mathlib lemma in this form. |
 | `twenty-four-dvd-four-consecutive` — For every integer n, 24 ∣ n(n+1)(n+2)(n+3) — the product of four consecutive integers is divisible by 24. | proved | 2 | — | Classic elementary inequality / number-theory fact (#400 plan Phase 3). | For every integer n, 24 ∣ n(n+1)(n+2)(n+3) — the product of four consecutive integers is divisible by 24. Not a named mathlib lemma in this form. |
 | `two-abs-le-sq-add-one` — For all real x, 2 | proved | 2 | — | Classic elementary real inequality (#400 plan Phase 3 — library growth). | For all real x, 2 Not a named mathlib lemma in this concrete polynomial/abs form. |
+| `two-abs-mul-le-sq-add-sq` — For all real a,b, 2 | proved | 2 | — | Classic elementary real inequality (#400 plan Phase 3 — library growth). | For all real a,b, 2 Not a named mathlib lemma in this concrete polynomial/abs form. |
