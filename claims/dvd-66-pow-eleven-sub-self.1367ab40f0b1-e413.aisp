@@ -1,0 +1,7 @@
+𝔸5.1.claim.dvd-66-pow-eleven-sub-self.1367ab40f0b1-e413@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜dvd-66-pow-eleven-sub-self; agent≜1367ab40f0b1-e413}
+⟦Σ:Times⟧{ts≜2026-06-15T01:17:29Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
