@@ -1,0 +1,9 @@
+𝔸5.1.run.cube-sum-ge-three-prod-s1.sovereign-engine.20260615t010509435294z-934f0a2a@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t010509435294z-934f0a2a; goal≜cube-sum-ge-three-prod-s1; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜cube-sum-ge-three-prod-s1}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1924; ended≜2026-06-15T01:05:09Z; lessons≜2}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
