@@ -1,0 +1,8 @@
+𝔸5.1.lemma.34b27ac2469c@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜34b27ac2469c6fe02a438cf838808ab4989bad5eb6e07afe93576340a8159e89; goal≜fifth-power-mod-eleven; name≜fifth_power_mod_eleven}
+⟦Σ:Source⟧{src≜goals/fifth-power-mod-eleven.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜222}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
