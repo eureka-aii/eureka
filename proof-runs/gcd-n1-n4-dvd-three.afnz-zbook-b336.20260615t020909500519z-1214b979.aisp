@@ -1,0 +1,9 @@
+𝔸5.1.run.gcd-n1-n4-dvd-three.afnz-zbook-b336.20260615t020909500519z-1214b979@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t020909500519z-1214b979; goal≜gcd-n1-n4-dvd-three; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜gcd-n1-n4-dvd-three}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜222; ended≜2026-06-15T02:09:09Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [4984/5272] Building Eureka.GcdN1N4DvdThree (1.7s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-gcd-n1-n4-dvd-three-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-gcd-n1-n4-dvd-three-afnz-zbook-b336/.lake/packages/batteries/.lake}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
