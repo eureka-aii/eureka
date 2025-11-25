@@ -1,0 +1,8 @@
+𝔸5.1.run.gcd-lin-3n2-5n3.1367ab40f0b1-e413.20260615t021621085049z-ee6ac00f@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t021621085049z-ee6ac00f; goal≜gcd-lin-3n2-5n3; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜gcd-lin-3n2-5n3}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜938; ended≜2026-06-15T02:16:21Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜6077a0e4e88095a339d64466786e43ce33eeab7e6103e79f49bc220466dcf03d}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
