@@ -1,0 +1,8 @@
+𝔸5.1.run.am-gm-three-cube-s2-s2-s2.1367ab40f0b1-e413.20260615t015205402507z-372cb16f@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t015205402507z-372cb16f; goal≜am-gm-three-cube-s2-s2-s2; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜am-gm-three-cube-s2-s2-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜309; ended≜2026-06-15T01:52:05Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜a52058e9a45f4315bde29840ae4f223aae77bf9a4c5f98e84e847cf2b3e16fa6}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
