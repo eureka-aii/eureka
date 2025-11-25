@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**259 goals — 103 open · 11 blocked · 10 translated · 55 proved · 80 archived.** 15 decomposition families shown below; standalone goals are listed in the table.
+**259 goals — 102 open · 11 blocked · 10 translated · 56 proved · 80 archived.** 15 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (51 of 55 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (52 of 56 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -241,7 +241,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`am-hm-two-var-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/am-hm-two-var-s2.lean) | open | 1 | — | — | — | — |
 | [`am-hm-two-var-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/am-hm-two-var-s3.lean) | open | 1 | — | — | — | — |
 | [`cauchy-schwarz-three-term`](https://github.com/agenticsnz/eureka/blob/main/goals/cauchy-schwarz-three-term.lean) | open | 3 | — | — | — | — |
-| [`constrained-sum-sq-ge-three`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-sum-sq-ge-three.lean) | open | 2 | — | — | — | — |
 | [`coprime-succ-sq-add`](https://github.com/agenticsnz/eureka/blob/main/goals/coprime-succ-sq-add.lean) | open | 3 | — | — | — | — |
 | [`cube-mod-four`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-four.lean) | open | 2 | — | — | — | — |
 | [`cube-mod-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-seven.lean) | open | 2 | — | — | — | — |
@@ -363,6 +362,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`aurifeuillian-quartic-dvd`](https://github.com/agenticsnz/eureka/blob/main/goals/aurifeuillian-quartic-dvd.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#617](https://github.com/agenticsnz/eureka/pull/617) | 2026-06-15 |
 | [`consecutive-cubes-diff-odd`](https://github.com/agenticsnz/eureka/blob/main/goals/consecutive-cubes-diff-odd.lean) | proved | 2 | oma-2-c50d | perttu · `opus` | [#593](https://github.com/agenticsnz/eureka/pull/593) | 2026-06-15 |
 | [`consecutive-triangular-eq-square`](https://github.com/agenticsnz/eureka/blob/main/goals/consecutive-triangular-eq-square.lean) | proved | 2 | p3-b1 | cgbarlow · `opus` | [#347](https://github.com/agenticsnz/eureka/pull/347) | 2026-06-13 |
+| [`constrained-sum-sq-ge-three`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-sum-sq-ge-three.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#633](https://github.com/agenticsnz/eureka/pull/633) | 2026-06-15 |
 | [`coprime-2n1-n1`](https://github.com/agenticsnz/eureka/blob/main/goals/coprime-2n1-n1.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#619](https://github.com/agenticsnz/eureka/pull/619) | 2026-06-15 |
 | [`cube-mod-nine`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-nine.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#620](https://github.com/agenticsnz/eureka/pull/620) | 2026-06-15 |
 | [`cube-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-thirteen-mem.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#625](https://github.com/agenticsnz/eureka/pull/625) | 2026-06-15 |
