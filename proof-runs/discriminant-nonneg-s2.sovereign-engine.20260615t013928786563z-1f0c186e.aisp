@@ -1,0 +1,9 @@
+𝔸5.1.run.discriminant-nonneg-s2.sovereign-engine.20260615t013928786563z-1f0c186e@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t013928786563z-1f0c186e; goal≜discriminant-nonneg-s2; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜discriminant-nonneg-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1902; ended≜2026-06-15T01:39:28Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
