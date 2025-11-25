@@ -1,7 +1,0 @@
-𝔸5.1.claim.coprime-2n1-n1.1367ab40f0b1-e413@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜coprime-2n1-n1; agent≜1367ab40f0b1-e413}
-⟦Σ:Times⟧{ts≜2026-06-15T00:51:44Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
