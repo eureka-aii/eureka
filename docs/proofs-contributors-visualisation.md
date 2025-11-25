@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**259 goals — 96 open · 11 blocked · 10 translated · 62 proved · 80 archived.** 15 decomposition families shown below; standalone goals are listed in the table.
+**259 goals — 95 open · 11 blocked · 10 translated · 63 proved · 80 archived.** 15 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (58 of 62 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (59 of 63 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -251,7 +251,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`forty-two-dvd-pow-seven-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/forty-two-dvd-pow-seven-sub-self.lean) | open | 2 | — | — | — | — |
 | [`four-var-qm-am`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am.lean) | open | 2 | — | — | — | — |
 | [`fourth-power-mod-eight-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-eight-mem.lean) | open | 3 | — | — | — | — |
-| [`fourth-power-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-thirteen-mem.lean) | open | 3 | — | — | — | — |
 | [`gcd-consec-odd-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-consec-odd-eq-one.lean) | open | 3 | — | — | — | — |
 | [`gcd-lin-3n2-5n3`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-lin-3n2-5n3.lean) | open | 3 | — | — | — | — |
 | [`gcd-n1-n4-dvd-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-n1-n4-dvd-three.lean) | open | 2 | — | — | — | — |
@@ -379,6 +378,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`four-mul-prod-le-sq-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/four-mul-prod-le-sq-sum.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#498](https://github.com/agenticsnz/eureka/pull/498) | 2026-06-14 |
 | [`four-not-dvd-sq-add-two`](https://github.com/agenticsnz/eureka/blob/main/goals/four-not-dvd-sq-add-two.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#634](https://github.com/agenticsnz/eureka/pull/634) | 2026-06-15 |
 | [`four-var-cyclic-sos`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-cyclic-sos.lean) | proved | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#639](https://github.com/agenticsnz/eureka/pull/639) | 2026-06-15 |
+| [`fourth-power-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-thirteen-mem.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#641](https://github.com/agenticsnz/eureka/pull/641) | 2026-06-15 |
 | [`nat-sq-lt-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow.lean) | proved | 3 | — | adam91holt · `gpt-5.5` | — | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow-s1.lean) | proved | 1 | oma-2-c50d | perttu | [#442](https://github.com/agenticsnz/eureka/pull/442) | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s2-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow-s2-s2.lean) | proved | 1 | — | adam91holt · `gpt-5.5` | — | 2026-06-14 |
