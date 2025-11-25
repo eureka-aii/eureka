@@ -1,0 +1,8 @@
+𝔸5.1.run.four-not-dvd-sq-add-two.1367ab40f0b1-e413.20260615t013815667714z-496d4638@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t013815667714z-496d4638; goal≜four-not-dvd-sq-add-two; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜four-not-dvd-sq-add-two}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜211; ended≜2026-06-15T01:38:15Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜55aa0e472ce5c55042a542562794b5173df5ab6d1eb8ef416f2c92c8e75ff15d}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
