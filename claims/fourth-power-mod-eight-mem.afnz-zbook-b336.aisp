@@ -1,7 +1,0 @@
-𝔸5.1.claim.fourth-power-mod-eight-mem.afnz-zbook-b336@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜fourth-power-mod-eight-mem; agent≜afnz-zbook-b336}
-⟦Σ:Times⟧{ts≜2026-06-15T01:40:37Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
