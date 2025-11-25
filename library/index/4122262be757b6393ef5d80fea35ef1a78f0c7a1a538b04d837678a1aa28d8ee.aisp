@@ -1,0 +1,8 @@
+𝔸5.1.lemma.4122262be757@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜4122262be757b6393ef5d80fea35ef1a78f0c7a1a538b04d837678a1aa28d8ee; goal≜discriminant-nonneg-s3; name≜nonneg_of_pos_mul_four_a_nonneg}
+⟦Σ:Source⟧{src≜goals/discriminant-nonneg-s3.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜170}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

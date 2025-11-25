@@ -1,0 +1,8 @@
+𝔸5.1.run.discriminant-nonneg-s3.1367ab40f0b1-e413.20260615t011404959870z-46be2461@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t011404959870z-46be2461; goal≜discriminant-nonneg-s3; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜discriminant-nonneg-s3}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜170; ended≜2026-06-15T01:14:04Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜4122262be757b6393ef5d80fea35ef1a78f0c7a1a538b04d837678a1aa28d8ee}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
