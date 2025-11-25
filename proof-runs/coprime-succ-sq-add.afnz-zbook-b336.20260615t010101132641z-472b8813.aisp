@@ -1,0 +1,9 @@
+𝔸5.1.run.coprime-succ-sq-add.afnz-zbook-b336.20260615t010101132641z-472b8813@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t010101132641z-472b8813; goal≜coprime-succ-sq-add; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜coprime-succ-sq-add}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜257; ended≜2026-06-15T01:01:01Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8517/8519] Building Eureka.CoprimeSuccSqAdd (3.7s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-coprime-succ-sq-add-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-coprime-succ-sq-add-afnz-zbook-b336/.lake/packages/batteries/.lak}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
