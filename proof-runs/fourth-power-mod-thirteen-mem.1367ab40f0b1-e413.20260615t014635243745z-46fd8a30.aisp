@@ -1,0 +1,8 @@
+𝔸5.1.run.fourth-power-mod-thirteen-mem.1367ab40f0b1-e413.20260615t014635243745z-46fd8a30@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t014635243745z-46fd8a30; goal≜fourth-power-mod-thirteen-mem; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜fourth-power-mod-thirteen-mem}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜290; ended≜2026-06-15T01:46:35Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜1bc3dadfe05a2508701b10862c907d2d0cc1275ed8c60997d705cf50226bea49}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
