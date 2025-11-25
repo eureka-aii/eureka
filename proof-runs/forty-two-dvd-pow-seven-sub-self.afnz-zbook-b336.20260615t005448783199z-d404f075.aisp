@@ -1,0 +1,9 @@
+𝔸5.1.run.forty-two-dvd-pow-seven-sub-self.afnz-zbook-b336.20260615t005448783199z-d404f075@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t005448783199z-d404f075; goal≜forty-two-dvd-pow-seven-sub-self; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜forty-two-dvd-pow-seven-sub-self}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1881; ended≜2026-06-15T00:54:48Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
