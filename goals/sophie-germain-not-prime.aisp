@@ -1,0 +1,20 @@
+𝔸5.1.goal.sophie-germain-not-prime@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sophie-germain-not-prime
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/sophie-germain-not-prime.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sophie-germain-not-prime.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.coprime-succ-sq-add@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜coprime-succ-sq-add
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/coprime-succ-sq-add.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/coprime-succ-sq-add.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

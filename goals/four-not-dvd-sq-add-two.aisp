@@ -1,0 +1,20 @@
+𝔸5.1.goal.four-not-dvd-sq-add-two@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜four-not-dvd-sq-add-two
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/four-not-dvd-sq-add-two.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/four-not-dvd-sq-add-two.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
