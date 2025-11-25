@@ -1,0 +1,8 @@
+𝔸5.1.lemma.cd4c35589c8f@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜cd4c35589c8f601063bf8ef10342ae5f724b142ed739d00aeef381add239842e; goal≜dvd-66-pow-eleven-sub-self; name≜dvd_66_pow_eleven_sub_self}
+⟦Σ:Source⟧{src≜goals/dvd-66-pow-eleven-sub-self.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜179}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
