@@ -1,0 +1,20 @@
+𝔸5.1.goal.pow-five-add-pow-five-ge-quartic-mul@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pow-five-add-pow-five-ge-quartic-mul
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/pow-five-add-pow-five-ge-quartic-mul.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pow-five-add-pow-five-ge-quartic-mul.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

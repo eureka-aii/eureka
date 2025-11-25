@@ -1,0 +1,20 @@
+𝔸5.1.goal.aurifeuillian-quartic-dvd@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜aurifeuillian-quartic-dvd
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/aurifeuillian-quartic-dvd.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/aurifeuillian-quartic-dvd.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

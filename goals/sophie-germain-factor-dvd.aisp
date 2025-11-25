@@ -1,0 +1,20 @@
+𝔸5.1.goal.sophie-germain-factor-dvd@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sophie-germain-factor-dvd
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sophie-germain-factor-dvd.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sophie-germain-factor-dvd.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

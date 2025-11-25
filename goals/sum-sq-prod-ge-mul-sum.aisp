@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-sq-prod-ge-mul-sum@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-sq-prod-ge-mul-sum
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-sq-prod-ge-mul-sum.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-sq-prod-ge-mul-sum.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

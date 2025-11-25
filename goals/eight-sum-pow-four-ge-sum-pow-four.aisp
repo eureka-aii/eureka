@@ -1,0 +1,20 @@
+𝔸5.1.goal.eight-sum-pow-four-ge-sum-pow-four@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜eight-sum-pow-four-ge-sum-pow-four
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/eight-sum-pow-four-ge-sum-pow-four.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/eight-sum-pow-four-ge-sum-pow-four.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
