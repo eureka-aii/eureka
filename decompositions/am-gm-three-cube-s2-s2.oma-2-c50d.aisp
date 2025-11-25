@@ -1,0 +1,12 @@
+𝔸5.1.decomp.am-gm-three-cube-s2-s2.oma-2-c50d@2026-06-14
+γ≔eureka.decomposition
+⟦Ω:Decomp⟧{parent≜am-gm-three-cube-s2-s2; agent≜oma-2-c50d}
+⟦Σ:Subs⟧{
+  sub₁≜⟨id≜am-gm-three-cube-s2-s2-s1,sha≜d4a223eb361aaf45b716fc3bd1129ecb3da9d343eaca7603c0f4d99bfedd0d14⟩
+  sub₂≜⟨id≜am-gm-three-cube-s2-s2-s2,sha≜a52058e9a45f4315bde29840ae4f223aae77bf9a4c5f98e84e847cf2b3e16fa6⟩
+}
+⟦Γ:Edges⟧{
+  Post(sub₁)⊆Pre(parent); Post(sub₂)⊆Pre(parent)
+}
+⟦Λ:Requeue⟧{∀s∈subs:goal(s)≫status≔open}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
