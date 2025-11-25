@@ -1,0 +1,8 @@
+𝔸5.1.lemma.371c5f9bf176@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜371c5f9bf176fadb60edbadcbed859640ade565ea8fe7bf6754b256c457fdb39; goal≜discriminant-nonneg-s2; name≜completed_square_form_nonneg}
+⟦Σ:Source⟧{src≜goals/discriminant-nonneg-s2.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜165}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
