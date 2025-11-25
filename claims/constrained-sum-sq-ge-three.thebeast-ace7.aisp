@@ -1,7 +1,0 @@
-𝔸5.1.claim.constrained-sum-sq-ge-three.thebeast-ace7@2026-06-14
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜constrained-sum-sq-ge-three; agent≜thebeast-ace7}
-⟦Σ:Times⟧{ts≜2026-06-14T23:28:32Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
