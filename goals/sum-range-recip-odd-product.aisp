@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-recip-odd-product@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-recip-odd-product
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-recip-odd-product.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-recip-odd-product.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
