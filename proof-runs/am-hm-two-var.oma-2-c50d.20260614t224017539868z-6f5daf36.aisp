@@ -1,0 +1,9 @@
+𝔸5.1.run.am-hm-two-var.oma-2-c50d.20260614t224017539868z-6f5daf36@2026-06-14
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260614t224017539868z-6f5daf36; goal≜am-hm-two-var; agent≜oma-2-c50d; outcome≜decomposed}
+⟦Π:Provenance⟧{solver≜perttu; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜am-hm-two-var}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜837; ended≜2026-06-14T22:40:17Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜⚠ [8573/8597] Replaying Eureka.AmHmTwoVarBinding trace: .> LEAN_PATH=/Users/perttu/.eureka/work/prove-am-hm-two-var-oma-2-c50d/.lake/packages/Cli/.lake/build/lib/lean:/Users/perttu/.eureka/work/prove-am-hm-two-var-oma-2-c50d/.lake/packages/batteries/.lake/build/lib/lean:/Users}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
