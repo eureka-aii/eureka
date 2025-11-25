@@ -1,0 +1,8 @@
+𝔸5.1.lemma.65a1a82651e3@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜65a1a82651e3d3de79a9edc7484de1742197c8d4f38940449a017b417afa3de4; goal≜aurifeuillian-quartic-dvd; name≜aurifeuillian_quartic_dvd}
+⟦Σ:Source⟧{src≜goals/aurifeuillian-quartic-dvd.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜150}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
