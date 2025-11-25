@@ -1,0 +1,8 @@
+𝔸5.1.run.eight-sum-pow-four-ge-sum-pow-four.1367ab40f0b1-e413.20260615t012658018139z-2b263628@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t012658018139z-2b263628; goal≜eight-sum-pow-four-ge-sum-pow-four; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜eight-sum-pow-four-ge-sum-pow-four}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜180; ended≜2026-06-15T01:26:58Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜8274b125083a1a6f1991980f2cb8f55780a7f226e551212d7d9a3ef4b1290e65}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
