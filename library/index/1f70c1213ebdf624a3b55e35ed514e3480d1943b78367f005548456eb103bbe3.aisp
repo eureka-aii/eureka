@@ -1,0 +1,8 @@
+𝔸5.1.lemma.1f70c1213ebd@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜1f70c1213ebdf624a3b55e35ed514e3480d1943b78367f005548456eb103bbe3; goal≜discriminant-nonneg-s1; name≜mul_four_a_quadratic_eq_completed_square}
+⟦Σ:Source⟧{src≜goals/discriminant-nonneg-s1.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜183}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
