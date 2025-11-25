@@ -1,0 +1,9 @@
+𝔸5.1.run.gcd-self-add-dvd.afnz-zbook-b336.20260615t021343600437z-112de496@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t021343600437z-112de496; goal≜gcd-self-add-dvd; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜gcd-self-add-dvd}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜157; ended≜2026-06-15T02:13:43Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8489/8546] Running Mathlib.NumberTheory.GCD.Basic error: no such file or directory (error code: 4294967294) file: /home/chris/.eureka/work/prove-gcd-self-add-dvd-afnz-zbook-b336/.lake/packages/mathlib/Mathlib/NumberTheory/GCD/Basic.lean ✖ [8490/8546] Running Eureka.GcdSelfAd}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
