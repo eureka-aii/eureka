@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**254 goals — 104 open · 9 blocked · 10 translated · 51 proved · 80 archived.** 13 decomposition families shown below; standalone goals are listed in the table.
+**254 goals — 103 open · 9 blocked · 10 translated · 52 proved · 80 archived.** 13 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (47 of 51 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (48 of 52 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -311,7 +311,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-two-squares-zmod-eight-ne-six`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-two-squares-zmod-eight-ne-six.lean) | open | 3 | — | — | — | — |
 | [`sym-deg-three-ge-six-mul`](https://github.com/agenticsnz/eureka/blob/main/goals/sym-deg-three-ge-six-mul.lean) | open | 3 | — | — | — | — |
 | [`twelve-dvd-pow-four-sub-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/twelve-dvd-pow-four-sub-sq.lean) | open | 2 | — | — | — | — |
-| [`twenty-four-dvd-four-consecutive`](https://github.com/agenticsnz/eureka/blob/main/goals/twenty-four-dvd-four-consecutive.lean) | open | 2 | — | — | — | — |
 | [`two-abs-mul-le-sq-add-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/two-abs-mul-le-sq-add-sq.lean) | open | 2 | — | — | — | — |
 | [`two-sum-cubes-ge-sym-quadratics`](https://github.com/agenticsnz/eureka/blob/main/goals/two-sum-cubes-ge-sym-quadratics.lean) | open | 3 | — | — | — | — |
 | [`weighted-am-gm-cubed`](https://github.com/agenticsnz/eureka/blob/main/goals/weighted-am-gm-cubed.lean) | open | 2 | — | — | — | — |
@@ -384,6 +383,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-sq-add-three-ge-two-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-add-three-ge-two-sum.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#568](https://github.com/agenticsnz/eureka/pull/568) | 2026-06-14 |
 | [`sum-three-squares-ge-sum-products`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-three-squares-ge-sum-products.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#432](https://github.com/agenticsnz/eureka/pull/432) | 2026-06-14 |
 | [`thirty-dvd-pow-five-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/thirty-dvd-pow-five-sub-self.lean) | proved | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#565](https://github.com/agenticsnz/eureka/pull/565) | 2026-06-14 |
+| [`twenty-four-dvd-four-consecutive`](https://github.com/agenticsnz/eureka/blob/main/goals/twenty-four-dvd-four-consecutive.lean) | proved | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#569](https://github.com/agenticsnz/eureka/pull/569) | 2026-06-15 |
 | [`two-abs-le-sq-add-one`](https://github.com/agenticsnz/eureka/blob/main/goals/two-abs-le-sq-add-one.lean) | proved | 2 | oma-2-c50d | perttu | [#571](https://github.com/agenticsnz/eureka/pull/571) | 2026-06-14 |
 | [`abstract-regular-polyhedron-classification`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-classification.lean) | archived | 3 | — | — | — | 2026-06-13 |
 | [`alternating-sum-naturals`](https://github.com/agenticsnz/eureka/blob/main/goals/alternating-sum-naturals.lean) | archived | 3 | mac-158f | OceanLi | [#204](https://github.com/agenticsnz/eureka/pull/204) | 2026-06-11 |
