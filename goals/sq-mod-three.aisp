@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sq-mod-three
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sq-mod-three.md
+  src≜packages/eureka-archive-0002/backlog/sq-mod-three.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sq-mod-three.lean
+  lean≜packages/eureka-archive-0002/goals/sq-mod-three.lean
   sha≜3c5c850d59a8d1a9ed4a66ad2c30ec2cd4aeb2953e3e460dedb9c171db1582fb
   aff≜1
 }

@@ -1,0 +1,7 @@
+𝔸5.1.run.prime-fourth-power-mod-240.p3-b1.20260613t140550689977z-6970f21a@2026-06-13
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260613t140550689977z-6970f21a; goal≜prime-fourth-power-mod-240; agent≜p3-b1; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜287; ended≜2026-06-13T14:05:50Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜3d4d1c2b119fa534e18d14f6f39d218a3fdbf4455f11c178b55ce77b3286c254}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

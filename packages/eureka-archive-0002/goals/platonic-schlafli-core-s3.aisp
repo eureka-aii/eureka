@@ -1,0 +1,21 @@
+𝔸5.1.goal.platonic-schlafli-core-s3@2026-06-11
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜platonic-schlafli-core-s3
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜decompositions/platonic-schlafli-core.p3-alpha.aisp
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/platonic-schlafli-core-s3.lean
+  sha≜ea2718754952783d2806fef7f7a63a0fb8f9b2f4fa51cdaa535f522e46e3e7ec
+  aff≜1
+  depth≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

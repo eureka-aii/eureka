@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜three-cubes-div-nine
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/three-cubes-div-nine.md
+  src≜packages/eureka-archive-0002/backlog/three-cubes-div-nine.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/three-cubes-div-nine.lean
+  lean≜packages/eureka-archive-0002/goals/three-cubes-div-nine.lean
   sha≜9b0fe92e18d79e7729e23fa544a37a2530074349a05720ebbf6724f51ae17397
   aff≜1
 }

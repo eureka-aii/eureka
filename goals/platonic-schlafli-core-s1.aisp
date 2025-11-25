@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜platonic-schlafli-core-s1
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜decompositions/platonic-schlafli-core.p3-alpha.aisp
+  src≜packages/eureka-archive-0002/decompositions/platonic-schlafli-core.p3-alpha.aisp
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/platonic-schlafli-core-s1.lean
+  lean≜packages/eureka-archive-0002/goals/platonic-schlafli-core-s1.lean
   sha≜e02be5f95739a11cc45cbc1af3e26c2e32fed1f991f0ed9a13e916f978a33606
   aff≜1
   depth≜1

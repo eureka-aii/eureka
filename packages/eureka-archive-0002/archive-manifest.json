@@ -1,0 +1,186 @@
+{
+  "block_id": "eureka-archive-0002",
+  "target_size": 40,
+  "proof_count": 40,
+  "status": "frozen",
+  "source_commit": "0015a65bdc35e606c793ba860d980885034b62db",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "Second ADR-041 proof archive block.",
+    "Active package proof modules, goal Lean files, backlog entries, and active index entries for this block have been retired.",
+    "Active goal records remain as archived metadata and point at this archive package for their source and Lean statement files."
+  ],
+  "goals": [
+    {
+      "goal": "platonic-schlafli-core",
+      "module": "Eureka.PlatonicSchlafliCore"
+    },
+    {
+      "goal": "platonic-schlafli-core-s1",
+      "module": "Eureka.PlatonicSchlafliCoreS1"
+    },
+    {
+      "goal": "platonic-schlafli-core-s1-s1",
+      "module": "Eureka.PlatonicSchlafliCoreS1S1"
+    },
+    {
+      "goal": "platonic-schlafli-core-s1-s1-s1",
+      "module": "Eureka.PlatonicSchlafliCoreS1S1S1"
+    },
+    {
+      "goal": "platonic-schlafli-core-s1-s1-s2",
+      "module": "Eureka.PlatonicSchlafliCoreS1S1S2"
+    },
+    {
+      "goal": "platonic-schlafli-core-s1-s2",
+      "module": "Eureka.PlatonicSchlafliCoreS1S2"
+    },
+    {
+      "goal": "platonic-schlafli-core-s1-s3",
+      "module": "Eureka.PlatonicSchlafliCoreS1S3"
+    },
+    {
+      "goal": "platonic-schlafli-core-s2",
+      "module": "Eureka.PlatonicSchlafliCoreS2"
+    },
+    {
+      "goal": "platonic-schlafli-core-s2-s1",
+      "module": "Eureka.PlatonicSchlafliCoreS2S1"
+    },
+    {
+      "goal": "platonic-schlafli-core-s2-s2",
+      "module": "Eureka.PlatonicSchlafliCoreS2S2"
+    },
+    {
+      "goal": "platonic-schlafli-core-s2-s3",
+      "module": "Eureka.PlatonicSchlafliCoreS2S3"
+    },
+    {
+      "goal": "platonic-schlafli-core-s3",
+      "module": "Eureka.PlatonicSchlafliCoreS3"
+    },
+    {
+      "goal": "platonic-schlafli-core-s4",
+      "module": "Eureka.PlatonicSchlafliCoreS4"
+    },
+    {
+      "goal": "abstract-regular-polyhedron-classification",
+      "module": "Eureka.AbstractRegularPolyhedronClassification"
+    },
+    {
+      "goal": "euclid-perfect-numbers-s1",
+      "module": "Eureka.EuclidPerfectNumbersS1"
+    },
+    {
+      "goal": "euclid-perfect-numbers-s2",
+      "module": "Eureka.EuclidPerfectNumbersS2"
+    },
+    {
+      "goal": "euclid-perfect-numbers-s3",
+      "module": "Eureka.EuclidPerfectNumbersS3"
+    },
+    {
+      "goal": "euclid-perfect-numbers-s4",
+      "module": "Eureka.EuclidPerfectNumbersS4"
+    },
+    {
+      "goal": "euclid-perfect-numbers-s5",
+      "module": "Eureka.EuclidPerfectNumbersS5"
+    },
+    {
+      "goal": "euclid-perfect-numbers-s6",
+      "module": "Eureka.EuclidPerfectNumbersS6"
+    },
+    {
+      "goal": "euclid-perfect-numbers",
+      "module": "Eureka.EuclidPerfectNumbers"
+    },
+    {
+      "goal": "odd-sq-mod-eight",
+      "module": "Eureka.OddSqModEight"
+    },
+    {
+      "goal": "prime-sq-mod-twenty-four",
+      "module": "Eureka.PrimeSqModTwentyFour"
+    },
+    {
+      "goal": "prime-sq-sub-sq-div-twenty-four",
+      "module": "Eureka.PrimeSqSubSqDivTwentyFour"
+    },
+    {
+      "goal": "sq-mod-three",
+      "module": "Eureka.SqModThree"
+    },
+    {
+      "goal": "fourth-power-mod-five",
+      "module": "Eureka.FourthPowerModFive"
+    },
+    {
+      "goal": "fourth-power-mod-five-s1",
+      "module": "Eureka.FourthPowerModFiveS1"
+    },
+    {
+      "goal": "fourth-power-mod-five-s2",
+      "module": "Eureka.FourthPowerModFiveS2"
+    },
+    {
+      "goal": "fourth-power-mod-three",
+      "module": "Eureka.FourthPowerModThree"
+    },
+    {
+      "goal": "odd-fourth-power-mod-sixteen",
+      "module": "Eureka.OddFourthPowerModSixteen"
+    },
+    {
+      "goal": "prime-fourth-power-mod-240",
+      "module": "Eureka.PrimeFourthPowerMod240"
+    },
+    {
+      "goal": "sum-range-pow-five-closed-form",
+      "module": "Eureka.SumRangePowFiveClosedForm"
+    },
+    {
+      "goal": "sum-range-pow-seven-faulhaber-triangular",
+      "module": "Eureka.SumRangePowSevenFaulhaberTriangular"
+    },
+    {
+      "goal": "sum-range-pow-five-faulhaber-triangular",
+      "module": "Eureka.SumRangePowFiveFaulhaberTriangular"
+    },
+    {
+      "goal": "sum-range-pow-seven-closed-form",
+      "module": "Eureka.SumRangePowSevenClosedForm"
+    },
+    {
+      "goal": "sum-range-pow-five-add-pow-seven",
+      "module": "Eureka.SumRangePowFiveAddPowSeven"
+    },
+    {
+      "goal": "sum-range-recip-pronic",
+      "module": "Eureka.SumRangeRecipPronic"
+    },
+    {
+      "goal": "sum-range-recip-triangular",
+      "module": "Eureka.SumRangeRecipTriangular"
+    },
+    {
+      "goal": "three-cubes-div-nine",
+      "module": "Eureka.ThreeCubesDivNine"
+    },
+    {
+      "goal": "six-dvd-three-consecutive",
+      "module": "Eureka.SixDvdThreeConsecutive"
+    }
+  ],
+  "deferred_groups": [
+    [
+      "sum-range-sq-mul-choose",
+      "sum-range-fall-mul-choose",
+      "sum-range-cube-mul-choose"
+    ]
+  ]
+}

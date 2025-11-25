@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜six-dvd-three-consecutive
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/six-dvd-three-consecutive.md
+  src≜packages/eureka-archive-0002/backlog/six-dvd-three-consecutive.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/six-dvd-three-consecutive.lean
+  lean≜packages/eureka-archive-0002/goals/six-dvd-three-consecutive.lean
   sha≜ba2873b1e4c8b0a7fd8c21228cd76305efe283f4dc97ca40507a2a838b9e10ed
   aff≜1
 }

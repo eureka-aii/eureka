@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜euclid-perfect-numbers-s4
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜decompositions/euclid-perfect-numbers.oma-2-c50d.aisp
+  src≜packages/eureka-archive-0002/decompositions/euclid-perfect-numbers.oma-2-c50d.aisp
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/euclid-perfect-numbers-s4.lean
+  lean≜packages/eureka-archive-0002/goals/euclid-perfect-numbers-s4.lean
   sha≜2866d69a1e831bf17091218cac177dfea3dbf8bc4b93c1f12e4edc6f865cd20b
   aff≜1
   depth≜1
