@@ -1,0 +1,8 @@
+𝔸5.1.lemma.9b62b91f8042@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜9b62b91f804274e328f0c9827968130c871a44e5a9a870147046680e550fef3f; goal≜am-hm-two-var-s2; name≜four_div_add_le_add_div_mul_of_pos}
+⟦Σ:Source⟧{src≜goals/am-hm-two-var-s2.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜perttu; agent≜oma-2-c50d; provider≜gemini; model≜gemini-3.1-pro-preview; effort≜high; attempts≜1; solve_s≜375}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
