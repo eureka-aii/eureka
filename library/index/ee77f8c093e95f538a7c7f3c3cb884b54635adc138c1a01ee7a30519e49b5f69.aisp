@@ -1,0 +1,8 @@
+𝔸5.1.lemma.ee77f8c093e9@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜ee77f8c093e95f538a7c7f3c3cb884b54635adc138c1a01ee7a30519e49b5f69; goal≜nat-sq-lt-two-pow-s2-s1; name≜succ_square_le_two_mul_square_of_five}
+⟦Σ:Source⟧{src≜goals/nat-sq-lt-two-pow-s2-s1.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜234}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

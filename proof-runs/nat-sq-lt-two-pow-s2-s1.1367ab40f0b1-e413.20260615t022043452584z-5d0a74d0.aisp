@@ -1,0 +1,8 @@
+𝔸5.1.run.nat-sq-lt-two-pow-s2-s1.1367ab40f0b1-e413.20260615t022043452584z-5d0a74d0@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t022043452584z-5d0a74d0; goal≜nat-sq-lt-two-pow-s2-s1; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜nat-sq-lt-two-pow-s2-s1}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜234; ended≜2026-06-15T02:20:43Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜ee77f8c093e95f538a7c7f3c3cb884b54635adc138c1a01ee7a30519e49b5f69}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
