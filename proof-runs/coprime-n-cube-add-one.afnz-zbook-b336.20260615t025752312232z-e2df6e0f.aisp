@@ -1,0 +1,9 @@
+𝔸5.1.run.coprime-n-cube-add-one.afnz-zbook-b336.20260615t025752312232z-e2df6e0f@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t025752312232z-e2df6e0f; goal≜coprime-n-cube-add-one; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜coprime-n-cube-add-one}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜240; ended≜2026-06-15T02:57:52Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8556/8558] Building Eureka.CoprimeNCubeAddOne (1.1s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-coprime-n-cube-add-one-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-coprime-n-cube-add-one-afnz-zbook-b336/.lake/packages/batter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
