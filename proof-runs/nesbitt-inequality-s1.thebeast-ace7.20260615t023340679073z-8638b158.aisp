@@ -1,0 +1,9 @@
+𝔸5.1.run.nesbitt-inequality-s1.thebeast-ace7.20260615t023340679073z-8638b158@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t023340679073z-8638b158; goal≜nesbitt-inequality-s1; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜nesbitt-inequality-s1}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜861; ended≜2026-06-15T02:33:40Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8487/8551] Running Mathlib.Tactic.Nlinarith error: no such file or directory (error code: 4294967294) file: /home/adam/.eureka/work/prove-nesbitt-inequality-s1-thebeast-ace7/.lake/packages/mathlib/Mathlib/Tactic/Nlinarith.lean ✖ [8488/8551] Running Eureka.NesbittInequalityS1}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
