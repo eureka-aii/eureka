@@ -1,0 +1,20 @@
+𝔸5.1.goal.amgm-four-cross-three-var@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜amgm-four-cross-three-var
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/amgm-four-cross-three-var.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/amgm-four-cross-three-var.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-twentyfour-pow-seven-sub-pow-five@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-twentyfour-pow-seven-sub-pow-five
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/dvd-twentyfour-pow-seven-sub-pow-five.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-twentyfour-pow-seven-sub-pow-five.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

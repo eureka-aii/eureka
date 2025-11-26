@@ -1,0 +1,20 @@
+𝔸5.1.goal.fib-add-three-eq-two-mul-fib-succ-add-fib@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜fib-add-three-eq-two-mul-fib-succ-add-fib
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/fib-add-three-eq-two-mul-fib-succ-add-fib.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/fib-add-three-eq-two-mul-fib-succ-add-fib.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

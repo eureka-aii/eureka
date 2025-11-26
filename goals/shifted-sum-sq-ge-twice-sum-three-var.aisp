@@ -1,0 +1,20 @@
+𝔸5.1.goal.shifted-sum-sq-ge-twice-sum-three-var@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜shifted-sum-sq-ge-twice-sum-three-var
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/shifted-sum-sq-ge-twice-sum-three-var.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/shifted-sum-sq-ge-twice-sum-three-var.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

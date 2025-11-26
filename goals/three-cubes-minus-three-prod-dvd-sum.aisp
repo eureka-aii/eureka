@@ -1,0 +1,20 @@
+𝔸5.1.goal.three-cubes-minus-three-prod-dvd-sum@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜three-cubes-minus-three-prod-dvd-sum
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/three-cubes-minus-three-prod-dvd-sum.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/three-cubes-minus-three-prod-dvd-sum.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
