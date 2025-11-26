@@ -1,7 +1,0 @@
-𝔸5.1.claim.coprime-2n1-2n3.sovereign-engine@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜coprime-2n1-2n3; agent≜sovereign-engine}
-⟦Σ:Times⟧{ts≜2026-06-15T03:00:35Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
