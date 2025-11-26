@@ -1,0 +1,8 @@
+𝔸5.1.lemma.bbca966f016c@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜bbca966f016cfb8dc70a97fe2f9f9950c5fdf4b66cbdd7c00f7eac257b28abce; goal≜no-nat-sq-eq-two-mul-sq-s2; name≜square_eq_two_mul_square_right_even}
+⟦Σ:Source⟧{src≜goals/no-nat-sq-eq-two-mul-sq-s2.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜211}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
