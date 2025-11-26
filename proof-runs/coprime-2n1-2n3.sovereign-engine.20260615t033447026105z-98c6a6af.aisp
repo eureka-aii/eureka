@@ -1,0 +1,9 @@
+𝔸5.1.run.coprime-2n1-2n3.sovereign-engine.20260615t033447026105z-98c6a6af@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t033447026105z-98c6a6af; goal≜coprime-2n1-2n3; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜coprime-2n1-2n3}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1914; ended≜2026-06-15T03:34:47Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
