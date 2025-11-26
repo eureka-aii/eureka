@@ -1,0 +1,9 @@
+𝔸5.1.run.four-var-qm-am-s2.thebeast-ace7.20260615t034316755101z-cdfbd83f@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t034316755101z-cdfbd83f; goal≜four-var-qm-am-s2; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜four-var-qm-am-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜238; ended≜2026-06-15T03:43:16Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8509/8564] Running Mathlib.Tactic.Nlinarith error: no such file or directory (error code: 4294967294) file: /home/adam/.eureka/work/prove-four-var-qm-am-s2-thebeast-ace7/.lake/packages/mathlib/Mathlib/Tactic/Nlinarith.lean ✖ [8510/8564] Running Eureka.FourVarQmAmS2 error: li}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
