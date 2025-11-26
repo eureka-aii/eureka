@@ -1,0 +1,9 @@
+𝔸5.1.run.coprime-2n1-2n3.thebeast-ace7.20260615t030044020052z-4627f9f9@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t030044020052z-4627f9f9; goal≜coprime-2n1-2n3; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜coprime-2n1-2n3}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜710; ended≜2026-06-15T03:00:44Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [483/880] Running Mathlib.Tactic.Omega error: no such file or directory (error code: 4294967294) file: /home/adam/.eureka/work/prove-coprime-2n1-2n3-thebeast-ace7/.lake/packages/mathlib/Mathlib/Tactic/Omega.lean ✖ [484/880] Running Eureka.Coprime2n12n3 error: library/Eureka/}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
