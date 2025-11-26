@@ -1,0 +1,9 @@
+𝔸5.1.run.four-var-qm-am.oma-2-c50d.20260615t025610989294z-50ea826a@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t025610989294z-50ea826a; goal≜four-var-qm-am; agent≜oma-2-c50d; outcome≜decomposed}
+⟦Π:Provenance⟧{solver≜perttu; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜four-var-qm-am}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜4497; ended≜2026-06-15T02:56:11Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/FourVarQmAm.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
