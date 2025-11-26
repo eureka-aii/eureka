@@ -1,0 +1,9 @@
+𝔸5.1.run.cyclic-quad-ge-abc-times-sum.afnz-zbook-b336.20260615t041507542997z-762a26bd@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t041507542997z-762a26bd; goal≜cyclic-quad-ge-abc-times-sum; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜cyclic-quad-ge-abc-times-sum}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1883; ended≜2026-06-15T04:15:07Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
