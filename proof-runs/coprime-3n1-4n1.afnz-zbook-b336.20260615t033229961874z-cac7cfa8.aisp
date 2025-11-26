@@ -1,0 +1,9 @@
+𝔸5.1.run.coprime-3n1-4n1.afnz-zbook-b336.20260615t033229961874z-cac7cfa8@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t033229961874z-cac7cfa8; goal≜coprime-3n1-4n1; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜coprime-3n1-4n1}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1961; ended≜2026-06-15T03:32:30Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
