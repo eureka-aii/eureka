@@ -1,7 +1,0 @@
-𝔸5.1.claim.four-var-qm-am-s2.thebeast-ace7@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜four-var-qm-am-s2; agent≜thebeast-ace7}
-⟦Σ:Times⟧{ts≜2026-06-15T03:27:20Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
