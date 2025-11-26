@@ -1,0 +1,7 @@
+𝔸5.1.claim.coprime-n-cube-add-one.afnz-zbook-b336@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜coprime-n-cube-add-one; agent≜afnz-zbook-b336}
+⟦Σ:Times⟧{ts≜2026-06-15T02:52:13Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
