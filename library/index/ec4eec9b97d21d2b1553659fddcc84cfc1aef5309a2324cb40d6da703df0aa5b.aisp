@@ -1,0 +1,7 @@
+𝔸5.1.lemma.ec4eec9b97d2@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜ec4eec9b97d21d2b1553659fddcc84cfc1aef5309a2324cb40d6da703df0aa5b; goal≜quartic-ge-sq-prod; name≜quartic_ge_sq_prod}
+⟦Σ:Source⟧{src≜goals/quartic-ge-sq-prod.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
