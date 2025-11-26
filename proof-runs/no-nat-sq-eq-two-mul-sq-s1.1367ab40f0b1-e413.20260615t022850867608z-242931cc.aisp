@@ -1,0 +1,8 @@
+𝔸5.1.run.no-nat-sq-eq-two-mul-sq-s1.1367ab40f0b1-e413.20260615t022850867608z-242931cc@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t022850867608z-242931cc; goal≜no-nat-sq-eq-two-mul-sq-s1; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜no-nat-sq-eq-two-mul-sq-s1}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜225; ended≜2026-06-15T02:28:50Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜1ece0ac327706a6d171ca56c370244b40226f84e91b3956b274b4d1bd4b9f69c}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
