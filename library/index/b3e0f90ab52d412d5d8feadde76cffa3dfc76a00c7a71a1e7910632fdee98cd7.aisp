@@ -1,0 +1,7 @@
+𝔸5.1.lemma.b3e0f90ab52d@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜b3e0f90ab52d412d5d8feadde76cffa3dfc76a00c7a71a1e7910632fdee98cd7; goal≜cube-sum-ge-three-prod-s1; name≜cube_sum_sub_three_prod_identity}
+⟦Σ:Source⟧{src≜goals/cube-sum-ge-three-prod-s1.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
