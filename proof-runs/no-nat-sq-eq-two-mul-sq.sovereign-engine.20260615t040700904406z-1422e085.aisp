@@ -1,0 +1,9 @@
+𝔸5.1.run.no-nat-sq-eq-two-mul-sq.sovereign-engine.20260615t040700904406z-1422e085@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t040700904406z-1422e085; goal≜no-nat-sq-eq-two-mul-sq; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜no-nat-sq-eq-two-mul-sq}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1902; ended≜2026-06-15T04:07:01Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
