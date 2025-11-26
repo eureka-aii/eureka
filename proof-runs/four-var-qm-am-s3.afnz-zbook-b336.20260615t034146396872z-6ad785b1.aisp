@@ -1,0 +1,8 @@
+𝔸5.1.run.four-var-qm-am-s3.afnz-zbook-b336.20260615t034146396872z-6ad785b1@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t034146396872z-6ad785b1; goal≜four-var-qm-am-s3; agent≜afnz-zbook-b336; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜four-var-qm-am-s3}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜542; ended≜2026-06-15T03:41:46Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜c46b3f42401daf231fc4cec90693abbb5a92d81b32519cbec91d0dcda0fc2b35}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
