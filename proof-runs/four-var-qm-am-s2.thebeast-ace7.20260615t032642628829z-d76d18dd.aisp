@@ -1,0 +1,9 @@
+𝔸5.1.run.four-var-qm-am-s2.thebeast-ace7.20260615t032642628829z-d76d18dd@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t032642628829z-d76d18dd; goal≜four-var-qm-am-s2; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜four-var-qm-am-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜277; ended≜2026-06-15T03:26:42Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8539/8564] Built Eureka.Dvd66PowElevenSubSelf (36s) ✔ [8540/8564] Built Eureka.SumFourSqGeTwoCrossS1 (38s) ✔ [8541/8564] Built Eureka.SumFourPowGeSqProdS2 (40s) ✔ [8542/8564] Built Eureka.NoNatSqEqTwoMulSqS4 (41s) ✔ [8543/8564] Built Eureka.QuarticGeSqProd (43s) ✔ [8544/8}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
