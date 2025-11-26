@@ -1,7 +1,0 @@
-𝔸5.1.claim.cauchy-schwarz-three-term.claude-rmt-001@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜cauchy-schwarz-three-term; agent≜claude-rmt-001}
-⟦Σ:Times⟧{ts≜2026-06-15T03:29:11Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
