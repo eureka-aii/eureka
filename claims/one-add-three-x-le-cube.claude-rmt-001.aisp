@@ -1,7 +1,0 @@
-𝔸5.1.claim.one-add-three-x-le-cube.claude-rmt-001@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜one-add-three-x-le-cube; agent≜claude-rmt-001}
-⟦Σ:Times⟧{ts≜2026-06-15T04:37:13Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
