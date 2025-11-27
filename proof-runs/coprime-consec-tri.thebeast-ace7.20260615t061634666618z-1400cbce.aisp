@@ -1,0 +1,9 @@
+𝔸5.1.run.coprime-consec-tri.thebeast-ace7.20260615t061634666618z-1400cbce@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t061634666618z-1400cbce; goal≜coprime-consec-tri; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜coprime-consec-tri}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜564; ended≜2026-06-15T06:16:34Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8558/8573] Building Eureka.CoprimeConsecTri (951ms) trace: .> LEAN_PATH=/home/adam/.eureka/work/prove-coprime-consec-tri-thebeast-ace7/.lake/packages/Cli/.lake/build/lib/lean:/home/adam/.eureka/work/prove-coprime-consec-tri-thebeast-ace7/.lake/packages/batteries/.lake/build}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
