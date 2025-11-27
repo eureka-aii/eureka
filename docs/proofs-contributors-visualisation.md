@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**310 goals — 122 open · 7 blocked · 10 translated · 91 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
+**310 goals — 121 open · 7 blocked · 10 translated · 92 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (87 of 91 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (88 of 92 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -284,7 +284,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`no-int-sq-eq-eight-mul-add-three`](https://github.com/agenticsnz/eureka/blob/main/goals/no-int-sq-eq-eight-mul-add-three.lean) | open | 3 | — | — | — | — |
 | [`no-nat-sq-eq-two-mul-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq.lean) | open | 4 | — | — | — | — |
 | [`no-nat-sq-eq-two-mul-sq-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s4.lean) | open | 1 | claude-rmt-001 | chat-bit-01 | [#440](https://github.com/agenticsnz/eureka/pull/440) | 2026-06-14 |
-| [`one-add-three-x-le-cube`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-three-x-le-cube.lean) | open | 2 | — | — | — | — |
 | [`one-hundred-twenty-dvd-five-consecutive`](https://github.com/agenticsnz/eureka/blob/main/goals/one-hundred-twenty-dvd-five-consecutive.lean) | open | 3 | — | — | — | — |
 | [`pell-d2-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-ladder-step-preserves.lean) | open | 2 | — | — | — | — |
 | [`pell-d2-negative-to-positive-step`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-negative-to-positive-step.lean) | open | 2 | — | — | — | — |
@@ -443,6 +442,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`no-nat-sq-eq-two-mul-sq-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s2.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#671](https://github.com/agenticsnz/eureka/pull/671) | 2026-06-15 |
 | [`no-nat-sq-eq-two-mul-sq-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s3.lean) | proved | 1 | thebeast-ace7 | adam91holt | [#673](https://github.com/agenticsnz/eureka/pull/673) | 2026-06-15 |
 | [`one-add-four-b-fourth-not-prime`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-four-b-fourth-not-prime.lean) | proved | 3 | p3-a1 | cgbarlow · `opus` | [#315](https://github.com/agenticsnz/eureka/pull/315) | 2026-06-13 |
+| [`one-add-three-x-le-cube`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-three-x-le-cube.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#706](https://github.com/agenticsnz/eureka/pull/706) | 2026-06-15 |
 | [`one-add-two-x-le-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-two-x-le-sq.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#650](https://github.com/agenticsnz/eureka/pull/650) | 2026-06-15 |
 | [`pow-four-add-sq-add-one-factor`](https://github.com/agenticsnz/eureka/blob/main/goals/pow-four-add-sq-add-one-factor.lean) | proved | 2 | p3-b1 | cgbarlow · `opus` | [#320](https://github.com/agenticsnz/eureka/pull/320) | 2026-06-13 |
 | [`pow-four-add-sq-add-one-not-prime`](https://github.com/agenticsnz/eureka/blob/main/goals/pow-four-add-sq-add-one-not-prime.lean) | proved | 3 | p3-b1 | cgbarlow · `opus` | [#337](https://github.com/agenticsnz/eureka/pull/337) | 2026-06-13 |
