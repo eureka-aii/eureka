@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-hexagonal-numbers-closed-form@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-hexagonal-numbers-closed-form
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-hexagonal-numbers-closed-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-hexagonal-numbers-closed-form.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
