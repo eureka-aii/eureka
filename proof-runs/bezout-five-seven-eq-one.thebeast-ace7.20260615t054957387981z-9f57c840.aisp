@@ -1,0 +1,9 @@
+𝔸5.1.run.bezout-five-seven-eq-one.thebeast-ace7.20260615t054957387981z-9f57c840@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t054957387981z-9f57c840; goal≜bezout-five-seven-eq-one; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜bezout-five-seven-eq-one}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜351; ended≜2026-06-15T05:49:57Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8564/8573] Built Eureka.NoNatSqEqTwoMulSqS2 (1.1s) ✔ [8565/8573] Built Eureka.AmHmTwoVarS3 (2.1s) ✔ [8566/8573] Built Eureka.EightSumPowFourGeSumPowFour (3.2s) ✔ [8567/8573] Built Eureka.ProdRangeOneAddInv (4.3s) ✔ [8568/8573] Built Eureka.AurifeuillianQuarticDvd (5.4s) ✔}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
