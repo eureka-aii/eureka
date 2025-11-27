@@ -1,7 +1,0 @@
-𝔸5.1.claim.forty-two-dvd-pow-seven-sub-self.claude-rmt-001@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜forty-two-dvd-pow-seven-sub-self; agent≜claude-rmt-001}
-⟦Σ:Times⟧{ts≜2026-06-15T06:32:41Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
