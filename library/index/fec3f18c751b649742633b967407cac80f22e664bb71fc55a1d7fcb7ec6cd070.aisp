@@ -1,0 +1,7 @@
+𝔸5.1.lemma.fec3f18c751b@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜fec3f18c751b649742633b967407cac80f22e664bb71fc55a1d7fcb7ec6cd070; goal≜one-add-three-x-le-cube; name≜one_add_three_x_le_cube}
+⟦Σ:Source⟧{src≜goals/one-add-three-x-le-cube.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
