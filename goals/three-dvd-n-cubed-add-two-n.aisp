@@ -1,0 +1,20 @@
+𝔸5.1.goal.three-dvd-n-cubed-add-two-n@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜three-dvd-n-cubed-add-two-n
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/three-dvd-n-cubed-add-two-n.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/three-dvd-n-cubed-add-two-n.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-480-pow-thirteen-sub-pow-five@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-480-pow-thirteen-sub-pow-five
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/dvd-480-pow-thirteen-sub-pow-five.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-480-pow-thirteen-sub-pow-five.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

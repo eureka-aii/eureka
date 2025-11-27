@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-k-mul-k-add-two-closed-form@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-k-mul-k-add-two-closed-form
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-k-mul-k-add-two-closed-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-k-mul-k-add-two-closed-form.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.sq-mod-twentyfour-mem@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sq-mod-twentyfour-mem
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sq-mod-twentyfour-mem.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sq-mod-twentyfour-mem.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.bezout-eleven-thirteen-eq-one@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜bezout-eleven-thirteen-eq-one
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/bezout-eleven-thirteen-eq-one.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/bezout-eleven-thirteen-eq-one.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
