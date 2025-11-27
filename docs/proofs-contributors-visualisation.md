@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**310 goals — 123 open · 7 blocked · 10 translated · 90 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
+**310 goals — 122 open · 7 blocked · 10 translated · 91 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (86 of 90 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (87 of 91 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -357,7 +357,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-range-triangular-eq-tetrahedral`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-triangular-eq-tetrahedral.lean) | open | 3 | — | — | — | — |
 | [`sum-range-two-mul-add-one`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-two-mul-add-one.lean) | open | 2 | — | — | — | — |
 | [`sum-recip-times-sum-ge-nine`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-recip-times-sum-ge-nine.lean) | open | 3 | — | — | — | — |
-| [`sum-sq-add-one-ge-mul-add`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-add-one-ge-mul-add.lean) | open | 2 | — | — | — | — |
 | [`sum-sq-ge-third-sq-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-ge-third-sq-sum.lean) | open | 2 | — | — | — | — |
 | [`sum-sq-prod-ge-mul-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-prod-ge-mul-sum.lean) | open | 2 | — | — | — | — |
 | [`sum-three-squares-zmod-eight-ne-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-three-squares-zmod-eight-ne-seven.lean) | open | 3 | — | — | — | — |
@@ -472,6 +471,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-range-pow-six-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-pow-six-closed-form.lean) | proved | 3 | p3-a1 | cgbarlow · `opus` | [#348](https://github.com/agenticsnz/eureka/pull/348) | 2026-06-13 |
 | [`sum-range-sq-mul-choose`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-sq-mul-choose.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#266](https://github.com/agenticsnz/eureka/pull/266) | 2026-06-13 |
 | [`sum-range-three-consecutive-product`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-three-consecutive-product.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#407](https://github.com/agenticsnz/eureka/pull/407) | 2026-06-14 |
+| [`sum-sq-add-one-ge-mul-add`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-add-one-ge-mul-add.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#705](https://github.com/agenticsnz/eureka/pull/705) | 2026-06-15 |
 | [`sum-sq-add-three-ge-two-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-add-three-ge-two-sum.lean) | proved | 2 | claude-rmt-001 | cgbarlow · `leanstral-2603` | [#695](https://github.com/agenticsnz/eureka/pull/695) | 2026-06-15 |
 | [`sum-three-squares-ge-sum-products`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-three-squares-ge-sum-products.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#432](https://github.com/agenticsnz/eureka/pull/432) | 2026-06-14 |
 | [`thirty-dvd-pow-five-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/thirty-dvd-pow-five-sub-self.lean) | proved | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#565](https://github.com/agenticsnz/eureka/pull/565) | 2026-06-14 |
