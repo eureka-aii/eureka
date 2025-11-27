@@ -1,0 +1,9 @@
+𝔸5.1.run.cube-mod-eighteen-mem.afnz-zbook-b336.20260615t060206309852z-76092a01@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t060206309852z-76092a01; goal≜cube-mod-eighteen-mem; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜cube-mod-eighteen-mem}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜93; ended≜2026-06-15T06:02:06Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
