@@ -1,0 +1,9 @@
+𝔸5.1.run.no-nat-sq-eq-two-mul-sq.thebeast-ace7.20260615t062430167226z-64e1ad2b@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t062430167226z-64e1ad2b; goal≜no-nat-sq-eq-two-mul-sq; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜no-nat-sq-eq-two-mul-sq}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜455; ended≜2026-06-15T06:24:30Z; lessons≜2}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8559/8574] Built Eureka.NoNatSqEqTwoMulSqS2 (1.1s) ✔ [8560/8574] Built Eureka.ProdRangeOneAddInv (2.2s) ✔ [8561/8574] Built Eureka.SumRangeThreeConsecutiveProduct (3.2s) ✔ [8562/8574] Built Eureka.ThirtyDvdPowFiveSubSelf (4.4s) ✔ [8563/8574] Built Eureka.EightTriangularAd}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
