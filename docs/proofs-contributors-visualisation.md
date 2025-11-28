@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**428 goals — 231 open · 7 blocked · 10 translated · 100 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
+**428 goals — 230 open · 7 blocked · 10 translated · 101 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (96 of 100 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (97 of 101 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -137,8 +137,8 @@ flowchart LR
   class g_nesbitt_inequality_s4 proved;
   click g_nesbitt_inequality_s4 "https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality-s4.lean" "nesbitt-inequality-s4 — proved"
   g_no_nat_sq_eq_two_mul_sq["no-nat-sq-eq-two-mul-sq"]
-  class g_no_nat_sq_eq_two_mul_sq open;
-  click g_no_nat_sq_eq_two_mul_sq "https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq.lean" "no-nat-sq-eq-two-mul-sq — open"
+  class g_no_nat_sq_eq_two_mul_sq proved;
+  click g_no_nat_sq_eq_two_mul_sq "https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq.lean" "no-nat-sq-eq-two-mul-sq — proved"
   g_no_nat_sq_eq_two_mul_sq_s1["no-nat-sq-eq-two-mul-sq-s1"]
   class g_no_nat_sq_eq_two_mul_sq_s1 proved;
   click g_no_nat_sq_eq_two_mul_sq_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s1.lean" "no-nat-sq-eq-two-mul-sq-s1 — proved"
@@ -320,7 +320,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`nesbitt-inequality-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality-s1.lean) | open | 1 | — | — | — | — |
 | [`nicomachus-sum-cubes-eq-sum-id-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/nicomachus-sum-cubes-eq-sum-id-sq.lean) | open | 3 | — | — | — | — |
 | [`no-int-sq-eq-eight-mul-add-three`](https://github.com/agenticsnz/eureka/blob/main/goals/no-int-sq-eq-eight-mul-add-three.lean) | open | 3 | — | — | — | — |
-| [`no-nat-sq-eq-two-mul-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq.lean) | open | 4 | — | — | — | — |
 | [`no-nat-sq-eq-two-mul-sq-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s4.lean) | open | 1 | claude-rmt-001 | chat-bit-01 | [#440](https://github.com/agenticsnz/eureka/pull/440) | 2026-06-14 |
 | [`one-hundred-twenty-dvd-five-consecutive`](https://github.com/agenticsnz/eureka/blob/main/goals/one-hundred-twenty-dvd-five-consecutive.lean) | open | 3 | — | — | — | — |
 | [`pairwise-product-sum-sq-ge-three-abc-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/pairwise-product-sum-sq-ge-three-abc-sum.lean) | open | 3 | — | — | — | — |
@@ -554,6 +553,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`nesbitt-inequality-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality-s2.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#451](https://github.com/agenticsnz/eureka/pull/451) | 2026-06-14 |
 | [`nesbitt-inequality-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality-s3.lean) | proved | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#667](https://github.com/agenticsnz/eureka/pull/667) | 2026-06-15 |
 | [`nesbitt-inequality-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality-s4.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#668](https://github.com/agenticsnz/eureka/pull/668) | 2026-06-15 |
+| [`no-nat-sq-eq-two-mul-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq.lean) | proved | 4 | oma-2-c50d | perttu | [#747](https://github.com/agenticsnz/eureka/pull/747) | 2026-06-15 |
 | [`no-nat-sq-eq-two-mul-sq-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s1.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#670](https://github.com/agenticsnz/eureka/pull/670) | 2026-06-15 |
 | [`no-nat-sq-eq-two-mul-sq-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s2.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#671](https://github.com/agenticsnz/eureka/pull/671) | 2026-06-15 |
 | [`no-nat-sq-eq-two-mul-sq-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s3.lean) | proved | 1 | thebeast-ace7 | adam91holt | [#673](https://github.com/agenticsnz/eureka/pull/673) | 2026-06-15 |
