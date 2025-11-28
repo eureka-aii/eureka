@@ -1,0 +1,8 @@
+𝔸5.1.lemma.edb2aad3ad65@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜edb2aad3ad65396368ed521dcba6cb84ebdcad48bee24670edc597e486d209f3; goal≜four-var-qm-am-s1; name≜pair_sum_sq_le_two_sq_sum}
+⟦Σ:Source⟧{src≜goals/four-var-qm-am-s1.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜perttu; agent≜oma-2-c50d; provider≜codex; effort≜high; attempts≜2; solve_s≜404}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
