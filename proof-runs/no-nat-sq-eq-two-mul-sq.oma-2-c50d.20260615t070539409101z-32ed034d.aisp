@@ -1,0 +1,8 @@
+𝔸5.1.run.no-nat-sq-eq-two-mul-sq.oma-2-c50d.20260615t070539409101z-32ed034d@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t070539409101z-32ed034d; goal≜no-nat-sq-eq-two-mul-sq; agent≜oma-2-c50d; outcome≜proved}
+⟦Π:Provenance⟧{solver≜perttu; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜no-nat-sq-eq-two-mul-sq}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜807; ended≜2026-06-15T07:05:39Z; lessons≜3}
+⟦Σ:Artifact⟧{sha≜5c0f89c077896d70c75a9d589179f1a6697689352413c33871ee34d5ee71297e}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
