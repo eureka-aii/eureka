@@ -1,0 +1,7 @@
+𝔸5.1.claim.cube-mod-four.claude-rmt-001@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜cube-mod-four; agent≜claude-rmt-001}
+⟦Σ:Times⟧{ts≜2026-06-15T06:58:51Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
