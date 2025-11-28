@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**428 goals — 228 open · 7 blocked · 10 translated · 103 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
+**428 goals — 227 open · 7 blocked · 10 translated · 104 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (99 of 103 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (100 of 104 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -299,7 +299,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`fib-two-mul-eq-fib-mul-two-mul-fib-succ-sub-fib`](https://github.com/agenticsnz/eureka/blob/main/goals/fib-two-mul-eq-fib-mul-two-mul-fib-succ-sub-fib.lean) | open | 3 | — | — | — | — |
 | [`fifth-power-mod-twentyfive-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fifth-power-mod-twentyfive-mem.lean) | open | 3 | — | — | — | — |
 | [`four-var-qm-am-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s2.lean) | open | 1 | — | — | — | — |
-| [`fourth-power-mod-seventeen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-seventeen-mem.lean) | open | 3 | — | — | — | — |
 | [`gcd-2n3-4n5-dvd-two`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-2n3-4n5-dvd-two.lean) | open | 3 | — | — | — | — |
 | [`gcd-3n1-9n4-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-3n1-9n4-eq-one.lean) | open | 2 | — | — | — | — |
 | [`gcd-4n3-6n5-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-4n3-6n5-eq-one.lean) | open | 3 | — | — | — | — |
@@ -540,6 +539,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`four-var-qm-am-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s1.lean) | proved | 1 | oma-2-c50d | perttu | [#751](https://github.com/agenticsnz/eureka/pull/751) | 2026-06-15 |
 | [`four-var-qm-am-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s3.lean) | proved | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#696](https://github.com/agenticsnz/eureka/pull/696) | 2026-06-15 |
 | [`fourth-power-mod-eight-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-eight-mem.lean) | proved | 3 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#640](https://github.com/agenticsnz/eureka/pull/640) | 2026-06-15 |
+| [`fourth-power-mod-seventeen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-seventeen-mem.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#753](https://github.com/agenticsnz/eureka/pull/753) | 2026-06-15 |
 | [`fourth-power-mod-sixteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-sixteen-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#749](https://github.com/agenticsnz/eureka/pull/749) | 2026-06-15 |
 | [`fourth-power-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-thirteen-mem.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#641](https://github.com/agenticsnz/eureka/pull/641) | 2026-06-15 |
 | [`gcd-lin-3n2-5n3`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-lin-3n2-5n3.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#658](https://github.com/agenticsnz/eureka/pull/658) | 2026-06-15 |
