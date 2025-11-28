@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-120-pow-eleven-sub-pow-three.afnz-zbook-b336.20260615t065121256178z-3462494f@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t065121256178z-3462494f; goal≜dvd-120-pow-eleven-sub-pow-three; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-120-pow-eleven-sub-pow-three}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜251; ended≜2026-06-15T06:51:21Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜⚠ [8558/8576] Replaying Eureka.Dvd120PowElevenSubPowThree trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-dvd-120-pow-eleven-sub-pow-three-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-dvd-120-pow-eleven-sub-pow-three-afnz-zbook-b336}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
