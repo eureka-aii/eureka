@@ -1,0 +1,8 @@
+𝔸5.1.run.dvd-330-pow-twentyone-sub-self.oma-2-c50d.20260615t073544086181z-18e688c5@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t073544086181z-18e688c5; goal≜dvd-330-pow-twentyone-sub-self; agent≜oma-2-c50d; outcome≜proved}
+⟦Π:Provenance⟧{solver≜perttu; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜dvd-330-pow-twentyone-sub-self}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜396; ended≜2026-06-15T07:35:44Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜d8dc8690e484c8a6ede39bc65e0716030fef3f958f7b9ae674cd4007c7d1719b}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
