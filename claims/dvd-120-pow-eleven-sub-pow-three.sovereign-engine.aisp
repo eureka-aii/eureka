@@ -1,0 +1,7 @@
+𝔸5.1.claim.dvd-120-pow-eleven-sub-pow-three.sovereign-engine@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜dvd-120-pow-eleven-sub-pow-three; agent≜sovereign-engine}
+⟦Σ:Times⟧{ts≜2026-06-15T06:53:18Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
