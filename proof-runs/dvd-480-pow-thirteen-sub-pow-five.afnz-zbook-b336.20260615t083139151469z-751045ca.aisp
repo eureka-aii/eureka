@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-480-pow-thirteen-sub-pow-five.afnz-zbook-b336.20260615t083139151469z-751045ca@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t083139151469z-751045ca; goal≜dvd-480-pow-thirteen-sub-pow-five; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-480-pow-thirteen-sub-pow-five}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1880; ended≜2026-06-15T08:31:39Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
