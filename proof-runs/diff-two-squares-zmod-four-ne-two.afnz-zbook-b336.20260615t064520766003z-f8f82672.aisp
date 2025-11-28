@@ -1,0 +1,9 @@
+𝔸5.1.run.diff-two-squares-zmod-four-ne-two.afnz-zbook-b336.20260615t064520766003z-f8f82672@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t064520766003z-f8f82672; goal≜diff-two-squares-zmod-four-ne-two; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜diff-two-squares-zmod-four-ne-two}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜267; ended≜2026-06-15T06:45:20Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8574/8576] Building Eureka.DiffTwoSquaresZmodFourNeTwo (1.2s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-diff-two-squares-zmod-four-ne-two-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-diff-two-squares-zmod-four-ne-two-afnz-z}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
