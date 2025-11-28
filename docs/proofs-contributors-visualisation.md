@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**428 goals — 230 open · 7 blocked · 10 translated · 101 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
+**428 goals — 229 open · 7 blocked · 10 translated · 102 proved · 80 archived.** 16 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (97 of 101 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (98 of 102 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -95,8 +95,8 @@ flowchart LR
   class g_four_var_qm_am blocked;
   click g_four_var_qm_am "https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am.lean" "four-var-qm-am — blocked"
   g_four_var_qm_am_s1["four-var-qm-am-s1"]
-  class g_four_var_qm_am_s1 open;
-  click g_four_var_qm_am_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s1.lean" "four-var-qm-am-s1 — open"
+  class g_four_var_qm_am_s1 proved;
+  click g_four_var_qm_am_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s1.lean" "four-var-qm-am-s1 — proved"
   g_four_var_qm_am_s2["four-var-qm-am-s2"]
   class g_four_var_qm_am_s2 open;
   click g_four_var_qm_am_s2 "https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s2.lean" "four-var-qm-am-s2 — open"
@@ -298,7 +298,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`fib-add-two-sq-sub-fib-sq-eq-fib-two-mul-add-two`](https://github.com/agenticsnz/eureka/blob/main/goals/fib-add-two-sq-sub-fib-sq-eq-fib-two-mul-add-two.lean) | open | 3 | — | — | — | — |
 | [`fib-two-mul-eq-fib-mul-two-mul-fib-succ-sub-fib`](https://github.com/agenticsnz/eureka/blob/main/goals/fib-two-mul-eq-fib-mul-two-mul-fib-succ-sub-fib.lean) | open | 3 | — | — | — | — |
 | [`fifth-power-mod-twentyfive-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fifth-power-mod-twentyfive-mem.lean) | open | 3 | — | — | — | — |
-| [`four-var-qm-am-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s1.lean) | open | 1 | — | — | — | — |
 | [`four-var-qm-am-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s2.lean) | open | 1 | — | — | — | — |
 | [`fourth-power-mod-seventeen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-seventeen-mem.lean) | open | 3 | — | — | — | — |
 | [`fourth-power-mod-sixteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-sixteen-mem.lean) | open | 2 | — | — | — | — |
@@ -539,6 +538,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`four-mul-prod-le-sq-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/four-mul-prod-le-sq-sum.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#498](https://github.com/agenticsnz/eureka/pull/498) | 2026-06-14 |
 | [`four-not-dvd-sq-add-two`](https://github.com/agenticsnz/eureka/blob/main/goals/four-not-dvd-sq-add-two.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#634](https://github.com/agenticsnz/eureka/pull/634) | 2026-06-15 |
 | [`four-var-cyclic-sos`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-cyclic-sos.lean) | proved | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#639](https://github.com/agenticsnz/eureka/pull/639) | 2026-06-15 |
+| [`four-var-qm-am-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s1.lean) | proved | 1 | oma-2-c50d | perttu | [#751](https://github.com/agenticsnz/eureka/pull/751) | 2026-06-15 |
 | [`four-var-qm-am-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s3.lean) | proved | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#696](https://github.com/agenticsnz/eureka/pull/696) | 2026-06-15 |
 | [`fourth-power-mod-eight-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-eight-mem.lean) | proved | 3 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#640](https://github.com/agenticsnz/eureka/pull/640) | 2026-06-15 |
 | [`fourth-power-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-thirteen-mem.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#641](https://github.com/agenticsnz/eureka/pull/641) | 2026-06-15 |
