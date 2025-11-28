@@ -1,7 +1,0 @@
-𝔸5.1.claim.six-dvd-pow-three-sub-self.claude-rmt-001@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜six-dvd-pow-three-sub-self; agent≜claude-rmt-001}
-⟦Σ:Times⟧{ts≜2026-06-15T08:36:49Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
