@@ -1,0 +1,20 @@
+𝔸5.1.goal.n4-plus-one-factor-over-sqrt-shift@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜n4-plus-one-factor-over-sqrt-shift
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/n4-plus-one-factor-over-sqrt-shift.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/n4-plus-one-factor-over-sqrt-shift.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
