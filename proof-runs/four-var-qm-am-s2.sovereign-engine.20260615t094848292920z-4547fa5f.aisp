@@ -1,0 +1,9 @@
+𝔸5.1.run.four-var-qm-am-s2.sovereign-engine.20260615t094848292920z-4547fa5f@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t094848292920z-4547fa5f; goal≜four-var-qm-am-s2; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜four-var-qm-am-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1917; ended≜2026-06-15T09:48:48Z; lessons≜2}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
