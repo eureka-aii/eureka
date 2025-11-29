@@ -1,0 +1,7 @@
+𝔸5.1.claim.alt-sum-range-two-k-add-one-eq-signed-n.ip-172-31-30-226-0965@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜alt-sum-range-two-k-add-one-eq-signed-n; agent≜ip-172-31-30-226-0965}
+⟦Σ:Times⟧{ts≜2026-06-15T09:52:58Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
