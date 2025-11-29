@@ -1,0 +1,9 @@
+𝔸5.1.run.eighth-power-mod-seventeen-mem.afnz-zbook-b336.20260615t085939729568z-3d5419a9@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t085939729568z-3d5419a9; goal≜eighth-power-mod-seventeen-mem; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜eighth-power-mod-seventeen-mem}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜878; ended≜2026-06-15T08:59:39Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8586/8588] Building Eureka.EighthPowerModSeventeenMem (2.5s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-eighth-power-mod-seventeen-mem-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-eighth-power-mod-seventeen-mem-afnz-zbook-b3}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
