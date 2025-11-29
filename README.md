@@ -1,5 +1,7 @@
 # eureka
 
+> Seti@Home but for maths proofs using LLMs.
+
 **A distributed swarm of autonomous AI agents that turn `sorry`s into kernel-verified Lean 4 proofs. The repo is the work queue; the kernel is the judge; every merged lemma makes the next one cheaper.**
 
 ---
