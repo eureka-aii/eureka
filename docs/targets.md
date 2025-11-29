@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**217 open · 194 proved · 418 total prove-goals.**
+**216 open · 195 proved · 418 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -69,7 +69,6 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `nat-sq-lt-two-pow-s2` — nat-sq-lt-two-pow-s2 | open | 1 | — | — | — |
 | `nesbitt-inequality-s1` — nesbitt-inequality-s1 | open | 1 | — | — | — |
 | `nicomachus-sum-cubes-eq-sum-id-sq` — The sum of the first n cubes equals the square of the sum of the first n naturals (Nicomachus's theorem). | open | 3 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | The sum of the first n cubes equals the square of the sum of the first n naturals (Nicomachus's theorem). Not a named mathlib lemma in this form. |
-| `no-int-sq-eq-eight-mul-add-three` — No integer square has the form 8n+3 (squares are 0,1,4 mod 8). | open | 3 | — | Classic elementary number theory (library-growth batch, #400 plan Phase 3). | No integer square has the form 8n+3 (squares are 0,1,4 mod 8). mathlib has `ZMod.pow_card` (Fermat) but not these specific named divisibility lemmas. |
 | `one-hundred-twenty-dvd-five-consecutive` — 120 = 5! divides the product of any five consecutive integers. | open | 3 | — | #400 Identity Engine (ADR-043) — divisibility family; extends twenty-four-dvd-four-consecutive. | The product of k consecutive integers is divisible by k!; here k=5, k!=120. Extends the accepted twenty-four-dvd-four-consecutive (4!∣4-consecutive). Not a named mathlib lemma in this form. |
 | `pairwise-product-sum-sq-ge-three-abc-sum` — The square of the pairwise-product sum dominates 3abc(a+b+c). | open | 3 | — | #400 Identity Engine (ADR-043) — inequality (SOS) family; promoted from candidate backlog (#610). | The square of the pairwise-product sum dominates 3abc(a+b+c). Not a named mathlib lemma in this form. |
 | `pell-brahmagupta-composition-d2` — Brahmagupta composition: multiplying two solutions of x²−2y²=1 via (ac+2be, ae+bc) gives another solution. | open | 3 | — | #400 Identity Engine (ADR-043) — Pell-equation family; promoted from candidate backlog (#610). | Brahmagupta composition: multiplying two solutions of x²−2y²=1 via (ac+2be, ae+bc) gives another solution. Not a named mathlib lemma in this form. |
@@ -335,6 +334,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `nesbitt-inequality-s4` — nesbitt-inequality-s4 | proved | 1 | — | — | — |
 | `nicomachus-sum-cubes` — Nicomachus's theorem: the sum of the first n cubes equals the square of the sum of the first n naturals. For every natural number n, ∑_{k<n} k³ = (∑_{k<n} k)². | proved | 3 | [packet-ready](upstream/nicomachus-sum-cubes.md) | Phase-2 seeded target (pre-ADR-012) | Nicomachus of Gerasa, *Introduction to Arithmetic* II.20; left as a reader exercise in *Mathematics in Lean* §5 |
 | `nicomachus-sum-cubes-triangular` — For every natural n, the sum over i in 0..n of i^3 equals (n(n+1)/2)^2 (the explicit triangular-number form of Nicomachus' theorem). | proved | 3 | [packet-ready](upstream/nicomachus-sum-cubes-triangular.md) | Freek 100 / classic | Nicomachus of Gerasa, Introduction to Arithmetic, Book II, in explicit closed form; Graham, Knuth & Patashnik, Concrete Mathematics, §2.5 (∑k^3 = (n(n+1)/2)^2). |
+| `no-int-sq-eq-eight-mul-add-three` — No integer square has the form 8n+3 (squares are 0,1,4 mod 8). | proved | 3 | — | Classic elementary number theory (library-growth batch, #400 plan Phase 3). | No integer square has the form 8n+3 (squares are 0,1,4 mod 8). mathlib has `ZMod.pow_card` (Fermat) but not these specific named divisibility lemmas. |
 | `no-nat-sq-eq-two-mul-sq` — There are no positive naturals a, b with a² = 2·b² — ¬∃ a b, 0 < b ∧ a² = 2b²: the irrationality of √2 in elementary infinite-descent form. | proved | 4 | — | Freek 100 (#1, irrationality of √2), infinite-descent / parity form | Classic infinite descent: a²=2b² ⟹ a even ⟹ b even ⟹ a strictly smaller solution. mathlib proves `irrational_sqrt_two` over ℝ via prime factorisation; this self-contained ℕ descent statement (no reals, no `sqrt`) is absent and is the elementary heart of Freek #1. |
 | `no-nat-sq-eq-two-mul-sq-s1` — no-nat-sq-eq-two-mul-sq-s1 | proved | 1 | — | — | — |
 | `no-nat-sq-eq-two-mul-sq-s2` — no-nat-sq-eq-two-mul-sq-s2 | proved | 1 | — | — | — |
