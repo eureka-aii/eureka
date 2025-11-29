@@ -1,0 +1,20 @@
+𝔸5.1.goal.candido-sum-quartics-twice-square@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜candido-sum-quartics-twice-square
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/candido-sum-quartics-twice-square.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/candido-sum-quartics-twice-square.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

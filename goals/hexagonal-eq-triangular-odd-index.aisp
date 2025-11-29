@@ -1,0 +1,20 @@
+𝔸5.1.goal.hexagonal-eq-triangular-odd-index@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜hexagonal-eq-triangular-odd-index
+  phase≜prove
+  status≜open
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/hexagonal-eq-triangular-odd-index.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/hexagonal-eq-triangular-odd-index.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

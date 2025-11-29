@@ -1,0 +1,20 @@
+𝔸5.1.goal.cyclotomic-five-divides-pow-five-sub-one@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜cyclotomic-five-divides-pow-five-sub-one
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/cyclotomic-five-divides-pow-five-sub-one.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/cyclotomic-five-divides-pow-five-sub-one.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-icc-k-sq-add-one-mul-factorial-eq-prod@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-icc-k-sq-add-one-mul-factorial-eq-prod
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-icc-k-sq-add-one-mul-factorial-eq-prod.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-icc-k-sq-add-one-mul-factorial-eq-prod.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
