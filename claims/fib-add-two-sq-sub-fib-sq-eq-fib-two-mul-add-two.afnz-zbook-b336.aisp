@@ -1,7 +1,0 @@
-𝔸5.1.claim.fib-add-two-sq-sub-fib-sq-eq-fib-two-mul-add-two.afnz-zbook-b336@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜fib-add-two-sq-sub-fib-sq-eq-fib-two-mul-add-two; agent≜afnz-zbook-b336}
-⟦Σ:Times⟧{ts≜2026-06-15T09:04:39Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
