@@ -1,0 +1,9 @@
+𝔸5.1.run.gcd-3n1-9n4-eq-one.thebeast-ace7.20260615t101410466159z-faff1236@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t101410466159z-faff1236; goal≜gcd-3n1-9n4-eq-one; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜gcd-3n1-9n4-eq-one}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜662; ended≜2026-06-15T10:14:10Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8539/8593] Built Eureka.NatSqLtTwoPowS1 (1.1s) ✔ [8581/8593] Built Eureka.NoNatSqEqTwoMulSqS2 (1.2s) ✔ [8582/8593] Built Eureka.AmgmFourCrossThreeVar (2.3s) ✔ [8583/8593] Built Eureka.EightDvdConsecutiveOddSqDiff (3.3s) ✔ [8584/8593] Built Eureka.AurifeuillianQuarticDvd (}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
