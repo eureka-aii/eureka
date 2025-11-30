@@ -122,12 +122,12 @@ def test_validate_archive_package_runs_soundness_steps(tmp_path: Path):
 def test_validate_archive_package_chunks_replay_to_bound_memory(tmp_path: Path):
     # leanchecker holds ~all of mathlib resident, so replaying every module in one
     # invocation OOM-kills a memory-bound runner (exit 137). Replay must chunk at
-    # REPLAY_CHUNK_SIZE; each chunk bounded, every module still replayed.
-    from tools.gate_a.parallel_modules import REPLAY_CHUNK_SIZE
+    # ARCHIVE_REPLAY_CHUNK_SIZE; each chunk bounded, every module still replayed.
+    from tools.gate_a.archive_packages import ARCHIVE_REPLAY_CHUNK_SIZE
     package = tmp_path / "packages" / "eureka-archive-0001"
     (package / "library" / "Eureka").mkdir(parents=True)
     (package / "goals").mkdir()
-    names = [f"M{i}" for i in range(REPLAY_CHUNK_SIZE + 5)]
+    names = [f"M{i}" for i in range(ARCHIVE_REPLAY_CHUNK_SIZE + 5)]
     for n in names:
         (package / "library" / "Eureka" / f"{n}.lean").write_text(
             "import Mathlib\n\ntheorem t : True := trivial\n", encoding="utf-8"
@@ -148,7 +148,7 @@ def test_validate_archive_package_chunks_replay_to_bound_memory(tmp_path: Path):
 
     replay = [c for c in calls if c[:3] == ("lake", "env", "leanchecker")]
     assert len(replay) >= 2  # chunked, not one giant call
-    assert all(len(c) - 3 <= REPLAY_CHUNK_SIZE for c in replay)  # each chunk bounded
+    assert all(len(c) - 3 <= ARCHIVE_REPLAY_CHUNK_SIZE for c in replay)  # each chunk bounded
     assert {m for c in replay for m in c[3:]} == {f"Eureka.{n}" for n in names}  # all replayed
 
 
