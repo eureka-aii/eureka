@@ -1,0 +1,9 @@
+𝔸5.1.run.cyclotomic-three-divides-pow-six-sub-one.thebeast-ace7.20260615t120041465709z-edbf93a3@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t120041465709z-edbf93a3; goal≜cyclotomic-three-divides-pow-six-sub-one; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜cyclotomic-three-divides-pow-six-sub-one}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜408; ended≜2026-06-15T12:00:41Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8568/8595] Built Eureka.AmGmThreeCubeS1 (76s) ✔ [8569/8595] Built Eureka.RecipSuccLtRecip (78s) ✔ [8570/8595] Built Eureka.SqSumLeTwoMulSumSq (80s) ✔ [8571/8595] Built Eureka.SumThreeSquaresGeSumProducts (83s) ✔ [8572/8595] Built Eureka.ConsecutiveCubesDiffOdd (85s) ✔ [85}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
