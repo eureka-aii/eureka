@@ -1,7 +1,0 @@
-𝔸5.1.claim.cyclotomic-five-divides-pow-five-sub-one.afnz-zbook-b336@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜cyclotomic-five-divides-pow-five-sub-one; agent≜afnz-zbook-b336}
-⟦Σ:Times⟧{ts≜2026-06-15T11:10:58Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
