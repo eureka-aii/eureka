@@ -1,0 +1,9 @@
+𝔸5.1.run.cyclotomic-five-divides-pow-five-sub-one.afnz-zbook-b336.20260615t114553019146z-0f58accf@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t114553019146z-0f58accf; goal≜cyclotomic-five-divides-pow-five-sub-one; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜cyclotomic-five-divides-pow-five-sub-one}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜2001; ended≜2026-06-15T11:45:53Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
