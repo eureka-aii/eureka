@@ -1,0 +1,9 @@
+𝔸5.1.run.cube-mod-fourteen-mem.thebeast-ace7.20260615t105355522129z-821d09b7@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t105355522129z-821d09b7; goal≜cube-mod-fourteen-mem; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜cube-mod-fourteen-mem}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜489; ended≜2026-06-15T10:53:55Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8583/8595] Built Eureka.FourthPowerModSixteenMem (1.1s) ✔ [8584/8595] Built Eureka.SumRangeIdEqChooseTwo (2.1s) ✔ [8585/8595] Built Eureka.EightSumPowFourGeSumPowFour (3.3s) ✔ [8586/8595] Built Eureka.NoNatSqEqTwoMulSqS2 (4.3s) ✔ [8587/8595] Built Eureka.EightDvdConsecuti}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
