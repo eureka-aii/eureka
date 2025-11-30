@@ -1,0 +1,9 @@
+𝔸5.1.run.abc-nine-le-sum-times-pairsum.sovereign-engine.20260615t110326489526z-0e1b1012@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t110326489526z-0e1b1012; goal≜abc-nine-le-sum-times-pairsum; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜abc-nine-le-sum-times-pairsum}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1928; ended≜2026-06-15T11:03:26Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
