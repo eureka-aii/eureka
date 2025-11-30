@@ -1,7 +1,0 @@
-𝔸5.1.claim.diff-tetrahedral-eq-triangular.afnz-zbook-b336@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜diff-tetrahedral-eq-triangular; agent≜afnz-zbook-b336}
-⟦Σ:Times⟧{ts≜2026-06-15T11:46:02Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
