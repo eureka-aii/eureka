@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-1302-pow-thirtyone-sub-self.afnz-zbook-b336.20260615t122937528418z-7183c4d7@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t122937528418z-7183c4d7; goal≜dvd-1302-pow-thirtyone-sub-self; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-1302-pow-thirtyone-sub-self}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜219; ended≜2026-06-15T12:29:37Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8574/8595] Building Eureka.Dvd1302PowThirtyoneSubSelf (209ms) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-dvd-1302-pow-thirtyone-sub-self-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-dvd-1302-pow-thirtyone-sub-self-afnz-zbook}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
