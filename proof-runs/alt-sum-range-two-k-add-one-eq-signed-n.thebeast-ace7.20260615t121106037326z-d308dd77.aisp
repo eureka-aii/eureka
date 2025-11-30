@@ -1,0 +1,9 @@
+𝔸5.1.run.alt-sum-range-two-k-add-one-eq-signed-n.thebeast-ace7.20260615t121106037326z-d308dd77@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t121106037326z-d308dd77; goal≜alt-sum-range-two-k-add-one-eq-signed-n; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜alt-sum-range-two-k-add-one-eq-signed-n}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜513; ended≜2026-06-15T12:11:06Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8581/8595] Built Eureka.AmGmThreeCubeS2S2S1 (1.1s) ✔ [8582/8595] Built Eureka.EightSumPowFourGeSumPowFour (2.2s) ✔ [8583/8595] Built Eureka.FourthPowerModSixteenMem (3.3s) ✔ [8584/8595] Built Eureka.ThirtyDvdPowFiveSubSelf (4.4s) ✔ [8585/8595] Built Eureka.ProdRangeOneAdd}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
