@@ -1,0 +1,7 @@
+𝔸5.1.claim.diff-sixth-power-dvd-by-sum.afnz-zbook-b336@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜diff-sixth-power-dvd-by-sum; agent≜afnz-zbook-b336}
+⟦Σ:Times⟧{ts≜2026-06-15T14:20:04Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
