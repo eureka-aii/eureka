@@ -1,0 +1,8 @@
+𝔸5.1.run.cube-mod-twentyone-mem.afnz-zbook-b336.20260615t132015426948z-446b8cdb@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t132015426948z-446b8cdb; goal≜cube-mod-twentyone-mem; agent≜afnz-zbook-b336; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜cube-mod-twentyone-mem}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜265; ended≜2026-06-15T13:20:15Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜3c4d5b6fb4bb5b42d112fad5f197ff7489e28fcaa46157ce373adab23279c18e}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
