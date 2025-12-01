@@ -1,0 +1,20 @@
+𝔸5.1.goal.catalan-r3-shift-nat-fib-int@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜catalan-r3-shift-nat-fib-int
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/catalan-r3-shift-nat-fib-int.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/catalan-r3-shift-nat-fib-int.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

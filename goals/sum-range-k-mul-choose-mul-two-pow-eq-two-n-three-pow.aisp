@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-k-mul-choose-mul-two-pow-eq-two-n-three-pow@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-k-mul-choose-mul-two-pow-eq-two-n-three-pow
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-k-mul-choose-mul-two-pow-eq-two-n-three-pow.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-k-mul-choose-mul-two-pow-eq-two-n-three-pow.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.constrained-sum-sq-ge-one-third@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜constrained-sum-sq-ge-one-third
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/constrained-sum-sq-ge-one-third.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/constrained-sum-sq-ge-one-third.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
