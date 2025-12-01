@@ -1,7 +1,0 @@
-𝔸5.1.claim.catalan-r2-shift-nat-fib-int.sovereign-engine@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜catalan-r2-shift-nat-fib-int; agent≜sovereign-engine}
-⟦Σ:Times⟧{ts≜2026-06-15T13:30:18Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
