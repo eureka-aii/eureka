@@ -116,18 +116,21 @@ def test_validate_archive_package_runs_soundness_steps(tmp_path: Path):
     ) in argv_only
     assert ("lake", "exe", "cache", "get") in argv_only
     assert ("lake", "build", "EurekaArchive0001", "--wfail") in argv_only
-    assert ("lake", "env", "leanchecker", "Eureka.One", "Eureka.OneBinding") in argv_only
+    # ADR-048 (verify-on-ingest): archive validation does NOT re-run leanchecker —
+    # the proofs were kernel-replayed when active and are byte-identical now.
+    assert not any(c[:3] == ("lake", "env", "leanchecker") for c in argv_only)
 
 
-def test_validate_archive_package_chunks_replay_to_bound_memory(tmp_path: Path):
-    # leanchecker holds ~all of mathlib resident, so replaying every module in one
-    # invocation OOM-kills a memory-bound runner (exit 137). Replay must chunk at
-    # ARCHIVE_REPLAY_CHUNK_SIZE; each chunk bounded, every module still replayed.
-    from tools.gate_a.archive_packages import ARCHIVE_REPLAY_CHUNK_SIZE
+def test_validate_archive_package_does_not_replay(tmp_path: Path):
+    # ADR-048 (verify-on-ingest): an archive package — even a large one — is NOT
+    # leanchecker-replayed. The proofs were kernel-verified when active and are
+    # byte-identical now; re-replay re-proves nothing and OOM'd the runner (#764).
+    # Validation is packaging sanity (lake build --wfail) + provenance, not
+    # re-verification.
     package = tmp_path / "packages" / "eureka-archive-0001"
     (package / "library" / "Eureka").mkdir(parents=True)
     (package / "goals").mkdir()
-    names = [f"M{i}" for i in range(ARCHIVE_REPLAY_CHUNK_SIZE + 5)]
+    names = [f"M{i}" for i in range(40)]
     for n in names:
         (package / "library" / "Eureka" / f"{n}.lean").write_text(
             "import Mathlib\n\ntheorem t : True := trivial\n", encoding="utf-8"
@@ -146,10 +149,8 @@ def test_validate_archive_package_chunks_replay_to_bound_memory(tmp_path: Path):
 
     assert validate_archive_package(tmp_path, package, runner) == 0
 
-    replay = [c for c in calls if c[:3] == ("lake", "env", "leanchecker")]
-    assert len(replay) >= 2  # chunked, not one giant call
-    assert all(len(c) - 3 <= ARCHIVE_REPLAY_CHUNK_SIZE for c in replay)  # each chunk bounded
-    assert {m for c in replay for m in c[3:]} == {f"Eureka.{n}" for n in names}  # all replayed
+    assert not any(c[:3] == ("lake", "env", "leanchecker") for c in calls)  # never replays
+    assert ("lake", "build", "EurekaArchive0001", "--wfail") in calls  # packaging sanity kept
 
 
 def test_validate_changed_no_archive_changes_is_noop(tmp_path: Path):
