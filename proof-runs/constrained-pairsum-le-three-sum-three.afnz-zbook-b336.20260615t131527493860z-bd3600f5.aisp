@@ -1,0 +1,8 @@
+𝔸5.1.run.constrained-pairsum-le-three-sum-three.afnz-zbook-b336.20260615t131527493860z-bd3600f5@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t131527493860z-bd3600f5; goal≜constrained-pairsum-le-three-sum-three; agent≜afnz-zbook-b336; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜constrained-pairsum-le-three-sum-three}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜435; ended≜2026-06-15T13:15:27Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜fbb1f0d2d7e54fdd106928e9d57a1197f496359d812319e961a435dbdeda716d}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
