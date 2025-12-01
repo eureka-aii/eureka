@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-1023-pow-thirtyone-sub-self.thebeast-ace7.20260615t125454201556z-3709cae5@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t125454201556z-3709cae5; goal≜dvd-1023-pow-thirtyone-sub-self; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜dvd-1023-pow-thirtyone-sub-self}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜368; ended≜2026-06-15T12:54:54Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜libc++abi: terminating due to uncaught exception of type lean::exception: failed to create thread /home/adam/.eureka/work/agent-main-thebeast-ace7/swarm/agent.sh: line 2115: 285392 Aborted (core dumped) lake build EurekaLibrary --wfail}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
