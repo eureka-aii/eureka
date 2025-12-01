@@ -1,0 +1,9 @@
+𝔸5.1.run.coprime-n2p1-n2p2.thebeast-ace7.20260615t134822724796z-6f89d179@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t134822724796z-6f89d179; goal≜coprime-n2p1-n2p2; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜coprime-n2p1-n2p2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜500; ended≜2026-06-15T13:48:22Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8584/8599] Built Eureka.NoNatSqEqTwoMulSqS2 (1.1s) ✔ [8585/8599] Built Eureka.AmGmThreeCubeS2S2S1 (2.1s) ✔ [8586/8599] Built Eureka.AmgmFourCrossThreeVar (3.3s) ✔ [8587/8599] Built Eureka.ProdRangeOneAddInv (4.4s) ✔ [8588/8599] Built Eureka.EightSumPowFourGeSumPowFour (5.}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
