@@ -1,0 +1,9 @@
+𝔸5.1.run.catalan-r2-shift-nat-fib-int.sovereign-engine.20260615t133521581144z-23bf6079@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t133521581144z-23bf6079; goal≜catalan-r2-shift-nat-fib-int; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜catalan-r2-shift-nat-fib-int}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜139; ended≜2026-06-15T13:35:21Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8573/8602] Building Eureka.CatalanR2ShiftNatFibInt (233ms) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-catalan-r2-shift-nat-fib-int-sovereign-engine/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-catalan-r2-shift-nat-fib-int-sovereign-engine/.}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
