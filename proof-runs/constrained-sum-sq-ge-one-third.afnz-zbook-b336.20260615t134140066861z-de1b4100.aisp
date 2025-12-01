@@ -1,0 +1,9 @@
+𝔸5.1.run.constrained-sum-sq-ge-one-third.afnz-zbook-b336.20260615t134140066861z-de1b4100@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t134140066861z-de1b4100; goal≜constrained-sum-sq-ge-one-third; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜constrained-sum-sq-ge-one-third}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜189; ended≜2026-06-15T13:41:40Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8556/8603] Building Eureka.ConstrainedSumSqGeOneThird (190ms) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-constrained-sum-sq-ge-one-third-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-constrained-sum-sq-ge-one-third-afnz-zbook}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
