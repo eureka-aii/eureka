@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**438 open · 204 proved · 649 total prove-goals.**
+**437 open · 205 proved · 649 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -113,7 +113,6 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `fifth-power-mod-twentytwo-mem` — The fifth-power residues modulo 22 are exactly 0, 1, 10, 11, 12, and 21. | open | 3 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | The fifth-power residues modulo 22 are exactly 0, 1, 10, 11, 12, and 21. Not a named mathlib lemma in this form. |
 | `five-var-qm-am` — The square of a five-term sum is at most five times the sum of the five squares (QM-AM, five variables). | open | 3 | — | #400 Identity Engine (ADR-043) — inequality (SOS) family; promoted from candidate backlog (#610). | The square of a five-term sum is at most five times the sum of the five squares (QM-AM, five variables). Not a named mathlib lemma in this form. |
 | `four-var-qm-am-s2` — four-var-qm-am-s2 | open | 1 | — | — | — |
-| `fourth-power-mod-nine-mem` — Every fourth power is congruent to 0, 1, 4 or 7 modulo 9. | open | 2 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | Every fourth power is congruent to 0, 1, 4 or 7 modulo 9. Not a named mathlib lemma in this form. |
 | `fourth-power-mod-thirtytwo-mem` — Every natural number's fourth power is congruent to 0, 1, 16, or 17 modulo 32. | open | 3 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | Every natural number's fourth power is congruent to 0, 1, 16, or 17 modulo 32. Not a named mathlib lemma in this form. |
 | `fourth-power-mod-twentyfive-mem` — Every fourth power modulo 25 lies in the arithmetic-progression set {0,1,6,11,16,21}. | open | 2 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | Every fourth power modulo 25 lies in the arithmetic-progression set {0,1,6,11,16,21}. Not a named mathlib lemma in this form. |
 | `gcd-2n1-2n5-dvd-four` — The gcd of 2n+1 and 2n+5 always divides 4. | open | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 2n+1 and 2n+5 always divides 4. Not a named mathlib lemma in this form. |
@@ -524,6 +523,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `fourth-power-mod-five-mem` — Every natural number's fourth power is congruent to 0 or 1 modulo 5. | proved | 1 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | Every natural number's fourth power is congruent to 0 or 1 modulo 5. Not a named mathlib lemma in this form. |
 | `fourth-power-mod-five-s1` — fourth-power-mod-five-s1 | proved | 1 | — | — | — |
 | `fourth-power-mod-five-s2` — fourth-power-mod-five-s2 | proved | 1 | — | — | — |
+| `fourth-power-mod-nine-mem` — Every fourth power is congruent to 0, 1, 4 or 7 modulo 9. | proved | 2 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | Every fourth power is congruent to 0, 1, 4 or 7 modulo 9. Not a named mathlib lemma in this form. |
 | `fourth-power-mod-seventeen-mem` — The fourth-power residues modulo 17 are exactly {0,1,4,13,16}. | proved | 3 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | The fourth-power residues modulo 17 are exactly {0,1,4,13,16}. Not a named mathlib lemma in this form. |
 | `fourth-power-mod-sixteen-mem` — Every natural number's fourth power is congruent to 0 or 1 modulo 16. | proved | 2 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | Every natural number's fourth power is congruent to 0 or 1 modulo 16. Not a named mathlib lemma in this form. |
 | `fourth-power-mod-ten-mem` — The last decimal digit of any fourth power is always 0, 1, 5, or 6. | proved | 2 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | The last decimal digit of any fourth power is always 0, 1, 5, or 6. Not a named mathlib lemma in this form. |
