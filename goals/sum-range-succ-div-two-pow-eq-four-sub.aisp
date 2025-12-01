@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-succ-div-two-pow-eq-four-sub@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-succ-div-two-pow-eq-four-sub
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-succ-div-two-pow-eq-four-sub.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-succ-div-two-pow-eq-four-sub.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

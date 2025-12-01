@@ -1,0 +1,20 @@
+𝔸5.1.goal.eleventh-power-mod-twentythree-mem@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜eleventh-power-mod-twentythree-mem
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/eleventh-power-mod-twentythree-mem.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/eleventh-power-mod-twentythree-mem.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

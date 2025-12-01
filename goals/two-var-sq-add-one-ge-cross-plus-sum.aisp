@@ -1,0 +1,20 @@
+𝔸5.1.goal.two-var-sq-add-one-ge-cross-plus-sum@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜two-var-sq-add-one-ge-cross-plus-sum
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/two-var-sq-add-one-ge-cross-plus-sum.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/two-var-sq-add-one-ge-cross-plus-sum.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
