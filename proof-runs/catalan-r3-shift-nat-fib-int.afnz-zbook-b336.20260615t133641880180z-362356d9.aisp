@@ -1,0 +1,9 @@
+𝔸5.1.run.catalan-r3-shift-nat-fib-int.afnz-zbook-b336.20260615t133641880180z-362356d9@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t133641880180z-362356d9; goal≜catalan-r3-shift-nat-fib-int; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜catalan-r3-shift-nat-fib-int}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜213; ended≜2026-06-15T13:36:41Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8556/8603] Building Eureka.CatalanR3ShiftNatFibInt (177ms) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-catalan-r3-shift-nat-fib-int-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-catalan-r3-shift-nat-fib-int-afnz-zbook-b336/.la}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
