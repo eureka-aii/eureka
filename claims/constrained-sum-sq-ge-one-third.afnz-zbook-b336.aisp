@@ -1,0 +1,7 @@
+𝔸5.1.claim.constrained-sum-sq-ge-one-third.afnz-zbook-b336@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜constrained-sum-sq-ge-one-third; agent≜afnz-zbook-b336}
+⟦Σ:Times⟧{ts≜2026-06-15T13:36:52Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
