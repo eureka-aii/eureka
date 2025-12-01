@@ -1,7 +1,0 @@
-𝔸5.1.claim.gcd-np1-2np1-eq-one.claude-rmt-001@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜gcd-np1-2np1-eq-one; agent≜claude-rmt-001}
-⟦Σ:Times⟧{ts≜2026-06-15T14:41:28Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
