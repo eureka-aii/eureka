@@ -3,6 +3,7 @@ import sys
 from pathlib import Path
 
 from tools.gate_a.archive_packages import (
+    archive_proof_provenance,
     archive_roots_from_paths,
     changed_archive_roots,
     default_targets,
@@ -10,6 +11,19 @@ from tools.gate_a.archive_packages import (
     validate_archive_package,
     validate_changed,
 )
+
+
+def _git(repo: Path, *args: str) -> str:
+    return subprocess.run(
+        ("git", "-C", str(repo), *args), check=True, text=True, capture_output=True
+    ).stdout.strip()
+
+
+def _init_repo(repo: Path) -> None:
+    _git(repo, "init", "-q")
+    _git(repo, "config", "user.email", "t@t.t")
+    _git(repo, "config", "user.name", "t")
+    _git(repo, "config", "commit.gpgsign", "false")
 
 
 def completed(
@@ -161,3 +175,58 @@ def test_validate_changed_no_archive_changes_is_noop(tmp_path: Path):
         raise AssertionError(argv)
 
     assert validate_changed(tmp_path, "origin/main", runner) == 0
+
+
+def _archive_provenance_repo(tmp_path: Path) -> tuple[Path, str]:
+    """A real git repo: base commit has the active proof; HEAD has it archived
+    byte-identically into a package. Returns (repo, base_sha)."""
+    repo = tmp_path
+    _init_repo(repo)
+    (repo / "library" / "Eureka").mkdir(parents=True)
+    proof = "import Mathlib\n\ntheorem one : True := trivial\n"
+    (repo / "library" / "Eureka" / "One.lean").write_text(proof, encoding="utf-8")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "active proof")
+    base = _git(repo, "rev-parse", "HEAD")
+    # archive move: delete active, add byte-identical copy under the package
+    (repo / "library" / "Eureka" / "One.lean").unlink()
+    pkg = repo / "packages" / "eureka-archive-0001" / "library" / "Eureka"
+    pkg.mkdir(parents=True)
+    (pkg / "One.lean").write_text(proof, encoding="utf-8")
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "archive 0001")
+    return repo, base
+
+
+def test_archive_provenance_accepts_byte_identical_move(tmp_path: Path):
+    repo, base = _archive_provenance_repo(tmp_path)
+    package = repo / "packages" / "eureka-archive-0001"
+    assert archive_proof_provenance(repo, package, base) == 0
+
+
+def test_archive_provenance_rejects_tampered_proof(tmp_path: Path):
+    # ADR-048 guard: archived proof bytes differ from the verified active version
+    # (goal statement could be unchanged) -> must be rejected, since we no longer
+    # kernel-replay archives.
+    repo, base = _archive_provenance_repo(tmp_path)
+    package = repo / "packages" / "eureka-archive-0001"
+    (package / "library" / "Eureka" / "One.lean").write_text(
+        "import Mathlib\n\ntheorem one : True := sorry\n", encoding="utf-8"
+    )
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "tamper")
+    assert archive_proof_provenance(repo, package, base) == 1
+
+
+def test_archive_provenance_rejects_net_new_proof(tmp_path: Path):
+    # A proof that never existed active (no base counterpart) cannot appear in an
+    # archive — it was never kernel-verified.
+    repo, base = _archive_provenance_repo(tmp_path)
+    package = repo / "packages" / "eureka-archive-0001"
+    pkg = package / "library" / "Eureka"
+    (pkg / "Sneaky.lean").write_text(
+        "import Mathlib\n\ntheorem sneaky : True := trivial\n", encoding="utf-8"
+    )
+    _git(repo, "add", "-A")
+    _git(repo, "commit", "-q", "-m", "net-new")
+    assert archive_proof_provenance(repo, package, base) == 1
