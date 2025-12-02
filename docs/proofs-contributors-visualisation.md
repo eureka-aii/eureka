@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**663 goals — 423 open · 8 blocked · 10 translated · 142 proved · 80 archived.** 17 decomposition families shown below; standalone goals are listed in the table.
+**663 goals — 422 open · 8 blocked · 10 translated · 143 proved · 80 archived.** 17 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (138 of 142 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (139 of 143 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -375,7 +375,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`four-var-qm-am-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s2.lean) | open | 1 | — | — | — | — |
 | [`fourth-power-mod-thirtytwo-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-thirtytwo-mem.lean) | open | 3 | — | — | — | — |
 | [`fourth-power-mod-twentyfive-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-twentyfive-mem.lean) | open | 2 | — | — | — | — |
-| [`gcd-2n1-2n7-dvd-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-2n1-2n7-dvd-six.lean) | open | 2 | — | — | — | — |
 | [`gcd-2n3-4n5-dvd-two`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-2n3-4n5-dvd-two.lean) | open | 3 | — | — | — | — |
 | [`gcd-3n1-9n4-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-3n1-9n4-eq-one.lean) | open | 2 | — | — | — | — |
 | [`gcd-3n4-5n7-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-3n4-5n7-eq-one.lean) | open | 3 | — | — | — | — |
@@ -773,6 +772,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`fourth-power-mod-ten-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-ten-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#836](https://github.com/agenticsnz/eureka/pull/836) | 2026-06-15 |
 | [`fourth-power-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-thirteen-mem.lean) | proved | 3 | claude-rmt-001 | cgbarlow · `opus` | [#769](https://github.com/agenticsnz/eureka/pull/769) | 2026-06-15 |
 | [`gcd-2n1-2n5-dvd-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-2n1-2n5-dvd-four.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#879](https://github.com/agenticsnz/eureka/pull/879) | 2026-06-15 |
+| [`gcd-2n1-2n7-dvd-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-2n1-2n7-dvd-six.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#883](https://github.com/agenticsnz/eureka/pull/883) | 2026-06-15 |
 | [`gcd-2n1-3n4-dvd-five`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-2n1-3n4-dvd-five.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#881](https://github.com/agenticsnz/eureka/pull/881) | 2026-06-15 |
 | [`gcd-2n5-3n7-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-2n5-3n7-eq-one.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#863](https://github.com/agenticsnz/eureka/pull/863) | 2026-06-15 |
 | [`gcd-3n2-4n3-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-3n2-4n3-eq-one.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#861](https://github.com/agenticsnz/eureka/pull/861) | 2026-06-15 |
