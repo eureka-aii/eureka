@@ -1,0 +1,9 @@
+𝔸5.1.run.diff-twelfth-power-dvd-by-diff-cube.sovereign-engine.20260615t152038842846z-aaa8fd11@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t152038842846z-aaa8fd11; goal≜diff-twelfth-power-dvd-by-diff-cube; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜diff-twelfth-power-dvd-by-diff-cube}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1918; ended≜2026-06-15T15:20:38Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
