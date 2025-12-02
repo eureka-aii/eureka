@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**663 goals — 421 open · 8 blocked · 10 translated · 144 proved · 80 archived.** 17 decomposition families shown below; standalone goals are listed in the table.
+**663 goals — 421 open · 8 blocked · 10 translated · 86 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (140 of 144 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (83 of 86 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -94,18 +94,6 @@ flowchart LR
   g_dvd_210_pow_fifteen_sub_pow_three_s4["dvd-210-pow-fifteen-sub-pow-three-s4"]
   class g_dvd_210_pow_fifteen_sub_pow_three_s4 open;
   click g_dvd_210_pow_fifteen_sub_pow_three_s4 "https://github.com/agenticsnz/eureka/blob/main/goals/dvd-210-pow-fifteen-sub-pow-three-s4.lean" "dvd-210-pow-fifteen-sub-pow-three-s4 — open"
-  g_four_consecutive_product_add_one_square["four-consecutive-product-add-one-square"]
-  class g_four_consecutive_product_add_one_square proved;
-  click g_four_consecutive_product_add_one_square "https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square.lean" "four-consecutive-product-add-one-square — proved"
-  g_four_consecutive_product_add_one_square_s1["four-consecutive-product-add-one-square-s1"]
-  class g_four_consecutive_product_add_one_square_s1 proved;
-  click g_four_consecutive_product_add_one_square_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s1.lean" "four-consecutive-product-add-one-square-s1 — proved"
-  g_four_consecutive_product_add_one_square_s2["four-consecutive-product-add-one-square-s2"]
-  class g_four_consecutive_product_add_one_square_s2 proved;
-  click g_four_consecutive_product_add_one_square_s2 "https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s2.lean" "four-consecutive-product-add-one-square-s2 — proved"
-  g_four_consecutive_product_add_one_square_s3["four-consecutive-product-add-one-square-s3"]
-  class g_four_consecutive_product_add_one_square_s3 proved;
-  click g_four_consecutive_product_add_one_square_s3 "https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s3.lean" "four-consecutive-product-add-one-square-s3 — proved"
   g_four_var_qm_am["four-var-qm-am"]
   class g_four_var_qm_am blocked;
   click g_four_var_qm_am "https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am.lean" "four-var-qm-am — blocked"
@@ -181,24 +169,6 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4["sq-add-sq-eq-three-mul-sq-s4"]
   class g_sq_add_sq_eq_three_mul_sq_s4 open;
   click g_sq_add_sq_eq_three_mul_sq_s4 "https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4.lean" "sq-add-sq-eq-three-mul-sq-s4 — open"
-  g_sum_four_pow_ge_sq_prod["sum-four-pow-ge-sq-prod"]
-  class g_sum_four_pow_ge_sq_prod proved;
-  click g_sum_four_pow_ge_sq_prod "https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-pow-ge-sq-prod.lean" "sum-four-pow-ge-sq-prod — proved"
-  g_sum_four_pow_ge_sq_prod_s1["sum-four-pow-ge-sq-prod-s1"]
-  class g_sum_four_pow_ge_sq_prod_s1 proved;
-  click g_sum_four_pow_ge_sq_prod_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-pow-ge-sq-prod-s1.lean" "sum-four-pow-ge-sq-prod-s1 — proved"
-  g_sum_four_pow_ge_sq_prod_s2["sum-four-pow-ge-sq-prod-s2"]
-  class g_sum_four_pow_ge_sq_prod_s2 proved;
-  click g_sum_four_pow_ge_sq_prod_s2 "https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-pow-ge-sq-prod-s2.lean" "sum-four-pow-ge-sq-prod-s2 — proved"
-  g_sum_four_sq_ge_two_cross["sum-four-sq-ge-two-cross"]
-  class g_sum_four_sq_ge_two_cross proved;
-  click g_sum_four_sq_ge_two_cross "https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-sq-ge-two-cross.lean" "sum-four-sq-ge-two-cross — proved"
-  g_sum_four_sq_ge_two_cross_s1["sum-four-sq-ge-two-cross-s1"]
-  class g_sum_four_sq_ge_two_cross_s1 proved;
-  click g_sum_four_sq_ge_two_cross_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-sq-ge-two-cross-s1.lean" "sum-four-sq-ge-two-cross-s1 — proved"
-  g_sum_four_sq_ge_two_cross_s2["sum-four-sq-ge-two-cross-s2"]
-  class g_sum_four_sq_ge_two_cross_s2 proved;
-  click g_sum_four_sq_ge_two_cross_s2 "https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-sq-ge-two-cross-s2.lean" "sum-four-sq-ge-two-cross-s2 — proved"
   g_sum_icc_choose_hockey_stick["sum-icc-choose-hockey-stick"]
   class g_sum_icc_choose_hockey_stick blocked;
   click g_sum_icc_choose_hockey_stick "https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-choose-hockey-stick.lean" "sum-icc-choose-hockey-stick — blocked"
@@ -230,9 +200,6 @@ flowchart LR
   g_dvd_210_pow_fifteen_sub_pow_three --> g_dvd_210_pow_fifteen_sub_pow_three_s2
   g_dvd_210_pow_fifteen_sub_pow_three --> g_dvd_210_pow_fifteen_sub_pow_three_s3
   g_dvd_210_pow_fifteen_sub_pow_three --> g_dvd_210_pow_fifteen_sub_pow_three_s4
-  g_four_consecutive_product_add_one_square --> g_four_consecutive_product_add_one_square_s1
-  g_four_consecutive_product_add_one_square --> g_four_consecutive_product_add_one_square_s2
-  g_four_consecutive_product_add_one_square --> g_four_consecutive_product_add_one_square_s3
   g_four_var_qm_am --> g_four_var_qm_am_s1
   g_four_var_qm_am --> g_four_var_qm_am_s2
   g_four_var_qm_am --> g_four_var_qm_am_s3
@@ -253,10 +220,6 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq --> g_sq_add_sq_eq_three_mul_sq_s2
   g_sq_add_sq_eq_three_mul_sq --> g_sq_add_sq_eq_three_mul_sq_s3
   g_sq_add_sq_eq_three_mul_sq --> g_sq_add_sq_eq_three_mul_sq_s4
-  g_sum_four_pow_ge_sq_prod --> g_sum_four_pow_ge_sq_prod_s1
-  g_sum_four_pow_ge_sq_prod --> g_sum_four_pow_ge_sq_prod_s2
-  g_sum_four_sq_ge_two_cross --> g_sum_four_sq_ge_two_cross_s1
-  g_sum_four_sq_ge_two_cross --> g_sum_four_sq_ge_two_cross_s2
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s1
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s2
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s3
@@ -715,27 +678,19 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`am-hm-two-var-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/am-hm-two-var-s2.lean) | proved | 1 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#652](https://github.com/agenticsnz/eureka/pull/652) | 2026-06-15 |
 | [`am-hm-two-var-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/am-hm-two-var-s3.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#646](https://github.com/agenticsnz/eureka/pull/646) | 2026-06-15 |
 | [`amgm-four-cross-three-var`](https://github.com/agenticsnz/eureka/blob/main/goals/amgm-four-cross-three-var.lean) | proved | 3 | thebeast-ace7 | adam91holt | [#678](https://github.com/agenticsnz/eureka/pull/678) | 2026-06-15 |
-| [`aurifeuillian-quartic-dvd`](https://github.com/agenticsnz/eureka/blob/main/goals/aurifeuillian-quartic-dvd.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#617](https://github.com/agenticsnz/eureka/pull/617) | 2026-06-15 |
-| [`cauchy-schwarz-three-term`](https://github.com/agenticsnz/eureka/blob/main/goals/cauchy-schwarz-three-term.lean) | proved | 3 | claude-rmt-001 | perttu · `opus` | [#692](https://github.com/agenticsnz/eureka/pull/692) | 2026-06-15 |
-| [`consecutive-cubes-diff-odd`](https://github.com/agenticsnz/eureka/blob/main/goals/consecutive-cubes-diff-odd.lean) | proved | 2 | claude-rmt-001 | perttu · `opus` | [#726](https://github.com/agenticsnz/eureka/pull/726) | 2026-06-15 |
-| [`consecutive-triangular-eq-square`](https://github.com/agenticsnz/eureka/blob/main/goals/consecutive-triangular-eq-square.lean) | proved | 2 | p3-b1 | cgbarlow · `opus` | [#347](https://github.com/agenticsnz/eureka/pull/347) | 2026-06-13 |
 | [`constrained-pairsum-le-three-sum-three`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-pairsum-le-three-sum-three.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#842](https://github.com/agenticsnz/eureka/pull/842) | 2026-06-15 |
 | [`constrained-sum-sq-ge-three`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-sum-sq-ge-three.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#633](https://github.com/agenticsnz/eureka/pull/633) | 2026-06-15 |
 | [`coprime-2n1-3n2`](https://github.com/agenticsnz/eureka/blob/main/goals/coprime-2n1-3n2.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#680](https://github.com/agenticsnz/eureka/pull/680) | 2026-06-15 |
 | [`coprime-2n1-n1`](https://github.com/agenticsnz/eureka/blob/main/goals/coprime-2n1-n1.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#619](https://github.com/agenticsnz/eureka/pull/619) | 2026-06-15 |
 | [`coprime-n-sq-n-add-one`](https://github.com/agenticsnz/eureka/blob/main/goals/coprime-n-sq-n-add-one.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#718](https://github.com/agenticsnz/eureka/pull/718) | 2026-06-15 |
 | [`cube-mod-eighteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-eighteen-mem.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#784](https://github.com/agenticsnz/eureka/pull/784) | 2026-06-15 |
-| [`cube-mod-four`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-four.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#745](https://github.com/agenticsnz/eureka/pull/745) | 2026-06-15 |
 | [`cube-mod-nine`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-nine.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#620](https://github.com/agenticsnz/eureka/pull/620) | 2026-06-15 |
-| [`cube-mod-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-seven.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#743](https://github.com/agenticsnz/eureka/pull/743) | 2026-06-15 |
 | [`cube-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-thirteen-mem.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#625](https://github.com/agenticsnz/eureka/pull/625) | 2026-06-15 |
 | [`cube-mod-thirtyone-nonresidue-five`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-thirtyone-nonresidue-five.lean) | proved | 3 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#777](https://github.com/agenticsnz/eureka/pull/777) | 2026-06-15 |
 | [`cube-mod-twentyone-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-twentyone-mem.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#844](https://github.com/agenticsnz/eureka/pull/844) | 2026-06-15 |
 | [`cube-mod-twentyseven-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-twentyseven-mem.lean) | proved | 3 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#811](https://github.com/agenticsnz/eureka/pull/811) | 2026-06-15 |
-| [`cube-sum-ge-mul-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-sum-ge-mul-sq.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#675](https://github.com/agenticsnz/eureka/pull/675) | 2026-06-15 |
 | [`cube-sum-ge-three-prod-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-sum-ge-three-prod-s1.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#698](https://github.com/agenticsnz/eureka/pull/698) | 2026-06-15 |
 | [`cube-sum-ge-three-prod-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-sum-ge-three-prod-s3.lean) | proved | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#493](https://github.com/agenticsnz/eureka/pull/493) | 2026-06-14 |
-| [`descartes-total-angular-defect`](https://github.com/agenticsnz/eureka/blob/main/goals/descartes-total-angular-defect.lean) | proved | 4 | oma-2-c50d | perttu | [#465](https://github.com/agenticsnz/eureka/pull/465) | 2026-06-14 |
 | [`diff-sixth-power-dvd-by-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/diff-sixth-power-dvd-by-sum.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#865](https://github.com/agenticsnz/eureka/pull/865) | 2026-06-15 |
 | [`discriminant-nonneg`](https://github.com/agenticsnz/eureka/blob/main/goals/discriminant-nonneg.lean) | proved | 3 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#665](https://github.com/agenticsnz/eureka/pull/665) | 2026-06-15 |
 | [`discriminant-nonneg-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/discriminant-nonneg-s1.lean) | proved | 1 | claude-rmt-001 | cgbarlow · `opus` | [#710](https://github.com/agenticsnz/eureka/pull/710) | 2026-06-15 |
@@ -748,18 +703,9 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`dvd-66-pow-eleven-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-66-pow-eleven-sub-self.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#629](https://github.com/agenticsnz/eureka/pull/629) | 2026-06-15 |
 | [`dvd-798-pow-nineteen-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-798-pow-nineteen-sub-self.lean) | proved | 3 | oma-2-c50d | perttu | [#767](https://github.com/agenticsnz/eureka/pull/767) | 2026-06-15 |
 | [`dvd-nine-pow-nine-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-nine-pow-nine-sub-pow-three.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#630](https://github.com/agenticsnz/eureka/pull/630) | 2026-06-15 |
-| [`eight-dvd-consecutive-odd-sq-diff`](https://github.com/agenticsnz/eureka/blob/main/goals/eight-dvd-consecutive-odd-sq-diff.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#495](https://github.com/agenticsnz/eureka/pull/495) | 2026-06-14 |
 | [`eight-sum-pow-four-ge-sum-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/eight-sum-pow-four-ge-sum-pow-four.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#631](https://github.com/agenticsnz/eureka/pull/631) | 2026-06-15 |
-| [`eight-triangular-add-one-eq-odd-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/eight-triangular-add-one-eq-odd-sq.lean) | proved | 2 | p3-a1 | cgbarlow · `opus` | [#307](https://github.com/agenticsnz/eureka/pull/307) | 2026-06-13 |
 | [`eighth-power-mod-fifteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/eighth-power-mod-fifteen-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#859](https://github.com/agenticsnz/eureka/pull/859) | 2026-06-15 |
 | [`fifth-power-mod-eleven`](https://github.com/agenticsnz/eureka/blob/main/goals/fifth-power-mod-eleven.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#632](https://github.com/agenticsnz/eureka/pull/632) | 2026-06-15 |
-| [`fifth-power-mod-twentyfive-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fifth-power-mod-twentyfive-mem.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#757](https://github.com/agenticsnz/eureka/pull/757) | 2026-06-15 |
-| [`forty-two-dvd-pow-seven-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/forty-two-dvd-pow-seven-sub-self.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#737](https://github.com/agenticsnz/eureka/pull/737) | 2026-06-15 |
-| [`four-consecutive-product-add-one-square`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square.lean) | proved | 2 | oma-2-c50d | perttu | [#573](https://github.com/agenticsnz/eureka/pull/573) | 2026-06-15 |
-| [`four-consecutive-product-add-one-square-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s1.lean) | proved | 1 | oma-2-c50d | perttu | [#437](https://github.com/agenticsnz/eureka/pull/437) | 2026-06-14 |
-| [`four-consecutive-product-add-one-square-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s2.lean) | proved | 1 | oma-2-c50d | perttu | [#438](https://github.com/agenticsnz/eureka/pull/438) | 2026-06-14 |
-| [`four-consecutive-product-add-one-square-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s3.lean) | proved | 1 | — | adam91holt · `gpt-5.5` | — | 2026-06-14 |
-| [`four-mul-prod-le-sq-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/four-mul-prod-le-sq-sum.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#498](https://github.com/agenticsnz/eureka/pull/498) | 2026-06-14 |
 | [`four-not-dvd-sq-add-two`](https://github.com/agenticsnz/eureka/blob/main/goals/four-not-dvd-sq-add-two.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#634](https://github.com/agenticsnz/eureka/pull/634) | 2026-06-15 |
 | [`four-var-cyclic-sos`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-cyclic-sos.lean) | proved | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#639](https://github.com/agenticsnz/eureka/pull/639) | 2026-06-15 |
 | [`four-var-qm-am-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/four-var-qm-am-s1.lean) | proved | 1 | oma-2-c50d | perttu | [#751](https://github.com/agenticsnz/eureka/pull/751) | 2026-06-15 |
@@ -767,8 +713,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`fourth-power-mod-eight-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-eight-mem.lean) | proved | 3 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#640](https://github.com/agenticsnz/eureka/pull/640) | 2026-06-15 |
 | [`fourth-power-mod-five-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-five-mem.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#831](https://github.com/agenticsnz/eureka/pull/831) | 2026-06-15 |
 | [`fourth-power-mod-nine-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-nine-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#841](https://github.com/agenticsnz/eureka/pull/841) | 2026-06-15 |
-| [`fourth-power-mod-seventeen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-seventeen-mem.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#753](https://github.com/agenticsnz/eureka/pull/753) | 2026-06-15 |
-| [`fourth-power-mod-sixteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-sixteen-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#749](https://github.com/agenticsnz/eureka/pull/749) | 2026-06-15 |
 | [`fourth-power-mod-ten-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-ten-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#836](https://github.com/agenticsnz/eureka/pull/836) | 2026-06-15 |
 | [`fourth-power-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-thirteen-mem.lean) | proved | 3 | claude-rmt-001 | cgbarlow · `opus` | [#769](https://github.com/agenticsnz/eureka/pull/769) | 2026-06-15 |
 | [`gcd-2n1-2n5-dvd-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-2n1-2n5-dvd-four.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#879](https://github.com/agenticsnz/eureka/pull/879) | 2026-06-15 |
@@ -780,14 +724,12 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gcd-5n2-7n3-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-5n2-7n3-eq-one.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#794](https://github.com/agenticsnz/eureka/pull/794) | 2026-06-15 |
 | [`gcd-lin-3n2-5n3`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-lin-3n2-5n3.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#658](https://github.com/agenticsnz/eureka/pull/658) | 2026-06-15 |
 | [`gcd-n-add-six-dvd-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-n-add-six-dvd-six.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#869](https://github.com/agenticsnz/eureka/pull/869) | 2026-06-15 |
-| [`gcd-n1-n4-dvd-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-n1-n4-dvd-three.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#732](https://github.com/agenticsnz/eureka/pull/732) | 2026-06-15 |
 | [`gcd-n1-n7-dvd-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-n1-n7-dvd-six.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#872](https://github.com/agenticsnz/eureka/pull/872) | 2026-06-15 |
 | [`gcd-n2-2n5-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-n2-2n5-eq-one.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#866](https://github.com/agenticsnz/eureka/pull/866) | 2026-06-15 |
 | [`gcd-n2-n4-dvd-two`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-n2-n4-dvd-two.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#870](https://github.com/agenticsnz/eureka/pull/870) | 2026-06-15 |
 | [`gcd-n2-n6-dvd-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-n2-n6-dvd-four.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#874](https://github.com/agenticsnz/eureka/pull/874) | 2026-06-15 |
 | [`gcd-n2-n8-dvd-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-n2-n8-dvd-six.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#876](https://github.com/agenticsnz/eureka/pull/876) | 2026-06-15 |
 | [`gcd-np1-2np1-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-np1-2np1-eq-one.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#867](https://github.com/agenticsnz/eureka/pull/867) | 2026-06-15 |
-| [`gcd-self-add-dvd`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-self-add-dvd.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#728](https://github.com/agenticsnz/eureka/pull/728) | 2026-06-15 |
 | [`nat-sq-lt-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow.lean) | proved | 3 | — | adam91holt · `gpt-5.5` | — | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow-s1.lean) | proved | 1 | oma-2-c50d | perttu | [#442](https://github.com/agenticsnz/eureka/pull/442) | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s2-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow-s2-s1.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#666](https://github.com/agenticsnz/eureka/pull/666) | 2026-06-15 |
@@ -801,18 +743,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`no-nat-sq-eq-two-mul-sq-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s1.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#670](https://github.com/agenticsnz/eureka/pull/670) | 2026-06-15 |
 | [`no-nat-sq-eq-two-mul-sq-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s2.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#671](https://github.com/agenticsnz/eureka/pull/671) | 2026-06-15 |
 | [`no-nat-sq-eq-two-mul-sq-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/no-nat-sq-eq-two-mul-sq-s3.lean) | proved | 1 | thebeast-ace7 | adam91holt | [#673](https://github.com/agenticsnz/eureka/pull/673) | 2026-06-15 |
-| [`one-add-four-b-fourth-not-prime`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-four-b-fourth-not-prime.lean) | proved | 3 | p3-a1 | cgbarlow · `opus` | [#315](https://github.com/agenticsnz/eureka/pull/315) | 2026-06-13 |
-| [`one-add-three-x-le-cube`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-three-x-le-cube.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#706](https://github.com/agenticsnz/eureka/pull/706) | 2026-06-15 |
-| [`one-add-two-x-le-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-two-x-le-sq.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#650](https://github.com/agenticsnz/eureka/pull/650) | 2026-06-15 |
-| [`pow-four-add-sq-add-one-factor`](https://github.com/agenticsnz/eureka/blob/main/goals/pow-four-add-sq-add-one-factor.lean) | proved | 2 | p3-b1 | cgbarlow · `opus` | [#320](https://github.com/agenticsnz/eureka/pull/320) | 2026-06-13 |
-| [`pow-four-add-sq-add-one-not-prime`](https://github.com/agenticsnz/eureka/blob/main/goals/pow-four-add-sq-add-one-not-prime.lean) | proved | 3 | p3-b1 | cgbarlow · `opus` | [#337](https://github.com/agenticsnz/eureka/pull/337) | 2026-06-13 |
-| [`prod-pair-sums-ge-eight-mul`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-pair-sums-ge-eight-mul.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#700](https://github.com/agenticsnz/eureka/pull/700) | 2026-06-15 |
-| [`prod-range-one-add-inv`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-range-one-add-inv.lean) | proved | 3 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#509](https://github.com/agenticsnz/eureka/pull/509) | 2026-06-14 |
-| [`product-le-quarter-of-sum-one`](https://github.com/agenticsnz/eureka/blob/main/goals/product-le-quarter-of-sum-one.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#656](https://github.com/agenticsnz/eureka/pull/656) | 2026-06-15 |
-| [`qm-am-three-var`](https://github.com/agenticsnz/eureka/blob/main/goals/qm-am-three-var.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#704](https://github.com/agenticsnz/eureka/pull/704) | 2026-06-15 |
-| [`quartic-ge-cross`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-ge-cross.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#702](https://github.com/agenticsnz/eureka/pull/702) | 2026-06-15 |
-| [`quartic-ge-sq-prod`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-ge-sq-prod.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#689](https://github.com/agenticsnz/eureka/pull/689) | 2026-06-15 |
-| [`recip-succ-lt-recip`](https://github.com/agenticsnz/eureka/blob/main/goals/recip-succ-lt-recip.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#735](https://github.com/agenticsnz/eureka/pull/735) | 2026-06-15 |
 | [`six-dvd-pow-three-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/six-dvd-pow-three-sub-self.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#774](https://github.com/agenticsnz/eureka/pull/774) | 2026-06-15 |
 | [`six-dvd-three-consecutive-int`](https://github.com/agenticsnz/eureka/blob/main/goals/six-dvd-three-consecutive-int.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#778](https://github.com/agenticsnz/eureka/pull/778) | 2026-06-15 |
 | [`sixth-power-mod-nine-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/sixth-power-mod-nine-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#829](https://github.com/agenticsnz/eureka/pull/829) | 2026-06-15 |
@@ -821,41 +751,26 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sq-add-sq-eq-three-mul-sq-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s1.lean) | proved | 1 | p3-b1 | cgbarlow · `opus` | [#323](https://github.com/agenticsnz/eureka/pull/323) | 2026-06-13 |
 | [`sq-add-sq-eq-three-mul-sq-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s2.lean) | proved | 1 | p3-b1 | cgbarlow · `opus` | [#332](https://github.com/agenticsnz/eureka/pull/332) | 2026-06-13 |
 | [`sq-add-sq-eq-three-mul-sq-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s3.lean) | proved | 1 | p3-a1 | cgbarlow · `opus` | [#330](https://github.com/agenticsnz/eureka/pull/330) | 2026-06-13 |
-| [`sq-lt-cube-of-one-lt`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-lt-cube-of-one-lt.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#723](https://github.com/agenticsnz/eureka/pull/723) | 2026-06-15 |
 | [`sq-mod-eight-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-mod-eight-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#849](https://github.com/agenticsnz/eureka/pull/849) | 2026-06-15 |
 | [`sq-mod-eleven-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-mod-eleven-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#853](https://github.com/agenticsnz/eureka/pull/853) | 2026-06-15 |
 | [`sq-mod-fifteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-mod-fifteen-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#857](https://github.com/agenticsnz/eureka/pull/857) | 2026-06-15 |
 | [`sq-mod-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-mod-seven.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#828](https://github.com/agenticsnz/eureka/pull/828) | 2026-06-15 |
 | [`sq-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-mod-thirteen-mem.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#856](https://github.com/agenticsnz/eureka/pull/856) | 2026-06-15 |
-| [`sq-sum-le-two-mul-sum-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-sum-le-two-mul-sum-sq.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#570](https://github.com/agenticsnz/eureka/pull/570) | 2026-06-15 |
-| [`sum-four-pow-ge-sq-prod`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-pow-ge-sq-prod.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#690](https://github.com/agenticsnz/eureka/pull/690) | 2026-06-15 |
-| [`sum-four-pow-ge-sq-prod-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-pow-ge-sq-prod-s1.lean) | proved | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#544](https://github.com/agenticsnz/eureka/pull/544) | 2026-06-14 |
-| [`sum-four-pow-ge-sq-prod-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-pow-ge-sq-prod-s2.lean) | proved | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#546](https://github.com/agenticsnz/eureka/pull/546) | 2026-06-14 |
-| [`sum-four-sq-ge-two-cross`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-sq-ge-two-cross.lean) | proved | 2 | claude-rmt-001 | cgbarlow · `leanstral-2603` | [#686](https://github.com/agenticsnz/eureka/pull/686) | 2026-06-15 |
-| [`sum-four-sq-ge-two-cross-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-sq-ge-two-cross-s1.lean) | proved | 1 | steves-mac-mini-50c1 | yarcles · `opus` | [#547](https://github.com/agenticsnz/eureka/pull/547) | 2026-06-14 |
-| [`sum-four-sq-ge-two-cross-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-sq-ge-two-cross-s2.lean) | proved | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#549](https://github.com/agenticsnz/eureka/pull/549) | 2026-06-14 |
-| [`sum-range-choose-mul-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-choose-mul-two-pow.lean) | proved | 2 | p3-a1 | cgbarlow · `opus` | [#338](https://github.com/agenticsnz/eureka/pull/338) | 2026-06-13 |
-| [`sum-range-cube-mul-choose`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-cube-mul-choose.lean) | proved | 3 | p3-b1 | cgbarlow · `opus` | [#340](https://github.com/agenticsnz/eureka/pull/340) | 2026-06-13 |
-| [`sum-range-fall-mul-choose`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fall-mul-choose.lean) | proved | 3 | p3-a1 | cgbarlow · `opus` | [#339](https://github.com/agenticsnz/eureka/pull/339) | 2026-06-13 |
-| [`sum-range-fib-even-index`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fib-even-index.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#408](https://github.com/agenticsnz/eureka/pull/408) | 2026-06-14 |
-| [`sum-range-fib-odd-index`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fib-odd-index.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#406](https://github.com/agenticsnz/eureka/pull/406) | 2026-06-14 |
-| [`sum-range-id-eq-choose-two`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-id-eq-choose-two.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#403](https://github.com/agenticsnz/eureka/pull/403) | 2026-06-14 |
-| [`sum-range-pow-six-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-pow-six-closed-form.lean) | proved | 3 | p3-a1 | cgbarlow · `opus` | [#348](https://github.com/agenticsnz/eureka/pull/348) | 2026-06-13 |
-| [`sum-range-sq-mul-choose`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-sq-mul-choose.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#266](https://github.com/agenticsnz/eureka/pull/266) | 2026-06-13 |
-| [`sum-range-three-consecutive-product`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-three-consecutive-product.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#407](https://github.com/agenticsnz/eureka/pull/407) | 2026-06-14 |
-| [`sum-sq-add-one-ge-mul-add`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-add-one-ge-mul-add.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#705](https://github.com/agenticsnz/eureka/pull/705) | 2026-06-15 |
-| [`sum-sq-add-three-ge-two-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-add-three-ge-two-sum.lean) | proved | 2 | claude-rmt-001 | cgbarlow · `leanstral-2603` | [#695](https://github.com/agenticsnz/eureka/pull/695) | 2026-06-15 |
-| [`sum-three-squares-ge-sum-products`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-three-squares-ge-sum-products.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#432](https://github.com/agenticsnz/eureka/pull/432) | 2026-06-14 |
-| [`thirty-dvd-pow-five-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/thirty-dvd-pow-five-sub-self.lean) | proved | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#565](https://github.com/agenticsnz/eureka/pull/565) | 2026-06-14 |
-| [`twelve-dvd-pow-four-sub-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/twelve-dvd-pow-four-sub-sq.lean) | proved | 2 | oma-2-c50d | perttu | [#567](https://github.com/agenticsnz/eureka/pull/567) | 2026-06-15 |
-| [`twenty-four-dvd-four-consecutive`](https://github.com/agenticsnz/eureka/blob/main/goals/twenty-four-dvd-four-consecutive.lean) | proved | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#569](https://github.com/agenticsnz/eureka/pull/569) | 2026-06-15 |
-| [`two-abs-le-sq-add-one`](https://github.com/agenticsnz/eureka/blob/main/goals/two-abs-le-sq-add-one.lean) | proved | 2 | oma-2-c50d | perttu | [#571](https://github.com/agenticsnz/eureka/pull/571) | 2026-06-14 |
-| [`two-abs-mul-le-sq-add-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/two-abs-mul-le-sq-add-sq.lean) | proved | 2 | claude-rmt-001 | perttu · `gemini-3.1-pro-preview` | [#719](https://github.com/agenticsnz/eureka/pull/719) | 2026-06-15 |
 | [`abstract-regular-polyhedron-classification`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-classification.lean) | archived | 3 | — | — | — | 2026-06-13 |
 | [`alternating-sum-naturals`](https://github.com/agenticsnz/eureka/blob/main/goals/alternating-sum-naturals.lean) | archived | 3 | mac-158f | OceanLi | [#204](https://github.com/agenticsnz/eureka/pull/204) | 2026-06-11 |
 | [`and-comm-imp`](https://github.com/agenticsnz/eureka/blob/main/goals/and-comm-imp.lean) | archived | 1 | prover-bravo | Chris Barlow | [#70](https://github.com/agenticsnz/eureka/pull/70) | 2026-06-10 |
+| [`aurifeuillian-quartic-dvd`](https://github.com/agenticsnz/eureka/blob/main/goals/aurifeuillian-quartic-dvd.lean) | archived | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#617](https://github.com/agenticsnz/eureka/pull/617) | 2026-06-15 |
 | [`binder-shape-canary`](https://github.com/agenticsnz/eureka/blob/main/goals/binder-shape-canary.lean) | archived | 1 | — | — | — | 2026-06-12 |
+| [`cauchy-schwarz-three-term`](https://github.com/agenticsnz/eureka/blob/main/goals/cauchy-schwarz-three-term.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#692](https://github.com/agenticsnz/eureka/pull/692) | 2026-06-15 |
+| [`consecutive-cubes-diff-odd`](https://github.com/agenticsnz/eureka/blob/main/goals/consecutive-cubes-diff-odd.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#726](https://github.com/agenticsnz/eureka/pull/726) | 2026-06-15 |
+| [`consecutive-triangular-eq-square`](https://github.com/agenticsnz/eureka/blob/main/goals/consecutive-triangular-eq-square.lean) | archived | 2 | p3-b1 | cgbarlow · `opus` | [#347](https://github.com/agenticsnz/eureka/pull/347) | 2026-06-13 |
 | [`cube-eq-triangular-sq-diff`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-eq-triangular-sq-diff.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#322](https://github.com/agenticsnz/eureka/pull/322) | 2026-06-13 |
+| [`cube-mod-four`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-four.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#745](https://github.com/agenticsnz/eureka/pull/745) | 2026-06-15 |
+| [`cube-mod-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-mod-seven.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#743](https://github.com/agenticsnz/eureka/pull/743) | 2026-06-15 |
+| [`cube-sum-ge-mul-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-sum-ge-mul-sq.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#675](https://github.com/agenticsnz/eureka/pull/675) | 2026-06-15 |
+| [`descartes-total-angular-defect`](https://github.com/agenticsnz/eureka/blob/main/goals/descartes-total-angular-defect.lean) | archived | 4 | oma-2-c50d | perttu | [#465](https://github.com/agenticsnz/eureka/pull/465) | 2026-06-14 |
+| [`eight-dvd-consecutive-odd-sq-diff`](https://github.com/agenticsnz/eureka/blob/main/goals/eight-dvd-consecutive-odd-sq-diff.lean) | archived | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#495](https://github.com/agenticsnz/eureka/pull/495) | 2026-06-14 |
+| [`eight-triangular-add-one-eq-odd-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/eight-triangular-add-one-eq-odd-sq.lean) | archived | 2 | p3-a1 | cgbarlow · `opus` | [#307](https://github.com/agenticsnz/eureka/pull/307) | 2026-06-13 |
 | [`euclid-perfect-numbers`](https://github.com/agenticsnz/eureka/blob/main/goals/euclid-perfect-numbers.lean) | archived | 3 | p3-a1 | cgbarlow · `opus` | [#370](https://github.com/agenticsnz/eureka/pull/370) | 2026-06-13 |
 | [`euclid-perfect-numbers-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/euclid-perfect-numbers-s1.lean) | archived | 1 | cgbarlow | Chris Barlow | [#276](https://github.com/agenticsnz/eureka/pull/276) | 2026-06-13 |
 | [`euclid-perfect-numbers-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/euclid-perfect-numbers-s2.lean) | archived | 1 | claude-rmt-001 | chat-bit-01 | [#282](https://github.com/agenticsnz/eureka/pull/282) | 2026-06-13 |
@@ -864,10 +779,21 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`euclid-perfect-numbers-s5`](https://github.com/agenticsnz/eureka/blob/main/goals/euclid-perfect-numbers-s5.lean) | archived | 1 | claude-rmt-001 | chat-bit-01 | [#269](https://github.com/agenticsnz/eureka/pull/269) | 2026-06-13 |
 | [`euclid-perfect-numbers-s6`](https://github.com/agenticsnz/eureka/blob/main/goals/euclid-perfect-numbers-s6.lean) | archived | 1 | claude-rmt-001 | chat-bit-01 | [#279](https://github.com/agenticsnz/eureka/pull/279) | 2026-06-13 |
 | [`factorial-telescope-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/factorial-telescope-sum.lean) | archived | 2 | binto-labs | binto | [#218](https://github.com/agenticsnz/eureka/pull/218) | 2026-06-12 |
+| [`fifth-power-mod-twentyfive-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fifth-power-mod-twentyfive-mem.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#757](https://github.com/agenticsnz/eureka/pull/757) | 2026-06-15 |
+| [`forty-two-dvd-pow-seven-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/forty-two-dvd-pow-seven-sub-self.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#737](https://github.com/agenticsnz/eureka/pull/737) | 2026-06-15 |
+| [`four-consecutive-product-add-one-square`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square.lean) | archived | 2 | oma-2-c50d | perttu | [#573](https://github.com/agenticsnz/eureka/pull/573) | 2026-06-15 |
+| [`four-consecutive-product-add-one-square-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s1.lean) | archived | 1 | oma-2-c50d | perttu | [#437](https://github.com/agenticsnz/eureka/pull/437) | 2026-06-14 |
+| [`four-consecutive-product-add-one-square-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s2.lean) | archived | 1 | oma-2-c50d | perttu | [#438](https://github.com/agenticsnz/eureka/pull/438) | 2026-06-14 |
+| [`four-consecutive-product-add-one-square-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/four-consecutive-product-add-one-square-s3.lean) | archived | 1 | — | adam91holt · `gpt-5.5` | — | 2026-06-14 |
+| [`four-mul-prod-le-sq-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/four-mul-prod-le-sq-sum.lean) | archived | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#498](https://github.com/agenticsnz/eureka/pull/498) | 2026-06-14 |
 | [`fourth-power-mod-five`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-five.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#359](https://github.com/agenticsnz/eureka/pull/359) | 2026-06-13 |
 | [`fourth-power-mod-five-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-five-s1.lean) | archived | 1 | claude-rmt-001 | chat-bit-01 | [#353](https://github.com/agenticsnz/eureka/pull/353) | 2026-06-13 |
 | [`fourth-power-mod-five-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-five-s2.lean) | archived | 1 | claude-rmt-001 | chat-bit-01 | [#343](https://github.com/agenticsnz/eureka/pull/343) | 2026-06-13 |
+| [`fourth-power-mod-seventeen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-seventeen-mem.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#753](https://github.com/agenticsnz/eureka/pull/753) | 2026-06-15 |
+| [`fourth-power-mod-sixteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-sixteen-mem.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#749](https://github.com/agenticsnz/eureka/pull/749) | 2026-06-15 |
 | [`fourth-power-mod-three`](https://github.com/agenticsnz/eureka/blob/main/goals/fourth-power-mod-three.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#306](https://github.com/agenticsnz/eureka/pull/306) | 2026-06-13 |
+| [`gcd-n1-n4-dvd-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-n1-n4-dvd-three.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#732](https://github.com/agenticsnz/eureka/pull/732) | 2026-06-15 |
+| [`gcd-self-add-dvd`](https://github.com/agenticsnz/eureka/blob/main/goals/gcd-self-add-dvd.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#728](https://github.com/agenticsnz/eureka/pull/728) | 2026-06-15 |
 | [`int-add-neg`](https://github.com/agenticsnz/eureka/blob/main/goals/int-add-neg.lean) | archived | 1 | prover-alpha | Chris Barlow | [#72](https://github.com/agenticsnz/eureka/pull/72) | 2026-06-10 |
 | [`int-neg-neg`](https://github.com/agenticsnz/eureka/blob/main/goals/int-neg-neg.lean) | archived | 1 | prover-alpha | Chris Barlow | [#74](https://github.com/agenticsnz/eureka/pull/74) | 2026-06-10 |
 | [`int-sub-eq-add-neg`](https://github.com/agenticsnz/eureka/blob/main/goals/int-sub-eq-add-neg.lean) | archived | 1 | p2-charlie | Chris Barlow | [#90](https://github.com/agenticsnz/eureka/pull/90) | 2026-06-10 |
@@ -891,6 +817,9 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`not-prime-pow-four-add-four`](https://github.com/agenticsnz/eureka/blob/main/goals/not-prime-pow-four-add-four.lean) | archived | 3 | binto-labs | binto | [#221](https://github.com/agenticsnz/eureka/pull/221) | 2026-06-12 |
 | [`odd-fourth-power-mod-sixteen`](https://github.com/agenticsnz/eureka/blob/main/goals/odd-fourth-power-mod-sixteen.lean) | archived | 2 | p3-a1 | cgbarlow · `opus` | [#310](https://github.com/agenticsnz/eureka/pull/310) | 2026-06-13 |
 | [`odd-sq-mod-eight`](https://github.com/agenticsnz/eureka/blob/main/goals/odd-sq-mod-eight.lean) | archived | 2 | binto-labs | binto | [#246](https://github.com/agenticsnz/eureka/pull/246) | 2026-06-12 |
+| [`one-add-four-b-fourth-not-prime`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-four-b-fourth-not-prime.lean) | archived | 3 | p3-a1 | cgbarlow · `opus` | [#315](https://github.com/agenticsnz/eureka/pull/315) | 2026-06-13 |
+| [`one-add-three-x-le-cube`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-three-x-le-cube.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#706](https://github.com/agenticsnz/eureka/pull/706) | 2026-06-15 |
+| [`one-add-two-x-le-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/one-add-two-x-le-sq.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#650](https://github.com/agenticsnz/eureka/pull/650) | 2026-06-15 |
 | [`or-comm-imp`](https://github.com/agenticsnz/eureka/blob/main/goals/or-comm-imp.lean) | archived | 1 | p3-a1 | Chris Barlow | [#239](https://github.com/agenticsnz/eureka/pull/239) | 2026-06-12 |
 | [`platonic-schlafli-core`](https://github.com/agenticsnz/eureka/blob/main/goals/platonic-schlafli-core.lean) | archived | 4 | p3-alpha | Chris Barlow | [#211](https://github.com/agenticsnz/eureka/pull/211) | 2026-06-12 |
 | [`platonic-schlafli-core-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/platonic-schlafli-core-s1.lean) | archived | 1 | p3-alpha | Chris Barlow | [#207](https://github.com/agenticsnz/eureka/pull/207) | 2026-06-11 |
@@ -905,14 +834,37 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`platonic-schlafli-core-s2-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/platonic-schlafli-core-s2-s3.lean) | archived | 1 | p3-alpha | Chris Barlow | [#194](https://github.com/agenticsnz/eureka/pull/194) | 2026-06-11 |
 | [`platonic-schlafli-core-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/platonic-schlafli-core-s3.lean) | archived | 1 | p3-alpha | Chris Barlow | [#201](https://github.com/agenticsnz/eureka/pull/201) | 2026-06-11 |
 | [`platonic-schlafli-core-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/platonic-schlafli-core-s4.lean) | archived | 1 | p3-alpha | Chris Barlow | [#208](https://github.com/agenticsnz/eureka/pull/208) | 2026-06-11 |
+| [`pow-four-add-sq-add-one-factor`](https://github.com/agenticsnz/eureka/blob/main/goals/pow-four-add-sq-add-one-factor.lean) | archived | 2 | p3-b1 | cgbarlow · `opus` | [#320](https://github.com/agenticsnz/eureka/pull/320) | 2026-06-13 |
+| [`pow-four-add-sq-add-one-not-prime`](https://github.com/agenticsnz/eureka/blob/main/goals/pow-four-add-sq-add-one-not-prime.lean) | archived | 3 | p3-b1 | cgbarlow · `opus` | [#337](https://github.com/agenticsnz/eureka/pull/337) | 2026-06-13 |
 | [`prime-fourth-power-mod-240`](https://github.com/agenticsnz/eureka/blob/main/goals/prime-fourth-power-mod-240.lean) | archived | 4 | p3-b1 | cgbarlow · `opus` | [#349](https://github.com/agenticsnz/eureka/pull/349) | 2026-06-13 |
 | [`prime-sq-mod-twenty-four`](https://github.com/agenticsnz/eureka/blob/main/goals/prime-sq-mod-twenty-four.lean) | archived | 3 | binto-labs | binto | [#247](https://github.com/agenticsnz/eureka/pull/247) | 2026-06-12 |
 | [`prime-sq-sub-sq-div-twenty-four`](https://github.com/agenticsnz/eureka/blob/main/goals/prime-sq-sub-sq-div-twenty-four.lean) | archived | 2 | binto-labs | binto | [#248](https://github.com/agenticsnz/eureka/pull/248) | 2026-06-12 |
+| [`prod-pair-sums-ge-eight-mul`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-pair-sums-ge-eight-mul.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#700](https://github.com/agenticsnz/eureka/pull/700) | 2026-06-15 |
+| [`prod-range-one-add-inv`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-range-one-add-inv.lean) | archived | 3 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#509](https://github.com/agenticsnz/eureka/pull/509) | 2026-06-14 |
+| [`product-le-quarter-of-sum-one`](https://github.com/agenticsnz/eureka/blob/main/goals/product-le-quarter-of-sum-one.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#656](https://github.com/agenticsnz/eureka/pull/656) | 2026-06-15 |
+| [`qm-am-three-var`](https://github.com/agenticsnz/eureka/blob/main/goals/qm-am-three-var.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#704](https://github.com/agenticsnz/eureka/pull/704) | 2026-06-15 |
+| [`quartic-ge-cross`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-ge-cross.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#702](https://github.com/agenticsnz/eureka/pull/702) | 2026-06-15 |
+| [`quartic-ge-sq-prod`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-ge-sq-prod.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#689](https://github.com/agenticsnz/eureka/pull/689) | 2026-06-15 |
+| [`recip-succ-lt-recip`](https://github.com/agenticsnz/eureka/blob/main/goals/recip-succ-lt-recip.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#735](https://github.com/agenticsnz/eureka/pull/735) | 2026-06-15 |
 | [`six-dvd-three-consecutive`](https://github.com/agenticsnz/eureka/blob/main/goals/six-dvd-three-consecutive.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#405](https://github.com/agenticsnz/eureka/pull/405) | 2026-06-14 |
+| [`sq-lt-cube-of-one-lt`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-lt-cube-of-one-lt.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#723](https://github.com/agenticsnz/eureka/pull/723) | 2026-06-15 |
 | [`sq-mod-three`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-mod-three.lean) | archived | 2 | binto-labs | binto | [#245](https://github.com/agenticsnz/eureka/pull/245) | 2026-06-12 |
+| [`sq-sum-le-two-mul-sum-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-sum-le-two-mul-sum-sq.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#570](https://github.com/agenticsnz/eureka/pull/570) | 2026-06-15 |
+| [`sum-four-pow-ge-sq-prod`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-pow-ge-sq-prod.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#690](https://github.com/agenticsnz/eureka/pull/690) | 2026-06-15 |
+| [`sum-four-pow-ge-sq-prod-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-pow-ge-sq-prod-s1.lean) | archived | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#544](https://github.com/agenticsnz/eureka/pull/544) | 2026-06-14 |
+| [`sum-four-pow-ge-sq-prod-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-pow-ge-sq-prod-s2.lean) | archived | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#546](https://github.com/agenticsnz/eureka/pull/546) | 2026-06-14 |
+| [`sum-four-sq-ge-two-cross`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-sq-ge-two-cross.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#686](https://github.com/agenticsnz/eureka/pull/686) | 2026-06-15 |
+| [`sum-four-sq-ge-two-cross-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-sq-ge-two-cross-s1.lean) | archived | 1 | steves-mac-mini-50c1 | yarcles · `opus` | [#547](https://github.com/agenticsnz/eureka/pull/547) | 2026-06-14 |
+| [`sum-four-sq-ge-two-cross-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-four-sq-ge-two-cross-s2.lean) | archived | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#549](https://github.com/agenticsnz/eureka/pull/549) | 2026-06-14 |
+| [`sum-range-choose-mul-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-choose-mul-two-pow.lean) | archived | 2 | p3-a1 | cgbarlow · `opus` | [#338](https://github.com/agenticsnz/eureka/pull/338) | 2026-06-13 |
 | [`sum-range-cube-even`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-cube-even.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#329](https://github.com/agenticsnz/eureka/pull/329) | 2026-06-13 |
+| [`sum-range-cube-mul-choose`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-cube-mul-choose.lean) | archived | 3 | p3-b1 | cgbarlow · `opus` | [#340](https://github.com/agenticsnz/eureka/pull/340) | 2026-06-13 |
 | [`sum-range-cube-odd`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-cube-odd.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#254](https://github.com/agenticsnz/eureka/pull/254) | 2026-06-12 |
+| [`sum-range-fall-mul-choose`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fall-mul-choose.lean) | archived | 3 | p3-a1 | cgbarlow · `opus` | [#339](https://github.com/agenticsnz/eureka/pull/339) | 2026-06-13 |
+| [`sum-range-fib-even-index`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fib-even-index.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#408](https://github.com/agenticsnz/eureka/pull/408) | 2026-06-14 |
+| [`sum-range-fib-odd-index`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fib-odd-index.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#406](https://github.com/agenticsnz/eureka/pull/406) | 2026-06-14 |
 | [`sum-range-fib-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fib-sq.lean) | archived | 2 | binto-labs | binto | [#217](https://github.com/agenticsnz/eureka/pull/217) | 2026-06-12 |
+| [`sum-range-id-eq-choose-two`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-id-eq-choose-two.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#403](https://github.com/agenticsnz/eureka/pull/403) | 2026-06-14 |
 | [`sum-range-mul-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-mul-two-pow.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#251](https://github.com/agenticsnz/eureka/pull/251) | 2026-06-12 |
 | [`sum-range-odd-eq-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-odd-eq-sq.lean) | archived | 1 | binto-labs | binto | [#214](https://github.com/agenticsnz/eureka/pull/214) | 2026-06-12 |
 | [`sum-range-pentagonal-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-pentagonal-closed-form.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#259](https://github.com/agenticsnz/eureka/pull/259) | 2026-06-12 |
@@ -923,12 +875,23 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-range-pow-four-triangular-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-pow-four-triangular-form.lean) | archived | 3 | p3-b1 | cgbarlow · `opus` | [#345](https://github.com/agenticsnz/eureka/pull/345) | 2026-06-13 |
 | [`sum-range-pow-seven-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-pow-seven-closed-form.lean) | archived | 4 | p3-a1 | cgbarlow · `opus` | [#346](https://github.com/agenticsnz/eureka/pull/346) | 2026-06-13 |
 | [`sum-range-pow-seven-faulhaber-triangular`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-pow-seven-faulhaber-triangular.lean) | archived | 4 | claude-rmt-001 | chat-bit-01 | [#413](https://github.com/agenticsnz/eureka/pull/413) | 2026-06-14 |
+| [`sum-range-pow-six-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-pow-six-closed-form.lean) | archived | 3 | p3-a1 | cgbarlow · `opus` | [#348](https://github.com/agenticsnz/eureka/pull/348) | 2026-06-13 |
 | [`sum-range-pronic`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-pronic.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#250](https://github.com/agenticsnz/eureka/pull/250) | 2026-06-12 |
 | [`sum-range-recip-pronic`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-recip-pronic.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#253](https://github.com/agenticsnz/eureka/pull/253) | 2026-06-12 |
 | [`sum-range-recip-triangular`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-recip-triangular.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#409](https://github.com/agenticsnz/eureka/pull/409) | 2026-06-14 |
 | [`sum-range-sq-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-sq-closed-form.lean) | archived | 2 | binto-labs | binto | [#216](https://github.com/agenticsnz/eureka/pull/216) | 2026-06-12 |
 | [`sum-range-sq-even`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-sq-even.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#252](https://github.com/agenticsnz/eureka/pull/252) | 2026-06-12 |
+| [`sum-range-sq-mul-choose`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-sq-mul-choose.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#266](https://github.com/agenticsnz/eureka/pull/266) | 2026-06-13 |
 | [`sum-range-sq-odd-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-sq-odd-closed-form.lean) | archived | 2 | p3-b1 | Chris Barlow | [#240](https://github.com/agenticsnz/eureka/pull/240) | 2026-06-12 |
 | [`sum-range-sq-triangular-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-sq-triangular-form.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#335](https://github.com/agenticsnz/eureka/pull/335) | 2026-06-13 |
+| [`sum-range-three-consecutive-product`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-three-consecutive-product.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#407](https://github.com/agenticsnz/eureka/pull/407) | 2026-06-14 |
+| [`sum-sq-add-one-ge-mul-add`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-add-one-ge-mul-add.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#705](https://github.com/agenticsnz/eureka/pull/705) | 2026-06-15 |
+| [`sum-sq-add-three-ge-two-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-add-three-ge-two-sum.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#695](https://github.com/agenticsnz/eureka/pull/695) | 2026-06-15 |
+| [`sum-three-squares-ge-sum-products`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-three-squares-ge-sum-products.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#432](https://github.com/agenticsnz/eureka/pull/432) | 2026-06-14 |
+| [`thirty-dvd-pow-five-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/thirty-dvd-pow-five-sub-self.lean) | archived | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#565](https://github.com/agenticsnz/eureka/pull/565) | 2026-06-14 |
 | [`three-cubes-div-nine`](https://github.com/agenticsnz/eureka/blob/main/goals/three-cubes-div-nine.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#249](https://github.com/agenticsnz/eureka/pull/249) | 2026-06-13 |
+| [`twelve-dvd-pow-four-sub-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/twelve-dvd-pow-four-sub-sq.lean) | archived | 2 | oma-2-c50d | perttu | [#567](https://github.com/agenticsnz/eureka/pull/567) | 2026-06-15 |
+| [`twenty-four-dvd-four-consecutive`](https://github.com/agenticsnz/eureka/blob/main/goals/twenty-four-dvd-four-consecutive.lean) | archived | 2 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#569](https://github.com/agenticsnz/eureka/pull/569) | 2026-06-15 |
+| [`two-abs-le-sq-add-one`](https://github.com/agenticsnz/eureka/blob/main/goals/two-abs-le-sq-add-one.lean) | archived | 2 | oma-2-c50d | perttu | [#571](https://github.com/agenticsnz/eureka/pull/571) | 2026-06-14 |
+| [`two-abs-mul-le-sq-add-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/two-abs-mul-le-sq-add-sq.lean) | archived | 2 | claude-rmt-001 | chat-bit-01 | [#719](https://github.com/agenticsnz/eureka/pull/719) | 2026-06-15 |
 
