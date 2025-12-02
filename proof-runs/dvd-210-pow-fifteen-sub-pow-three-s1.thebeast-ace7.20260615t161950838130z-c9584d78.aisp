@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-210-pow-fifteen-sub-pow-three-s1.thebeast-ace7.20260615t161950838130z-c9584d78@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t161950838130z-c9584d78; goal≜dvd-210-pow-fifteen-sub-pow-three-s1; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜dvd-210-pow-fifteen-sub-pow-three-s1}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜483; ended≜2026-06-15T16:19:50Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8492/8567] Running Mathlib.Data.Int.Parity error: no such file or directory (error code: 4294967294) file: /home/adam/.eureka/work/prove-dvd-210-pow-fifteen-sub-pow-three-s1-thebeast-ace7/.lake/packages/mathlib/Mathlib/Data/Int/Parity.lean ✖ [8493/8567] Running Eureka.Dvd210}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
