@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-range-choose-mul-two-pow
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-range-choose-mul-two-pow.md
+  src≜packages/eureka-archive-0003/backlog/sum-range-choose-mul-two-pow.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-range-choose-mul-two-pow.lean
+  lean≜packages/eureka-archive-0003/goals/sum-range-choose-mul-two-pow.lean
   sha≜0729aa5ac860b834706fe99981f8fc7829b17692ee2489319760805aa56f1622
   aff≜1
 }

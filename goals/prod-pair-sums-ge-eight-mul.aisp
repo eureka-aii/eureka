@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜prod-pair-sums-ge-eight-mul
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/prod-pair-sums-ge-eight-mul.md
+  src≜packages/eureka-archive-0003/backlog/prod-pair-sums-ge-eight-mul.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/prod-pair-sums-ge-eight-mul.lean
+  lean≜packages/eureka-archive-0003/goals/prod-pair-sums-ge-eight-mul.lean
   sha≜ffc945c757edeceaffc1ca0ac4c73cb8cf6da4c56bc2f87678d6889b79723bbf
   aff≜-9
 }

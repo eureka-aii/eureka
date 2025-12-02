@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜four-consecutive-product-add-one-square-s1
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜decompositions/four-consecutive-product-add-one-square.d337a70018c9-90fd.aisp
+  src≜packages/eureka-archive-0003/decompositions/four-consecutive-product-add-one-square.d337a70018c9-90fd.aisp
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/four-consecutive-product-add-one-square-s1.lean
+  lean≜packages/eureka-archive-0003/goals/four-consecutive-product-add-one-square-s1.lean
   sha≜169fb2bd83f20aa40dd746bf842f0a61f005856e765389b8e0ec0e462fba5960
   aff≜1
   depth≜1

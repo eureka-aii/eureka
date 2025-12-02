@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-choose-mul-two-pow@2026-06-13
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-choose-mul-two-pow
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-choose-mul-two-pow.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-choose-mul-two-pow.lean
+  sha≜0729aa5ac860b834706fe99981f8fc7829b17692ee2489319760805aa56f1622
+  aff≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

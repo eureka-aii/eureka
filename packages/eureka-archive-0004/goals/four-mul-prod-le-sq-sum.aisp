@@ -1,0 +1,20 @@
+𝔸5.1.goal.four-mul-prod-le-sq-sum@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜four-mul-prod-le-sq-sum
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/four-mul-prod-le-sq-sum.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/four-mul-prod-le-sq-sum.lean
+  sha≜ef96d7d57bc327c2c4e49f397197b2a72cda2cf880d31090fec643c437d789b3
+  aff≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

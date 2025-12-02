@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-four-pow-ge-sq-prod-s2
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜decompositions/sum-four-pow-ge-sq-prod.adam91holt.aisp
+  src≜packages/eureka-archive-0004/decompositions/sum-four-pow-ge-sq-prod.adam91holt.aisp
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-four-pow-ge-sq-prod-s2.lean
+  lean≜packages/eureka-archive-0004/goals/sum-four-pow-ge-sq-prod-s2.lean
   sha≜cb5a5f88a2d7a7a8d31ecc6f16b588f269d01221895429e8a582919ad4753db7
   aff≜1
   depth≜1

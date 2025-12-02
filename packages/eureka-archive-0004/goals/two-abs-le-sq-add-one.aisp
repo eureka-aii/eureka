@@ -1,0 +1,20 @@
+𝔸5.1.goal.two-abs-le-sq-add-one@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜two-abs-le-sq-add-one
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/two-abs-le-sq-add-one.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/two-abs-le-sq-add-one.lean
+  sha≜13d28b91462f78fc8cfe3a6b8f8b0be4d09f5d37e697f3647003b59827d45ec7
+  aff≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

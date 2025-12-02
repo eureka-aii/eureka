@@ -1,0 +1,21 @@
+𝔸5.1.goal.sum-four-pow-ge-sq-prod-s1@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-four-pow-ge-sq-prod-s1
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜decompositions/sum-four-pow-ge-sq-prod.adam91holt.aisp
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-four-pow-ge-sq-prod-s1.lean
+  sha≜a753805cbca6926c1a466879f25a2e9678a45460ae0de9337787c4bc6512a914
+  aff≜1
+  depth≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

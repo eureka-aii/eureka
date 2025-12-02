@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜quartic-ge-sq-prod
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/quartic-ge-sq-prod.md
+  src≜packages/eureka-archive-0004/backlog/quartic-ge-sq-prod.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/quartic-ge-sq-prod.lean
+  lean≜packages/eureka-archive-0004/goals/quartic-ge-sq-prod.lean
   sha≜ec4eec9b97d21d2b1553659fddcc84cfc1aef5309a2324cb40d6da703df0aa5b
   aff≜-9
 }

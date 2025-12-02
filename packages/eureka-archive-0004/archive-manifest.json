@@ -1,0 +1,132 @@
+{
+  "block_id": "eureka-archive-0004",
+  "target_size": 40,
+  "proof_count": 28,
+  "status": "frozen",
+  "source_commit": "c510b587c1dfde6a2c53884ce4c314fbc73ca9dd",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0004.",
+    "Whole decomposition trees + standalone proved goals only (split trees deferred).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "quartic-ge-sq-prod",
+      "module": "Eureka.QuarticGeSqProd"
+    },
+    {
+      "goal": "recip-succ-lt-recip",
+      "module": "Eureka.RecipSuccLtRecip"
+    },
+    {
+      "goal": "sq-lt-cube-of-one-lt",
+      "module": "Eureka.SqLtCubeOfOneLt"
+    },
+    {
+      "goal": "sq-sum-le-two-mul-sum-sq",
+      "module": "Eureka.SqSumLeTwoMulSumSq"
+    },
+    {
+      "goal": "sum-four-pow-ge-sq-prod",
+      "module": "Eureka.SumFourPowGeSqProd"
+    },
+    {
+      "goal": "sum-four-pow-ge-sq-prod-s1",
+      "module": "Eureka.SumFourPowGeSqProdS1"
+    },
+    {
+      "goal": "sum-four-pow-ge-sq-prod-s2",
+      "module": "Eureka.SumFourPowGeSqProdS2"
+    },
+    {
+      "goal": "sum-sq-add-one-ge-mul-add",
+      "module": "Eureka.SumSqAddOneGeMulAdd"
+    },
+    {
+      "goal": "sum-three-squares-ge-sum-products",
+      "module": "Eureka.SumThreeSquaresGeSumProducts"
+    },
+    {
+      "goal": "descartes-total-angular-defect",
+      "module": "Eureka.DescartesTotalAngularDefect"
+    },
+    {
+      "goal": "eight-dvd-consecutive-odd-sq-diff",
+      "module": "Eureka.EightDvdConsecutiveOddSqDiff"
+    },
+    {
+      "goal": "four-mul-prod-le-sq-sum",
+      "module": "Eureka.FourMulProdLeSqSum"
+    },
+    {
+      "goal": "prod-range-one-add-inv",
+      "module": "Eureka.ProdRangeOneAddInv"
+    },
+    {
+      "goal": "sum-four-sq-ge-two-cross",
+      "module": "Eureka.SumFourSqGeTwoCross"
+    },
+    {
+      "goal": "sum-four-sq-ge-two-cross-s1",
+      "module": "Eureka.SumFourSqGeTwoCrossS1"
+    },
+    {
+      "goal": "sum-four-sq-ge-two-cross-s2",
+      "module": "Eureka.SumFourSqGeTwoCrossS2"
+    },
+    {
+      "goal": "thirty-dvd-pow-five-sub-self",
+      "module": "Eureka.ThirtyDvdPowFiveSubSelf"
+    },
+    {
+      "goal": "twelve-dvd-pow-four-sub-sq",
+      "module": "Eureka.TwelveDvdPowFourSubSq"
+    },
+    {
+      "goal": "sum-sq-add-three-ge-two-sum",
+      "module": "Eureka.SumSqAddThreeGeTwoSum"
+    },
+    {
+      "goal": "twenty-four-dvd-four-consecutive",
+      "module": "Eureka.TwentyFourDvdFourConsecutive"
+    },
+    {
+      "goal": "two-abs-le-sq-add-one",
+      "module": "Eureka.TwoAbsLeSqAddOne"
+    },
+    {
+      "goal": "two-abs-mul-le-sq-add-sq",
+      "module": "Eureka.TwoAbsMulLeSqAddSq"
+    },
+    {
+      "goal": "cauchy-schwarz-three-term",
+      "module": "Eureka.CauchySchwarzThreeTerm"
+    },
+    {
+      "goal": "consecutive-cubes-diff-odd",
+      "module": "Eureka.ConsecutiveCubesDiffOdd"
+    },
+    {
+      "goal": "fifth-power-mod-twentyfive-mem",
+      "module": "Eureka.FifthPowerModTwentyfiveMem"
+    },
+    {
+      "goal": "fourth-power-mod-seventeen-mem",
+      "module": "Eureka.FourthPowerModSeventeenMem"
+    },
+    {
+      "goal": "fourth-power-mod-sixteen-mem",
+      "module": "Eureka.FourthPowerModSixteenMem"
+    },
+    {
+      "goal": "aurifeuillian-quartic-dvd",
+      "module": "Eureka.AurifeuillianQuarticDvd"
+    }
+  ],
+  "deferred_groups": []
+}

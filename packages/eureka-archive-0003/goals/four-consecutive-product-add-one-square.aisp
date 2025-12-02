@@ -1,0 +1,20 @@
+𝔸5.1.goal.four-consecutive-product-add-one-square@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜four-consecutive-product-add-one-square
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/four-consecutive-product-add-one-square.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/four-consecutive-product-add-one-square.lean
+  sha≜da8ee4792c508c4e679a8988260b2db365638b386ffa9f6809ced9f512fb45db
+  aff≜-4
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

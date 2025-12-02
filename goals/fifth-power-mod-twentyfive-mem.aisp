@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜fifth-power-mod-twentyfive-mem
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/fifth-power-mod-twentyfive-mem.md
+  src≜packages/eureka-archive-0004/backlog/fifth-power-mod-twentyfive-mem.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/fifth-power-mod-twentyfive-mem.lean
+  lean≜packages/eureka-archive-0004/goals/fifth-power-mod-twentyfive-mem.lean
   sha≜b590bf8a6ea022612ad4001b49c0aab77f68ffad7bd04908f031ee81ff394e1c
   aff≜-9
 }

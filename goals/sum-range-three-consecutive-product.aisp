@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-range-three-consecutive-product
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-range-three-consecutive-product.md
+  src≜packages/eureka-archive-0003/backlog/sum-range-three-consecutive-product.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-range-three-consecutive-product.lean
+  lean≜packages/eureka-archive-0003/goals/sum-range-three-consecutive-product.lean
   sha≜73f0b362862b8cf8fe7b0f581b8c1dba1ccf27a74c9f8572b14a492af5ae3cf8
   aff≜1
 }

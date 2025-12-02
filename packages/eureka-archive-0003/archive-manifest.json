@@ -1,0 +1,140 @@
+{
+  "block_id": "eureka-archive-0003",
+  "target_size": 40,
+  "proof_count": 30,
+  "status": "frozen",
+  "source_commit": "67e423eb1d7f18454a528d60e8ff4727f45b8d37",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0003.",
+    "Whole decomposition trees + standalone proved goals only (split trees deferred).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "sum-range-sq-mul-choose",
+      "module": "Eureka.SumRangeSqMulChoose"
+    },
+    {
+      "goal": "sum-range-fall-mul-choose",
+      "module": "Eureka.SumRangeFallMulChoose"
+    },
+    {
+      "goal": "sum-range-cube-mul-choose",
+      "module": "Eureka.SumRangeCubeMulChoose"
+    },
+    {
+      "goal": "sum-range-fib-even-index",
+      "module": "Eureka.SumRangeFibEvenIndex"
+    },
+    {
+      "goal": "sum-range-fib-odd-index",
+      "module": "Eureka.SumRangeFibOddIndex"
+    },
+    {
+      "goal": "sum-range-id-eq-choose-two",
+      "module": "Eureka.SumRangeIdEqChooseTwo"
+    },
+    {
+      "goal": "sum-range-three-consecutive-product",
+      "module": "Eureka.SumRangeThreeConsecutiveProduct"
+    },
+    {
+      "goal": "eight-triangular-add-one-eq-odd-sq",
+      "module": "Eureka.EightTriangularAddOneEqOddSq"
+    },
+    {
+      "goal": "one-add-four-b-fourth-not-prime",
+      "module": "Eureka.OneAddFourBFourthNotPrime"
+    },
+    {
+      "goal": "pow-four-add-sq-add-one-factor",
+      "module": "Eureka.PowFourAddSqAddOneFactor"
+    },
+    {
+      "goal": "pow-four-add-sq-add-one-not-prime",
+      "module": "Eureka.PowFourAddSqAddOneNotPrime"
+    },
+    {
+      "goal": "sum-range-choose-mul-two-pow",
+      "module": "Eureka.SumRangeChooseMulTwoPow"
+    },
+    {
+      "goal": "consecutive-triangular-eq-square",
+      "module": "Eureka.ConsecutiveTriangularEqSquare"
+    },
+    {
+      "goal": "sum-range-pow-six-closed-form",
+      "module": "Eureka.SumRangePowSixClosedForm"
+    },
+    {
+      "goal": "cube-mod-four",
+      "module": "Eureka.CubeModFour"
+    },
+    {
+      "goal": "cube-mod-seven",
+      "module": "Eureka.CubeModSeven"
+    },
+    {
+      "goal": "cube-sum-ge-mul-sq",
+      "module": "Eureka.CubeSumGeMulSq"
+    },
+    {
+      "goal": "forty-two-dvd-pow-seven-sub-self",
+      "module": "Eureka.FortyTwoDvdPowSevenSubSelf"
+    },
+    {
+      "goal": "four-consecutive-product-add-one-square-s3",
+      "module": "Eureka.FourConsecutiveProductAddOneSquareS3"
+    },
+    {
+      "goal": "four-consecutive-product-add-one-square-s1",
+      "module": "Eureka.FourConsecutiveProductAddOneSquareS1"
+    },
+    {
+      "goal": "four-consecutive-product-add-one-square-s2",
+      "module": "Eureka.FourConsecutiveProductAddOneSquareS2"
+    },
+    {
+      "goal": "four-consecutive-product-add-one-square",
+      "module": "Eureka.FourConsecutiveProductAddOneSquare"
+    },
+    {
+      "goal": "gcd-n1-n4-dvd-three",
+      "module": "Eureka.GcdN1N4DvdThree"
+    },
+    {
+      "goal": "gcd-self-add-dvd",
+      "module": "Eureka.GcdSelfAddDvd"
+    },
+    {
+      "goal": "one-add-three-x-le-cube",
+      "module": "Eureka.OneAddThreeXLeCube"
+    },
+    {
+      "goal": "one-add-two-x-le-sq",
+      "module": "Eureka.OneAddTwoXLeSq"
+    },
+    {
+      "goal": "prod-pair-sums-ge-eight-mul",
+      "module": "Eureka.ProdPairSumsGeEightMul"
+    },
+    {
+      "goal": "product-le-quarter-of-sum-one",
+      "module": "Eureka.ProductLeQuarterOfSumOne"
+    },
+    {
+      "goal": "qm-am-three-var",
+      "module": "Eureka.QmAmThreeVar"
+    },
+    {
+      "goal": "quartic-ge-cross",
+      "module": "Eureka.QuarticGeCross"
+    }
+  ],
+  "deferred_groups": []
+}

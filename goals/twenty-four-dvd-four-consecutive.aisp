@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜twenty-four-dvd-four-consecutive
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/twenty-four-dvd-four-consecutive.md
+  src≜packages/eureka-archive-0004/backlog/twenty-four-dvd-four-consecutive.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/twenty-four-dvd-four-consecutive.lean
+  lean≜packages/eureka-archive-0004/goals/twenty-four-dvd-four-consecutive.lean
   sha≜e6799cc6372271d1798ad67c3dff6d5eca936f1bfbe9b37fa41932a8ca65dacf
   aff≜1
 }

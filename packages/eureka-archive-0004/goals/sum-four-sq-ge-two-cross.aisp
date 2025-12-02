@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-four-sq-ge-two-cross@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-four-sq-ge-two-cross
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-four-sq-ge-two-cross.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-four-sq-ge-two-cross.lean
+  sha≜4a6d05dca389b092bf5f0632c3d2801e7018e7e7997d8b65f4ca166e60ef758f
+  aff≜2
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

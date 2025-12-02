@@ -1,0 +1,20 @@
+𝔸5.1.goal.fifth-power-mod-twentyfive-mem@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜fifth-power-mod-twentyfive-mem
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/fifth-power-mod-twentyfive-mem.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/fifth-power-mod-twentyfive-mem.lean
+  sha≜b590bf8a6ea022612ad4001b49c0aab77f68ffad7bd04908f031ee81ff394e1c
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

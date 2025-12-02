@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-fall-mul-choose@2026-06-13
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-fall-mul-choose
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-fall-mul-choose.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨sum-range-sq-mul-choose⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-fall-mul-choose.lean
+  sha≜fba4b11273e5be9bd1215fde938c46d5f51efe2d71964a65d7fe9b3b57293249
+  aff≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

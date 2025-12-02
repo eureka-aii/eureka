@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜aurifeuillian-quartic-dvd
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/aurifeuillian-quartic-dvd.md
+  src≜packages/eureka-archive-0004/backlog/aurifeuillian-quartic-dvd.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/aurifeuillian-quartic-dvd.lean
+  lean≜packages/eureka-archive-0004/goals/aurifeuillian-quartic-dvd.lean
   sha≜65a1a82651e3d3de79a9edc7484de1742197c8d4f38940449a017b417afa3de4
   aff≜-9
 }

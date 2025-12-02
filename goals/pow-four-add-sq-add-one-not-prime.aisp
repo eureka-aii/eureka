@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜pow-four-add-sq-add-one-not-prime
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/pow-four-add-sq-add-one-not-prime.md
+  src≜packages/eureka-archive-0003/backlog/pow-four-add-sq-add-one-not-prime.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨pow-four-add-sq-add-one-factor⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/pow-four-add-sq-add-one-not-prime.lean
+  lean≜packages/eureka-archive-0003/goals/pow-four-add-sq-add-one-not-prime.lean
   sha≜c8e63b53fff3b35cc1bbf189956a539b795c5ace1ed0972dd695465cc8092dcc
   aff≜1
 }

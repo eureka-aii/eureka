@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-four-sq-ge-two-cross
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-four-sq-ge-two-cross.md
+  src≜packages/eureka-archive-0004/backlog/sum-four-sq-ge-two-cross.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-four-sq-ge-two-cross.lean
+  lean≜packages/eureka-archive-0004/goals/sum-four-sq-ge-two-cross.lean
   sha≜4a6d05dca389b092bf5f0632c3d2801e7018e7e7997d8b65f4ca166e60ef758f
   aff≜2
 }
