@@ -1,0 +1,7 @@
+𝔸5.1.claim.dvd-170-pow-seventeen-sub-self.thebeast-ace7@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜dvd-170-pow-seventeen-sub-self; agent≜thebeast-ace7}
+⟦Σ:Times⟧{ts≜2026-06-15T15:05:48Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
