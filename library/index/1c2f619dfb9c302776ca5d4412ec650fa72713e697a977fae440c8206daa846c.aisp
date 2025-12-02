@@ -1,0 +1,7 @@
+𝔸5.1.lemma.1c2f619dfb9c@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜1c2f619dfb9c302776ca5d4412ec650fa72713e697a977fae440c8206daa846c; goal≜gcd-n2-n6-dvd-four; name≜gcd_n2_n6_dvd_four}
+⟦Σ:Source⟧{src≜goals/gcd-n2-n6-dvd-four.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
