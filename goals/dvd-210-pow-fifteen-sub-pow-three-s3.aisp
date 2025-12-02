@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-210-pow-fifteen-sub-pow-three-s3@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-210-pow-fifteen-sub-pow-three-s3
+  phase≜prove
+  status≜open
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜decompositions/dvd-210-pow-fifteen-sub-pow-three.oma-2-c50d.aisp
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-210-pow-fifteen-sub-pow-three-s3.lean
+  sha≜∅
+  depth≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-210-pow-fifteen-sub-pow-three.oma-2-c50d.20260615t154515896527z-cba6c2c9@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t154515896527z-cba6c2c9; goal≜dvd-210-pow-fifteen-sub-pow-three; agent≜oma-2-c50d; outcome≜decomposed}
+⟦Π:Provenance⟧{solver≜perttu; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜dvd-210-pow-fifteen-sub-pow-three}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜95; ended≜2026-06-15T15:45:15Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(codex call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
