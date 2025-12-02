@@ -1,0 +1,8 @@
+𝔸5.1.lemma.f29b0f2a3c35@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜f29b0f2a3c35dcde225a81232ab5546ae6533db4fa28ae87f356a13c547c4283; goal≜cube-mod-twentyseven-mem; name≜cube_mod_twentyseven_mem}
+⟦Σ:Source⟧{src≜goals/cube-mod-twentyseven-mem.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜afnz-zbook-b336; provider≜openai; model≜leanstral-2603; effort≜high; attempts≜1; solve_s≜287}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
