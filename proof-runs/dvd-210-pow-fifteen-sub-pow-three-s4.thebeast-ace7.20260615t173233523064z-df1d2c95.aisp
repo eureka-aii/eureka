@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-210-pow-fifteen-sub-pow-three-s4.thebeast-ace7.20260615t173233523064z-df1d2c95@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t173233523064z-df1d2c95; goal≜dvd-210-pow-fifteen-sub-pow-three-s4; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜dvd-210-pow-fifteen-sub-pow-three-s4}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜532; ended≜2026-06-15T17:32:33Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8541/8569] Built Eureka.GcdN22n5EqOne (50s) ✔ [8542/8569] Built Eureka.Gcd2n13n4DvdFive (52s) ✔ [8543/8569] Built Eureka.GcdN1N7DvdSix (54s) ✔ [8544/8569] Built Eureka.CoprimeNSqNAddOne (57s) ✔ [8545/8569] Built Eureka.NoNatSqEqTwoMulSqS4 (59s) ✔ [8547/8569] Built Eureka}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
