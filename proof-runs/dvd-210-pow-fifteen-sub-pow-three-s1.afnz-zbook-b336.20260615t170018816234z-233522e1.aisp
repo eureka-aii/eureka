@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-210-pow-fifteen-sub-pow-three-s1.afnz-zbook-b336.20260615t170018816234z-233522e1@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t170018816234z-233522e1; goal≜dvd-210-pow-fifteen-sub-pow-three-s1; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-210-pow-fifteen-sub-pow-three-s1}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜194; ended≜2026-06-15T17:00:18Z; lessons≜2}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8533/8569] Building Eureka.Dvd210PowFifteenSubPowThreeS1 (214ms) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-dvd-210-pow-fifteen-sub-pow-three-s1-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-dvd-210-pow-fifteen-sub-pow-three-}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
