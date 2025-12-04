@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-6765-pow-fortyone-sub-self.thebeast-ace7.20260615t204114650932z-c949c154@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t204114650932z-c949c154; goal≜dvd-6765-pow-fortyone-sub-self; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜dvd-6765-pow-fortyone-sub-self}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜447; ended≜2026-06-15T20:41:14Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8555/8571] Built Eureka.NoNatSqEqTwoMulSqS2 (1.1s) ✔ [8556/8571] Built Eureka.DiscriminantNonnegS3 (2.2s) ✔ [8557/8571] Built Eureka.FourthPowerModFiveMem (3.2s) ✔ [8558/8571] Built Eureka.FourthPowerModTenMem (4.3s) ✔ [8559/8571] Built Eureka.AmGmThreeCubeS2S1 (5.3s) ✔ [}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
