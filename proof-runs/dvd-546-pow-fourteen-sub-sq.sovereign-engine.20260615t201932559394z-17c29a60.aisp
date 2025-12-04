@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-546-pow-fourteen-sub-sq.sovereign-engine.20260615t201932559394z-17c29a60@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t201932559394z-17c29a60; goal≜dvd-546-pow-fourteen-sub-sq; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-546-pow-fourteen-sub-sq}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1893; ended≜2026-06-15T20:19:32Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
