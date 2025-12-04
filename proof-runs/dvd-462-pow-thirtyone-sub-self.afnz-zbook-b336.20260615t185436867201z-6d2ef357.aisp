@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-462-pow-thirtyone-sub-self.afnz-zbook-b336.20260615t185436867201z-6d2ef357@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t185436867201z-6d2ef357; goal≜dvd-462-pow-thirtyone-sub-self; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-462-pow-thirtyone-sub-self}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜483; ended≜2026-06-15T18:54:36Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜⚠ [8546/8569] Replaying Eureka.Dvd462PowThirtyoneSubSelf trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-dvd-462-pow-thirtyone-sub-self-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-dvd-462-pow-thirtyone-sub-self-afnz-zbook-b336/.lak}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
