@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-360-pow-fifteen-sub-pow-three.sovereign-engine.20260615t191125342445z-c374f8bf@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t191125342445z-c374f8bf; goal≜dvd-360-pow-fifteen-sub-pow-three; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-360-pow-fifteen-sub-pow-three}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1924; ended≜2026-06-15T19:11:25Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
