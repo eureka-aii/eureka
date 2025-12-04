@@ -1,0 +1,8 @@
+𝔸5.1.run.dvd-66-pow-twentyone-sub-pow-eleven.oma-2-c50d.20260615t202329274973z-6fde085b@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t202329274973z-6fde085b; goal≜dvd-66-pow-twentyone-sub-pow-eleven; agent≜oma-2-c50d; outcome≜proved}
+⟦Π:Provenance⟧{solver≜perttu; provider≜claude; model≜opus; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜dvd-66-pow-twentyone-sub-pow-eleven}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜3836; ended≜2026-06-15T20:23:29Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜360a80ea8f733f044b5082075aa7661cdfe93feb80dcaed390dbfe38d304bddb}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
