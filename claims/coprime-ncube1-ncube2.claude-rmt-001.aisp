@@ -1,0 +1,7 @@
+𝔸5.1.claim.coprime-ncube1-ncube2.claude-rmt-001@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜coprime-ncube1-ncube2; agent≜claude-rmt-001}
+⟦Σ:Times⟧{ts≜2026-06-15T21:50:06Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
