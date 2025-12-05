@@ -1,0 +1,7 @@
+𝔸5.1.lemma.9d6b0fe87dd1@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜9d6b0fe87dd172a4ea8b9ada4cb2324614c07915299c50067cdaaa144362840f; goal≜coprime-succ-sq-add; name≜coprime_succ_sq_add}
+⟦Σ:Source⟧{src≜goals/coprime-succ-sq-add.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
