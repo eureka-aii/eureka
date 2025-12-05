@@ -1,0 +1,9 @@
+𝔸5.1.run.eighth-power-mod-thirtytwo-mem.sovereign-engine.20260615t220147047710z-ea662d78@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t220147047710z-ea662d78; goal≜eighth-power-mod-thirtytwo-mem; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜eighth-power-mod-thirtytwo-mem}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1924; ended≜2026-06-15T22:01:47Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
