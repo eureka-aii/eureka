@@ -1,0 +1,9 @@
+𝔸5.1.run.nat-sq-lt-two-pow-s2.thebeast-ace7.20260615t220450938146z-fef00aad@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t220450938146z-fef00aad; goal≜nat-sq-lt-two-pow-s2; agent≜thebeast-ace7; outcome≜failed}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜claude; model≜opus; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜nat-sq-lt-two-pow-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜478; ended≜2026-06-15T22:04:50Z; lessons≜3}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✔ [8568/8578] Built Eureka.FourthPowerModNineMem (1.1s) ✔ [8569/8578] Built Eureka.AmgmFourCrossThreeVar (2.2s) ✔ [8570/8578] Built Eureka.AmGmThreeCubeS2S1 (3.3s) ✔ [8571/8578] Built Eureka.NatSqLtTwoPow (4.4s) ✔ [8572/8578] Built Eureka.EightSumPowFourGeSumPowFour (5.5s) ✔}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
