@@ -1,0 +1,20 @@
+𝔸5.1.goal.fourth-power-mod-fortyone-mem@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜fourth-power-mod-fortyone-mem
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/fourth-power-mod-fortyone-mem.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/fourth-power-mod-fortyone-mem.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

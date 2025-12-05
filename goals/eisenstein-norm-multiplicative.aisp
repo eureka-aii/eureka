@@ -1,0 +1,20 @@
+𝔸5.1.goal.eisenstein-norm-multiplicative@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜eisenstein-norm-multiplicative
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/eisenstein-norm-multiplicative.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/eisenstein-norm-multiplicative.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

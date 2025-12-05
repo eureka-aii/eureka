@@ -1,0 +1,20 @@
+𝔸5.1.goal.constrained-sum-le-sumsq-prod-one@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜constrained-sum-le-sumsq-prod-one
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/constrained-sum-le-sumsq-prod-one.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/constrained-sum-le-sumsq-prod-one.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
