@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-octahedral-centered-squares@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-octahedral-centered-squares
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-octahedral-centered-squares.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-octahedral-centered-squares.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

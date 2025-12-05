@@ -1,0 +1,20 @@
+𝔸5.1.goal.diff-two-cubes-zmod-seven-ne-three-four@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜diff-two-cubes-zmod-seven-ne-three-four
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/diff-two-cubes-zmod-seven-ne-three-four.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/diff-two-cubes-zmod-seven-ne-three-four.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

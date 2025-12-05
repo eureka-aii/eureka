@@ -1,0 +1,20 @@
+𝔸5.1.goal.lucas-succ-add-lucas-pred-eq-five-mul-fib@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜lucas-succ-add-lucas-pred-eq-five-mul-fib
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/lucas-succ-add-lucas-pred-eq-five-mul-fib.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/lucas-succ-add-lucas-pred-eq-five-mul-fib.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

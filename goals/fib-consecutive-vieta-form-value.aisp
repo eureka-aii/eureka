@@ -1,0 +1,20 @@
+𝔸5.1.goal.fib-consecutive-vieta-form-value@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜fib-consecutive-vieta-form-value
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/fib-consecutive-vieta-form-value.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/fib-consecutive-vieta-form-value.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

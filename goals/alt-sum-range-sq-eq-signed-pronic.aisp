@@ -1,0 +1,20 @@
+𝔸5.1.goal.alt-sum-range-sq-eq-signed-pronic@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜alt-sum-range-sq-eq-signed-pronic
+  phase≜prove
+  status≜open
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/alt-sum-range-sq-eq-signed-pronic.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/alt-sum-range-sq-eq-signed-pronic.lean
+  sha≜∅
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
