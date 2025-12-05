@@ -1,0 +1,7 @@
+𝔸5.1.claim.eighth-power-mod-thirtytwo-mem.sovereign-engine@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜eighth-power-mod-thirtytwo-mem; agent≜sovereign-engine}
+⟦Σ:Times⟧{ts≜2026-06-15T21:26:45Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
