@@ -1,0 +1,7 @@
+𝔸5.1.lemma.9e735c9a3af7@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜9e735c9a3af7905d299e8ed2e5411de80c33130ad7d30b378f33a9b5f237d9fc; goal≜gcd-consec-odd-eq-one; name≜gcd_consec_odd_eq_one}
+⟦Σ:Source⟧{src≜goals/gcd-consec-odd-eq-one.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
