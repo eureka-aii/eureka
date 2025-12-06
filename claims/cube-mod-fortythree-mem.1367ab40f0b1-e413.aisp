@@ -1,0 +1,7 @@
+𝔸5.1.claim.cube-mod-fortythree-mem.1367ab40f0b1-e413@2026-06-15
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜cube-mod-fortythree-mem; agent≜1367ab40f0b1-e413}
+⟦Σ:Times⟧{ts≜2026-06-15T22:56:18Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
