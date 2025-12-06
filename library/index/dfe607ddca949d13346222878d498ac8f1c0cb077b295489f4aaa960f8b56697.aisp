@@ -1,0 +1,8 @@
+𝔸5.1.lemma.dfe607ddca94@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜dfe607ddca949d13346222878d498ac8f1c0cb077b295489f4aaa960f8b56697; goal≜dvd-120-five-consecutive-product; name≜dvd_120_five_consecutive_product}
+⟦Σ:Source⟧{src≜goals/dvd-120-five-consecutive-product.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜352}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

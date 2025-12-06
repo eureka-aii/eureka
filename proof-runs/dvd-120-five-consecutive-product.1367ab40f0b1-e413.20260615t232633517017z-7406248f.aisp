@@ -1,0 +1,8 @@
+𝔸5.1.run.dvd-120-five-consecutive-product.1367ab40f0b1-e413.20260615t232633517017z-7406248f@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t232633517017z-7406248f; goal≜dvd-120-five-consecutive-product; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-120-five-consecutive-product}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜352; ended≜2026-06-15T23:26:33Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜dfe607ddca949d13346222878d498ac8f1c0cb077b295489f4aaa960f8b56697}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
