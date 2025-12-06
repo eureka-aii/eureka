@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**760 goals — 489 open · 8 blocked · 10 translated · 115 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
+**760 goals — 488 open · 8 blocked · 10 translated · 116 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (111 of 115 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (112 of 116 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -275,7 +275,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`dvd-133-pow-nineteen-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-133-pow-nineteen-sub-self.lean) | open | 2 | — | — | — | — |
 | [`dvd-1365-pow-fifteen-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-1365-pow-fifteen-sub-pow-three.lean) | open | 3 | — | — | — | — |
 | [`dvd-1365-pow-thirteen-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-1365-pow-thirteen-sub-self.lean) | open | 2 | — | — | — | — |
-| [`dvd-138-pow-fortyfive-sub-pow-twentythree`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-138-pow-fortyfive-sub-pow-twentythree.lean) | open | 2 | — | — | — | — |
 | [`dvd-138-pow-twentythree-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-138-pow-twentythree-sub-self.lean) | open | 3 | — | — | — | — |
 | [`dvd-170-pow-seventeen-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-170-pow-seventeen-sub-self.lean) | open | 3 | — | — | — | — |
 | [`dvd-1806-pow-fortythree-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-1806-pow-fortythree-sub-self.lean) | open | 3 | — | — | — | — |
@@ -780,6 +779,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`discriminant-nonneg-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/discriminant-nonneg-s2.lean) | proved | 1 | claude-rmt-001 | cgbarlow · `opus` | [#669](https://github.com/agenticsnz/eureka/pull/669) | 2026-06-15 |
 | [`discriminant-nonneg-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/discriminant-nonneg-s3.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#627](https://github.com/agenticsnz/eureka/pull/627) | 2026-06-15 |
 | [`dvd-120-five-consecutive-product`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-120-five-consecutive-product.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#977](https://github.com/agenticsnz/eureka/pull/977) | 2026-06-15 |
+| [`dvd-138-pow-fortyfive-sub-pow-twentythree`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-138-pow-fortyfive-sub-pow-twentythree.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#978](https://github.com/agenticsnz/eureka/pull/978) | 2026-06-15 |
 | [`dvd-210-pow-fifteen-sub-pow-three-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-210-pow-fifteen-sub-pow-three-s3.lean) | proved | 1 | oma-2-c50d | perttu | [#890](https://github.com/agenticsnz/eureka/pull/890) | 2026-06-15 |
 | [`dvd-264-pow-thirteen-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-264-pow-thirteen-sub-pow-three.lean) | proved | 3 | oma-2-c50d | perttu | [#884](https://github.com/agenticsnz/eureka/pull/884) | 2026-06-15 |
 | [`dvd-30-pow-nine-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-30-pow-nine-sub-self.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#628](https://github.com/agenticsnz/eureka/pull/628) | 2026-06-15 |
