@@ -1,0 +1,8 @@
+𝔸5.1.run.dvd-138-pow-fortyfive-sub-pow-twentythree.1367ab40f0b1-e413.20260615t233058754558z-4a7b200a@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t233058754558z-4a7b200a; goal≜dvd-138-pow-fortyfive-sub-pow-twentythree; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-138-pow-fortyfive-sub-pow-twentythree}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜247; ended≜2026-06-15T23:30:58Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜57249099306f84af0530303e8107554e8fd853cde36144924f280939564a1bf6}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

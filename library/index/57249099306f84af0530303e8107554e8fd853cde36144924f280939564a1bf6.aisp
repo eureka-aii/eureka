@@ -1,0 +1,8 @@
+𝔸5.1.lemma.57249099306f@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜57249099306f84af0530303e8107554e8fd853cde36144924f280939564a1bf6; goal≜dvd-138-pow-fortyfive-sub-pow-twentythree; name≜dvd_138_pow_fortyfive_sub_pow_twentythree}
+⟦Σ:Source⟧{src≜goals/dvd-138-pow-fortyfive-sub-pow-twentythree.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜247}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
