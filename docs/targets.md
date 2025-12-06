@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**487 open · 255 proved · 750 total prove-goals.**
+**486 open · 256 proved · 750 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -128,7 +128,6 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gcd-2pow-3pow-eq-one` — Powers of 2 and powers of 3 with the same exponent are coprime. | open | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | Powers of 2 and powers of 3 with the same exponent are coprime. Not a named mathlib lemma in this form. |
 | `gcd-3n1-9n4-eq-one` — The gcd of 3n+1 and 9n+4 is always one. | open | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 3n+1 and 9n+4 is always one. Not a named mathlib lemma in this form. |
 | `gcd-3n2-5n4-dvd-two` — The gcd of 3n+2 and 5n+4 always divides 2. | open | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | The gcd of 3n+2 and 5n+4 always divides 2. Not a named mathlib lemma in this form. |
-| `gcd-4n3-5n4-eq-one` — The linear forms 4n+3 and 5n+4 (determinant 1) are coprime for every n. | open | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | The linear forms 4n+3 and 5n+4 (determinant 1) are coprime for every n. Not a named mathlib lemma in this form. |
 | `gcd-consec-odd-eq-one` — Two consecutive odd numbers 2n+1 and 2n+3 are coprime. | open | 3 | — | #400 Identity Engine (ADR-043) — gcd-coprime family. | Two consecutive odd numbers 2n+1 and 2n+3 are coprime. Not a named mathlib lemma in this form. |
 | `gcd-factorial-succ-eq-factorial` — The gcd of n! and (n+1)! equals n!, since (n+1)! = (n+1)·n!. | open | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of n! and (n+1)! equals n!, since (n+1)! = (n+1)·n!. Not a named mathlib lemma in this form. |
 | `gcd-fib-add-two-eq-gcd-fib-succ` — gcd(F_n, F_{n+2}) equals gcd(F_n, F_{n+1}). | open | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | gcd(F_n, F_{n+2}) equals gcd(F_n, F_{n+1}). Not a named mathlib lemma in this form. |
@@ -614,6 +613,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gcd-3n2-4n3-eq-one` — The linear forms 3n+2 and 4n+3 are coprime for every natural number n. | proved | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The linear forms 3n+2 and 4n+3 are coprime for every natural number n. Not a named mathlib lemma in this form. |
 | `gcd-3n4-5n7-eq-one` — The linear forms 3n+4 and 5n+7 are coprime for every natural number n. | proved | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The linear forms 3n+4 and 5n+7 are coprime for every natural number n. Not a named mathlib lemma in this form. |
 | `gcd-4n1-6n1-dvd-two` — The gcd of 4n+1 and 6n+1 always divides 2. | proved | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 4n+1 and 6n+1 always divides 2. Not a named mathlib lemma in this form. |
+| `gcd-4n3-5n4-eq-one` — The linear forms 4n+3 and 5n+4 (determinant 1) are coprime for every n. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | The linear forms 4n+3 and 5n+4 (determinant 1) are coprime for every n. Not a named mathlib lemma in this form. |
 | `gcd-4n3-6n5-eq-one` — The gcd of 4n+3 and 6n+5 is always one. | proved | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 4n+3 and 6n+5 is always one. Not a named mathlib lemma in this form. |
 | `gcd-5n2-7n3-eq-one` — The gcd of 5n+2 and 7n+3 is always one. | proved | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 5n+2 and 7n+3 is always one. Not a named mathlib lemma in this form. |
 | `gcd-5n3-7n4-eq-one` — The linear forms 5n+3 and 7n+4 (determinant -1) are coprime for every n. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | The linear forms 5n+3 and 7n+4 (determinant -1) are coprime for every n. Not a named mathlib lemma in this form. |
