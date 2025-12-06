@@ -1,0 +1,9 @@
+𝔸5.1.run.catalan-r2-int-fib.afnz-zbook-b336.20260615t230308105967z-6ee51c22@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t230308105967z-6ee51c22; goal≜catalan-r2-int-fib; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜catalan-r2-int-fib}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜2772; ended≜2026-06-15T23:03:08Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
