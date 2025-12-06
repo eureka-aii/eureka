@@ -1,0 +1,8 @@
+𝔸5.1.run.diff-two-squares-zmod-sixteen-ne-two-six.1367ab40f0b1-e413.20260615t232025532077z-c2b1a086@2026-06-15
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260615t232025532077z-c2b1a086; goal≜diff-two-squares-zmod-sixteen-ne-two-six; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜diff-two-squares-zmod-sixteen-ne-two-six}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜306; ended≜2026-06-15T23:20:25Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜94d7917eb7c5ffbe6d391ab634f8d5d4236d38df94b8606bdee25802217e9ee3}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
