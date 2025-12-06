@@ -1,0 +1,8 @@
+𝔸5.1.lemma.087b4a66248e@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜087b4a66248e7b4d1aac653b2f1b8d2bb8f79a110c1cdb08cb3a7358153596e2; goal≜cube-mod-fortythree-mem; name≜cube_mod_fortythree_mem}
+⟦Σ:Source⟧{src≜goals/cube-mod-fortythree-mem.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜258}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
