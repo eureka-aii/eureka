@@ -1,0 +1,7 @@
+𝔸5.1.lemma.b3f9c1c615e3@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜b3f9c1c615e306e4a720ad320dca3559849adbf6be60856a74df63a55bfc021e; goal≜gcd-3n1-9n4-eq-one; name≜gcd_3n1_9n4_eq_one}
+⟦Σ:Source⟧{src≜goals/gcd-3n1-9n4-eq-one.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
