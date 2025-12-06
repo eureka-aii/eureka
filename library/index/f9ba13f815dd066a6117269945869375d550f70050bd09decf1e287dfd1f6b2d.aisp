@@ -1,0 +1,7 @@
+𝔸5.1.lemma.f9ba13f815dd@2026-06-15
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜f9ba13f815dd066a6117269945869375d550f70050bd09decf1e287dfd1f6b2d; goal≜bezout-five-seven-eq-one; name≜bezout_five_seven_eq_one}
+⟦Σ:Source⟧{src≜goals/bezout-five-seven-eq-one.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
