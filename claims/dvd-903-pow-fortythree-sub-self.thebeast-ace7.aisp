@@ -1,7 +1,0 @@
-𝔸5.1.claim.dvd-903-pow-fortythree-sub-self.thebeast-ace7@2026-06-15
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜dvd-903-pow-fortythree-sub-self; agent≜thebeast-ace7}
-⟦Σ:Times⟧{ts≜2026-06-15T20:41:23Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
