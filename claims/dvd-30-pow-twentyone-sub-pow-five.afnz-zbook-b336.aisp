@@ -1,7 +1,0 @@
-𝔸5.1.claim.dvd-30-pow-twentyone-sub-pow-five.afnz-zbook-b336@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜dvd-30-pow-twentyone-sub-pow-five; agent≜afnz-zbook-b336}
-⟦Σ:Times⟧{ts≜2026-06-16T00:10:28Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
