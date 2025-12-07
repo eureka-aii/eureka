@@ -1,0 +1,7 @@
+𝔸5.1.lemma.f3f5db6b6d94@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜f3f5db6b6d94637f6ba8e13001fbb369dd29d4a63e7c1fee0531ad30b30ffce8; goal≜gcd-quad-factored-n1-eq-n1; name≜gcd_quad_factored_n1_eq_n1}
+⟦Σ:Source⟧{src≜goals/gcd-quad-factored-n1-eq-n1.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
