@@ -1,0 +1,9 @@
+𝔸5.1.run.dvd-330-pow-twentythree-sub-pow-three.sovereign-engine.20260616t005441672249z-6768e8af@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t005441672249z-6768e8af; goal≜dvd-330-pow-twentythree-sub-pow-three; agent≜sovereign-engine; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜jackcloudman/Leanstral-2603-GGUF; effort≜high}
+⟦Γ:Goal⟧{goal≜dvd-330-pow-twentythree-sub-pow-three}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1918; ended≜2026-06-16T00:54:41Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
