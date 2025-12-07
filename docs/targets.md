@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**475 open · 267 proved · 750 total prove-goals.**
+**474 open · 268 proved · 750 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -126,7 +126,6 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gcd-factorial-succ-eq-factorial` — The gcd of n! and (n+1)! equals n!, since (n+1)! = (n+1)·n!. | open | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of n! and (n+1)! equals n!, since (n+1)! = (n+1)·n!. Not a named mathlib lemma in this form. |
 | `gcd-fib-add-two-eq-gcd-fib-succ` — gcd(F_n, F_{n+2}) equals gcd(F_n, F_{n+1}). | open | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | gcd(F_n, F_{n+2}) equals gcd(F_n, F_{n+1}). Not a named mathlib lemma in this form. |
 | `gcd-n-factorial-succ-eq-one` — For positive n, n is coprime to n factorial plus one. | open | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | For positive n, n is coprime to n factorial plus one. Not a named mathlib lemma in this form. |
-| `gcd-n3p1-np1-eq-np1` — Since n+1 divides n^3+1, the gcd of n^3+1 and n+1 is n+1. | open | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | Since n+1 divides n^3+1, the gcd of n^3+1 and n+1 is n+1. Not a named mathlib lemma in this form. |
 | `gcd-n4p1-n2p1-dvd-two` — The gcd of n^4+1 and n^2+1 always divides 2. | open | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | The gcd of n^4+1 and n^2+1 always divides 2. Not a named mathlib lemma in this form. |
 | `gcd-np1-n2p1-dvd-two` — The gcd of n+1 and n^2+1 always divides 2. | open | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | The gcd of n+1 and n^2+1 always divides 2. Not a named mathlib lemma in this form. |
 | `gcd-quad-factored-n1-eq-n1` — Since n^2+3n+2 = (n+1)(n+2), its gcd with n+1 is exactly n+1. | open | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | Since n^2+3n+2 = (n+1)(n+2), its gcd with n+1 is exactly n+1. Not a named mathlib lemma in this form. |
@@ -624,6 +623,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gcd-n2-n8-dvd-six` — The gcd of n+2 and n+8 always divides 6. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of n+2 and n+8 always divides 6. Not a named mathlib lemma in this form. |
 | `gcd-n2p1-n2p3-dvd-two` — The gcd of n^2+1 and n^2+3 always divides 2. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | The gcd of n^2+1 and n^2+3 always divides 2. Not a named mathlib lemma in this form. |
 | `gcd-n3-2n7-eq-one` — The linear forms n+3 and 2n+7 are coprime for every natural number n. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The linear forms n+3 and 2n+7 are coprime for every natural number n. Not a named mathlib lemma in this form. |
+| `gcd-n3p1-np1-eq-np1` — Since n+1 divides n^3+1, the gcd of n^3+1 and n+1 is n+1. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog. | Since n+1 divides n^3+1, the gcd of n^3+1 and n+1 is n+1. Not a named mathlib lemma in this form. |
 | `gcd-np1-2np1-eq-one` — Consecutive-ratio terms n+1 and 2n+1 are always coprime. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | Consecutive-ratio terms n+1 and 2n+1 are always coprime. Not a named mathlib lemma in this form. |
 | `gcd-nsq1-n1-dvd-two` — The gcd of n^2+1 and n+1 always divides 2. | proved | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of n^2+1 and n+1 always divides 2. Not a named mathlib lemma in this form. |
 | `gcd-nsq1-nsq3-dvd-two` — The gcd of n^2+1 and n^2+3 always divides 2. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of n^2+1 and n^2+3 always divides 2. Not a named mathlib lemma in this form. |
