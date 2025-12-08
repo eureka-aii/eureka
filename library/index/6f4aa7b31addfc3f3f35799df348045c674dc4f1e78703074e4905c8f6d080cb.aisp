@@ -1,0 +1,7 @@
+𝔸5.1.lemma.6f4aa7b31add@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜6f4aa7b31addfc3f3f35799df348045c674dc4f1e78703074e4905c8f6d080cb; goal≜pell-d12-ladder-step-preserves; name≜pell_d12_ladder_step_preserves}
+⟦Σ:Source⟧{src≜goals/pell-d12-ladder-step-preserves.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
