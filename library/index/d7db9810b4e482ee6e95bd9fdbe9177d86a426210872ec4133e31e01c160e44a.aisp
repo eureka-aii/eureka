@@ -1,0 +1,7 @@
+𝔸5.1.lemma.d7db9810b4e4@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜d7db9810b4e482ee6e95bd9fdbe9177d86a426210872ec4133e31e01c160e44a; goal≜ninth-power-mod-nineteen-mem; name≜ninth_power_mod_nineteen_mem}
+⟦Σ:Source⟧{src≜goals/ninth-power-mod-nineteen-mem.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
