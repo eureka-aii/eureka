@@ -1,7 +1,0 @@
-𝔸5.1.claim.pell-brahmagupta-composition-d2.sovereign-engine@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜pell-brahmagupta-composition-d2; agent≜sovereign-engine}
-⟦Σ:Times⟧{ts≜2026-06-16T06:26:53Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
