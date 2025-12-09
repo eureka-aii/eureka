@@ -1,7 +1,0 @@
-𝔸5.1.claim.pair-sum-sq-ge-three-abc-sum.sovereign-engine@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜pair-sum-sq-ge-three-abc-sum; agent≜sovereign-engine}
-⟦Σ:Times⟧{ts≜2026-06-16T06:12:29Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
