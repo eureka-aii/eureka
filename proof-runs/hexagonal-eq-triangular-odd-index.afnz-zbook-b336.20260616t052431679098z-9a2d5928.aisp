@@ -1,0 +1,9 @@
+𝔸5.1.run.hexagonal-eq-triangular-odd-index.afnz-zbook-b336.20260616t052431679098z-9a2d5928@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t052431679098z-9a2d5928; goal≜hexagonal-eq-triangular-odd-index; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜hexagonal-eq-triangular-odd-index}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜278; ended≜2026-06-16T05:24:31Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8529/8644] Running Mathlib.Algebra.Ring.Lemmas error: no such file or directory (error code: 4294967294) file: /home/chris/.eureka/work/prove-hexagonal-eq-triangular-odd-index-afnz-zbook-b336/.lake/packages/mathlib/Mathlib/Algebra/Ring/Lemmas.lean ✖ [8530/8644] Running Unsorr}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
