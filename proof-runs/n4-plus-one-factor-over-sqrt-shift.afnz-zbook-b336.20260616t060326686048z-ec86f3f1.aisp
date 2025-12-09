@@ -1,0 +1,9 @@
+𝔸5.1.run.n4-plus-one-factor-over-sqrt-shift.afnz-zbook-b336.20260616t060326686048z-ec86f3f1@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t060326686048z-ec86f3f1; goal≜n4-plus-one-factor-over-sqrt-shift; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜n4-plus-one-factor-over-sqrt-shift}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1905; ended≜2026-06-16T06:03:26Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
