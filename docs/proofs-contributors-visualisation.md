@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**760 goals — 440 open · 8 blocked · 10 translated · 164 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
+**760 goals — 439 open · 8 blocked · 10 translated · 165 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (160 of 164 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (161 of 165 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -342,7 +342,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`pairwise-product-sum-sq-ge-three-abc-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/pairwise-product-sum-sq-ge-three-abc-sum.lean) | open | 3 | — | — | — | — |
 | [`pell-brahmagupta-composition-d2`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-brahmagupta-composition-d2.lean) | open | 3 | — | — | — | — |
 | [`pell-brahmagupta-composition-generic-d`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-brahmagupta-composition-generic-d.lean) | open | 3 | — | — | — | — |
-| [`pell-d17-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d17-ladder-step-preserves.lean) | open | 2 | — | — | — | — |
 | [`pell-d18-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d18-ladder-step-preserves.lean) | open | 2 | — | — | — | — |
 | [`pell-d2-convergent-cross-difference`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-convergent-cross-difference.lean) | open | 2 | — | — | — | — |
 | [`pell-d2-form-product-telescope-step`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-form-product-telescope-step.lean) | open | 2 | — | — | — | — |
@@ -838,6 +837,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`pell-d13-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d13-ladder-step-preserves.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#1045](https://github.com/agenticsnz/eureka/pull/1045) | 2026-06-16 |
 | [`pell-d14-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d14-ladder-step-preserves.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1047](https://github.com/agenticsnz/eureka/pull/1047) | 2026-06-16 |
 | [`pell-d15-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d15-ladder-step-preserves.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1048](https://github.com/agenticsnz/eureka/pull/1048) | 2026-06-16 |
+| [`pell-d17-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d17-ladder-step-preserves.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1050](https://github.com/agenticsnz/eureka/pull/1050) | 2026-06-16 |
 | [`pell-d2-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-ladder-step-preserves.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1040](https://github.com/agenticsnz/eureka/pull/1040) | 2026-06-16 |
 | [`pell-d3-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d3-ladder-step-preserves.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1041](https://github.com/agenticsnz/eureka/pull/1041) | 2026-06-16 |
 | [`six-dvd-pow-three-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/six-dvd-pow-three-sub-self.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#774](https://github.com/agenticsnz/eureka/pull/774) | 2026-06-15 |
