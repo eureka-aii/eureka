@@ -1,0 +1,8 @@
+𝔸5.1.lemma.501c5cf9f4c7@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜501c5cf9f4c7062bb19ea849137d059e489109998c283d3404d5b454d6cbc444; goal≜pell-d2-convergent-cross-difference; name≜pell_d2_convergent_cross_difference}
+⟦Σ:Source⟧{src≜goals/pell-d2-convergent-cross-difference.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜perttu; agent≜oma-2-c50d; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜239}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
