@@ -1,7 +1,0 @@
-𝔸5.1.claim.fourth-power-mod-fortyone-mem.sovereign-engine@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜fourth-power-mod-fortyone-mem; agent≜sovereign-engine}
-⟦Σ:Times⟧{ts≜2026-06-16T05:06:16Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
