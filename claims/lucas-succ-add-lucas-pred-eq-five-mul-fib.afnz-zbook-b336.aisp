@@ -1,7 +1,0 @@
-𝔸5.1.claim.lucas-succ-add-lucas-pred-eq-five-mul-fib.afnz-zbook-b336@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜lucas-succ-add-lucas-pred-eq-five-mul-fib; agent≜afnz-zbook-b336}
-⟦Σ:Times⟧{ts≜2026-06-16T05:24:40Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
