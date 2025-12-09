@@ -1,0 +1,7 @@
+𝔸5.1.claim.pell-d2-convergent-cross-difference.oma-2-c50d@2026-06-16
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜pell-d2-convergent-cross-difference; agent≜oma-2-c50d}
+⟦Σ:Times⟧{ts≜2026-06-16T06:41:56Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
