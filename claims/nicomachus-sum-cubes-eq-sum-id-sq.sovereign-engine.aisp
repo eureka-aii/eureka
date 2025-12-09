@@ -1,7 +1,0 @@
-𝔸5.1.claim.nicomachus-sum-cubes-eq-sum-id-sq.sovereign-engine@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜nicomachus-sum-cubes-eq-sum-id-sq; agent≜sovereign-engine}
-⟦Σ:Times⟧{ts≜2026-06-16T05:56:54Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
