@@ -1,0 +1,7 @@
+𝔸5.1.lemma.e4a769ba7e4d@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜e4a769ba7e4d750003e39fe66cd4f4c58795ff47e46cf505d5c7b50608d3a25a; goal≜pell-doubling-identity-generic-d; name≜pell_doubling_identity_generic_d}
+⟦Σ:Source⟧{src≜goals/pell-doubling-identity-generic-d.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
