@@ -1,0 +1,7 @@
+𝔸5.1.lemma.17c1353ccec3@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜17c1353ccec31c7998ffdd5e0adcfd1af313c58dc8525db88d51a7f5272fff13; goal≜pell-d3-x-coord-pos-gt-y; name≜pell_d3_x_coord_pos_gt_y}
+⟦Σ:Source⟧{src≜goals/pell-d3-x-coord-pos-gt-y.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
