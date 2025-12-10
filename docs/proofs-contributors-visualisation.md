@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**760 goals — 410 open · 8 blocked · 10 translated · 194 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
+**760 goals — 409 open · 8 blocked · 10 translated · 195 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (190 of 194 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (191 of 195 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -343,7 +343,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`pell-d2-solution-coords-coprime`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-solution-coords-coprime.lean) | open | 2 | — | — | — | — |
 | [`pell-d2-x-odd`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-x-odd.lean) | open | 3 | — | — | — | — |
 | [`pell-d2-x-sq-congr-one-mod-eight`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-x-sq-congr-one-mod-eight.lean) | open | 2 | — | — | — | — |
-| [`pell-d2-y-even`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-y-even.lean) | open | 3 | — | — | — | — |
 | [`pell-d2-y-lt-x-of-pos`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-y-lt-x-of-pos.lean) | open | 2 | — | — | — | — |
 | [`pell-d3-no-small-nontrivial-y`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d3-no-small-nontrivial-y.lean) | open | 3 | — | — | — | — |
 | [`pell-d3-rational-bound-above`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d3-rational-bound-above.lean) | open | 2 | — | — | — | — |
@@ -827,6 +826,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`pell-d2-square-doubling-identity`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-square-doubling-identity.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1068](https://github.com/agenticsnz/eureka/pull/1068) | 2026-06-16 |
 | [`pell-d2-square-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-square-ladder-step-preserves.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1060](https://github.com/agenticsnz/eureka/pull/1060) | 2026-06-16 |
 | [`pell-d2-stormer-seven-ladder-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-stormer-seven-ladder-preserves.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1085](https://github.com/agenticsnz/eureka/pull/1085) | 2026-06-16 |
+| [`pell-d2-y-even`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d2-y-even.lean) | proved | 3 | oma-2-c50d | perttu | [#1094](https://github.com/agenticsnz/eureka/pull/1094) | 2026-06-16 |
 | [`pell-d21-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d21-ladder-step-preserves.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1054](https://github.com/agenticsnz/eureka/pull/1054) | 2026-06-16 |
 | [`pell-d23-ladder-step-preserves`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d23-ladder-step-preserves.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1056](https://github.com/agenticsnz/eureka/pull/1056) | 2026-06-16 |
 | [`pell-d3-form-value-ne-two-zmod3`](https://github.com/agenticsnz/eureka/blob/main/goals/pell-d3-form-value-ne-two-zmod3.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1092](https://github.com/agenticsnz/eureka/pull/1092) | 2026-06-16 |
