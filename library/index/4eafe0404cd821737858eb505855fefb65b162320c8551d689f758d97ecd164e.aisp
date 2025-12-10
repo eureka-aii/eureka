@@ -1,0 +1,7 @@
+𝔸5.1.lemma.4eafe0404cd8@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜4eafe0404cd821737858eb505855fefb65b162320c8551d689f758d97ecd164e; goal≜pell-d3-no-negative-solution-zmod3; name≜pell_d3_no_negative_solution_zmod3}
+⟦Σ:Source⟧{src≜goals/pell-d3-no-negative-solution-zmod3.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
