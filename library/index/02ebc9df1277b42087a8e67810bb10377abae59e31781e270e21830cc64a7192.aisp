@@ -1,0 +1,7 @@
+𝔸5.1.lemma.02ebc9df1277@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜02ebc9df1277b42087a8e67810bb10377abae59e31781e270e21830cc64a7192; goal≜pell-d2-positive-to-negative-step; name≜pell_d2_positive_to_negative_step}
+⟦Σ:Source⟧{src≜goals/pell-d2-positive-to-negative-step.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
