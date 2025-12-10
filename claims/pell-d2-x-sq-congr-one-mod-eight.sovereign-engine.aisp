@@ -1,7 +1,0 @@
-𝔸5.1.claim.pell-d2-x-sq-congr-one-mod-eight.sovereign-engine@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜pell-d2-x-sq-congr-one-mod-eight; agent≜sovereign-engine}
-⟦Σ:Times⟧{ts≜2026-06-16T07:45:26Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
