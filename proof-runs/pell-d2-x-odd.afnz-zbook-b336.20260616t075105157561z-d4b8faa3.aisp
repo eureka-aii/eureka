@@ -1,0 +1,9 @@
+𝔸5.1.run.pell-d2-x-odd.afnz-zbook-b336.20260616t075105157561z-d4b8faa3@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t075105157561z-d4b8faa3; goal≜pell-d2-x-odd; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜pell-d2-x-odd}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜875; ended≜2026-06-16T07:51:05Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8665/8667] Building Eureka.PellD2XOdd (3.2s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-pell-d2-x-odd-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-pell-d2-x-odd-afnz-zbook-b336/.lake/packages/batteries/.lake/build/lib/lean:/}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
