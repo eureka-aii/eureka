@@ -1,0 +1,9 @@
+𝔸5.1.run.prod-icc-k-mul-add-two-div-succ-sq-telescope.afnz-zbook-b336.20260616t100155722449z-b97810c7@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t100155722449z-b97810c7; goal≜prod-icc-k-mul-add-two-div-succ-sq-telescope; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜prod-icc-k-mul-add-two-div-succ-sq-telescope}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜332; ended≜2026-06-16T10:01:55Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8683/8685] Building Eureka.ProdIccKMulAddTwoDivSuccSqTelescope (1.1s) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-prod-icc-k-mul-add-two-div-succ-sq-telescope-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-prod-icc-k-mul-add-tw}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
