@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**760 goals — 392 open · 8 blocked · 10 translated · 212 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
+**760 goals — 391 open · 8 blocked · 10 translated · 213 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (208 of 212 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (209 of 213 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -404,7 +404,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-centered-triangular-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-centered-triangular-closed-form.lean) | open | 2 | — | — | — | — |
 | [`sum-centered-triangular-running-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-centered-triangular-running-closed-form.lean) | open | 2 | — | — | — | — |
 | [`sum-cube-add-id-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-cube-add-id-closed-form.lean) | open | 2 | — | — | — | — |
-| [`sum-cubes-ge-sym-quadratic-two-var`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-cubes-ge-sym-quadratic-two-var.lean) | open | 2 | — | — | — | — |
 | [`sum-cubes-sym-divisible-by-quadratic`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-cubes-sym-divisible-by-quadratic.lean) | open | 2 | — | — | — | — |
 | [`sum-decagonal-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-decagonal-closed-form.lean) | open | 3 | — | — | — | — |
 | [`sum-decagonal-numbers-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-decagonal-numbers-closed-form.lean) | open | 2 | — | — | — | — |
@@ -851,6 +850,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sq-mod-fifteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-mod-fifteen-mem.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#857](https://github.com/agenticsnz/eureka/pull/857) | 2026-06-15 |
 | [`sq-mod-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-mod-seven.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#828](https://github.com/agenticsnz/eureka/pull/828) | 2026-06-15 |
 | [`sq-mod-thirteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-mod-thirteen-mem.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#856](https://github.com/agenticsnz/eureka/pull/856) | 2026-06-15 |
+| [`sum-cubes-ge-sym-quadratic-two-var`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-cubes-ge-sym-quadratic-two-var.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1119](https://github.com/agenticsnz/eureka/pull/1119) | 2026-06-16 |
 | [`sum-sq-ge-third-sq-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-ge-third-sq-sum.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1116](https://github.com/agenticsnz/eureka/pull/1116) | 2026-06-16 |
 | [`two-var-sq-add-one-ge-cross-plus-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/two-var-sq-add-one-ge-cross-plus-sum.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1112](https://github.com/agenticsnz/eureka/pull/1112) | 2026-06-16 |
 | [`abstract-regular-polyhedron-classification`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-classification.lean) | archived | 3 | — | — | — | 2026-06-13 |
