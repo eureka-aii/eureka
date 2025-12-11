@@ -1,0 +1,7 @@
+𝔸5.1.lemma.806fa7ee4f56@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜806fa7ee4f56d688c209a5e632d31a9b3e6e49faca199b59099661203575ac6b; goal≜pair-sum-sq-ge-three-abc-sum; name≜pair_sum_sq_ge_three_abc_sum}
+⟦Σ:Source⟧{src≜goals/pair-sum-sq-ge-three-abc-sum.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
