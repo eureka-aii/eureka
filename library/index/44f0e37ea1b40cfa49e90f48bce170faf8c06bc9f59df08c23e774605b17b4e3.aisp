@@ -1,0 +1,7 @@
+𝔸5.1.lemma.44f0e37ea1b4@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜44f0e37ea1b40cfa49e90f48bce170faf8c06bc9f59df08c23e774605b17b4e3; goal≜cauchy-schwarz-two-term; name≜cauchy_schwarz_two_term}
+⟦Σ:Source⟧{src≜goals/cauchy-schwarz-two-term.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
