@@ -1,7 +1,0 @@
-𝔸5.1.claim.pell-d3-no-small-nontrivial-y.afnz-zbook-b336@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜pell-d3-no-small-nontrivial-y; agent≜afnz-zbook-b336}
-⟦Σ:Times⟧{ts≜2026-06-16T08:33:32Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
