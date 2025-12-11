@@ -1,0 +1,7 @@
+𝔸5.1.lemma.cae82fa5e742@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜cae82fa5e7422349222389d4f1bcfbf6f72c9efaf7a9754e1d54d921442c5194; goal≜pell-d2-solution-coords-coprime; name≜pell_d2_solution_coords_coprime}
+⟦Σ:Source⟧{src≜goals/pell-d2-solution-coords-coprime.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
