@@ -1,0 +1,7 @@
+𝔸5.1.lemma.b0bd02f87be8@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜b0bd02f87be84e71296f407c0d02e8eafb86473bdaceb2d3cc586f08785f1077; goal≜two-var-sq-add-one-ge-cross-plus-sum; name≜two_var_sq_add_one_ge_cross_plus_sum}
+⟦Σ:Source⟧{src≜goals/two-var-sq-add-one-ge-cross-plus-sum.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
