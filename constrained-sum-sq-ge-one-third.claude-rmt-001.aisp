@@ -1,0 +1,4 @@
+𝔸5.1.claim.constrained-sum-sq-ge-one-third.claude-rmt-001@2026-06-16
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜constrained-sum-sq-ge-one-third; agent≜claude-rmt-001; phase≜prove}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
