@@ -1,0 +1,7 @@
+𝔸5.1.lemma.89dc7c4d840c@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜89dc7c4d840c2610f69c8fd6517749fb2f2997e6385c731ebf460aab9a37bae6; goal≜sum-sixth-power-two-var-ge-mixed-fourth-second; name≜sum_sixth_power_two_var_ge_mixed_fourth_second}
+⟦Σ:Source⟧{src≜goals/sum-sixth-power-two-var-ge-mixed-fourth-second.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
