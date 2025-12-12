@@ -1,0 +1,7 @@
+𝔸5.1.claim.prod-icc-k-sq-div-pred-mul-succ-telescope.afnz-zbook-b336@2026-06-16
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜prod-icc-k-sq-div-pred-mul-succ-telescope; agent≜afnz-zbook-b336}
+⟦Σ:Times⟧{ts≜2026-06-16T11:22:14Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
