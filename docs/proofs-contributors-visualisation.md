@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**760 goals — 385 open · 6 blocked · 10 translated · 221 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
+**760 goals — 384 open · 6 blocked · 10 translated · 222 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (217 of 221 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (218 of 222 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -248,7 +248,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`catalan-r3-shift-nat-fib-int`](https://github.com/agenticsnz/eureka/blob/main/goals/catalan-r3-shift-nat-fib-int.lean) | open | 3 | — | — | — | — |
 | [`cauchy-schwarz-three-var-product`](https://github.com/agenticsnz/eureka/blob/main/goals/cauchy-schwarz-three-var-product.lean) | open | 2 | — | — | — | — |
 | [`consecutive-fib-product-diff-nat-int`](https://github.com/agenticsnz/eureka/blob/main/goals/consecutive-fib-product-diff-nat-int.lean) | open | 4 | — | — | — | — |
-| [`constrained-sum-sq-ge-one-third`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-sum-sq-ge-one-third.lean) | open | 2 | — | — | — | — |
 | [`cube-of-sum-minus-cubes-div-by-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-of-sum-minus-cubes-div-by-sum.lean) | open | 2 | — | — | — | — |
 | [`cube-sum-ge-three-prod-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-sum-ge-three-prod-s2.lean) | open | 1 | — | — | — | — |
 | [`cyclic-cube-sum-ge-asym-quad-cubic`](https://github.com/agenticsnz/eureka/blob/main/goals/cyclic-cube-sum-ge-asym-quad-cubic.lean) | open | 2 | — | — | — | — |
@@ -648,6 +647,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`constrained-pairsum-le-three-sum-three`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-pairsum-le-three-sum-three.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#842](https://github.com/agenticsnz/eureka/pull/842) | 2026-06-15 |
 | [`constrained-prod-le-sum-cubes-third`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-prod-le-sum-cubes-third.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#965](https://github.com/agenticsnz/eureka/pull/965) | 2026-06-15 |
 | [`constrained-sum-le-sumsq-prod-one`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-sum-le-sumsq-prod-one.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#966](https://github.com/agenticsnz/eureka/pull/966) | 2026-06-15 |
+| [`constrained-sum-sq-ge-one-third`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-sum-sq-ge-one-third.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1133](https://github.com/agenticsnz/eureka/pull/1133) | 2026-06-16 |
 | [`constrained-sum-sq-ge-three`](https://github.com/agenticsnz/eureka/blob/main/goals/constrained-sum-sq-ge-three.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#633](https://github.com/agenticsnz/eureka/pull/633) | 2026-06-15 |
 | [`coprime-2n1-2n3`](https://github.com/agenticsnz/eureka/blob/main/goals/coprime-2n1-2n3.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#892](https://github.com/agenticsnz/eureka/pull/892) | 2026-06-15 |
 | [`coprime-2n1-3n2`](https://github.com/agenticsnz/eureka/blob/main/goals/coprime-2n1-3n2.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#680](https://github.com/agenticsnz/eureka/pull/680) | 2026-06-15 |
