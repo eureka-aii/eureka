@@ -1,0 +1,7 @@
+𝔸5.1.lemma.c56a679b3c0b@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜c56a679b3c0b2d14d191da08e5cb73c29a2b796144a46cd042d52dd8e3f61182; goal≜sophie-germain-factor-dvd; name≜sophie_germain_factor_dvd}
+⟦Σ:Source⟧{src≜goals/sophie-germain-factor-dvd.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
