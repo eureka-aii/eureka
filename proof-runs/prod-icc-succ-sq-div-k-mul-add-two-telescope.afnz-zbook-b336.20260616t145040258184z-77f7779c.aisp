@@ -1,0 +1,9 @@
+𝔸5.1.run.prod-icc-succ-sq-div-k-mul-add-two-telescope.afnz-zbook-b336.20260616t145040258184z-77f7779c@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t145040258184z-77f7779c; goal≜prod-icc-succ-sq-div-k-mul-add-two-telescope; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜prod-icc-succ-sq-div-k-mul-add-two-telescope}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1939; ended≜2026-06-16T14:50:40Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
