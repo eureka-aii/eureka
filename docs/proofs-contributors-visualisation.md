@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**760 goals — 379 open · 5 blocked · 10 translated · 228 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
+**760 goals — 378 open · 5 blocked · 10 translated · 229 proved · 138 archived.** 14 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (224 of 228 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (225 of 229 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -231,7 +231,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 
 | Goal | Status | Difficulty | Agent | Solver / model | PR | Proved |
 | --- | --- | --- | --- | --- | --- | --- |
-| [`abc-nine-le-sum-times-pairsum`](https://github.com/agenticsnz/eureka/blob/main/goals/abc-nine-le-sum-times-pairsum.lean) | open | 3 | — | — | — | — |
 | [`abstract-regular-polyhedron-realizable-iff`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-realizable-iff.lean) | open | 4 | — | — | — | — |
 | [`alt-sum-range-choose-sq-eq-zero-odd`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-sum-range-choose-sq-eq-zero-odd.lean) | open | 3 | — | — | — | — |
 | [`alt-sum-range-sq-eq-signed-pronic`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-sum-range-sq-eq-signed-pronic.lean) | open | 2 | — | — | — | — |
@@ -625,6 +624,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`nat-product-order`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-product-order.lean) | translated | — | — | — | — | — |
 | [`nat-zero-identity-add`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-zero-identity-add.lean) | translated | — | — | — | — | — |
 | [`nat-zero-lt-succ`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-zero-lt-succ.lean) | translated | — | — | — | — | 2026-06-10 |
+| [`abc-nine-le-sum-times-pairsum`](https://github.com/agenticsnz/eureka/blob/main/goals/abc-nine-le-sum-times-pairsum.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#1148](https://github.com/agenticsnz/eureka/pull/1148) | 2026-06-17 |
 | [`am-gm-three-cube-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/am-gm-three-cube-s1.lean) | proved | 1 | 1367ab40f0b1-e413 | cgbarlow | [#611](https://github.com/agenticsnz/eureka/pull/611) | 2026-06-15 |
 | [`am-gm-three-cube-s2-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/am-gm-three-cube-s2-s1.lean) | proved | 1 | oma-2-c50d | perttu · `gemini-3.1-pro-preview` | [#496](https://github.com/agenticsnz/eureka/pull/496) | 2026-06-14 |
 | [`am-gm-three-cube-s2-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/am-gm-three-cube-s2-s2.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#1131](https://github.com/agenticsnz/eureka/pull/1131) | 2026-06-16 |
