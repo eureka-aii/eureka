@@ -1,0 +1,8 @@
+𝔸5.1.run.quartic-n4-plus-four-composite.afnz-zbook-b336.20260616t151707130951z-f2ccf80c@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t151707130951z-f2ccf80c; goal≜quartic-n4-plus-four-composite; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜quartic-n4-plus-four-composite}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜197; ended≜2026-06-16T15:17:07Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
