@@ -1,0 +1,9 @@
+𝔸5.1.run.quartic-x4-plus-x2-plus-one-dvd-by-minus-factor.afnz-zbook-b336.20260616t163701595342z-1e6e37c7@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t163701595342z-1e6e37c7; goal≜quartic-x4-plus-x2-plus-one-dvd-by-minus-factor; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜quartic-x4-plus-x2-plus-one-dvd-by-minus-factor}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜706; ended≜2026-06-16T16:37:01Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8552/8717] Building Eureka.QuarticX4PlusX2PlusOneDvdByMinusFactor (215ms) trace: .> LEAN_PATH=/home/chris/.eureka/work/prove-quartic-x4-plus-x2-plus-one-dvd-by-minus-factor-afnz-zbook-b336/.lake/packages/Cli/.lake/build/lib/lean:/home/chris/.eureka/work/prove-quartic-x4-plu}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
