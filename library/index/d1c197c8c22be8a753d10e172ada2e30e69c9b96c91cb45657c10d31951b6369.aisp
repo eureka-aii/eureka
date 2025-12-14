@@ -1,0 +1,8 @@
+𝔸5.1.lemma.d1c197c8c22b@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜d1c197c8c22be8a753d10e172ada2e30e69c9b96c91cb45657c10d31951b6369; goal≜quartic-n4-plus-four-dvd-by-shift-quadratic; name≜quartic_n4_plus_four_dvd_by_shift_quadratic}
+⟦Σ:Source⟧{src≜goals/quartic-n4-plus-four-dvd-by-shift-quadratic.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜afnz-zbook-b336; provider≜openai; model≜leanstral-2603; effort≜high; attempts≜1; solve_s≜342}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
