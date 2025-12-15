@@ -1,0 +1,7 @@
+𝔸5.1.claim.am-gm-three-cube-s2.oma-2-c50d@2026-06-16
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜am-gm-three-cube-s2; agent≜oma-2-c50d}
+⟦Σ:Times⟧{ts≜2026-06-16T18:53:29Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
