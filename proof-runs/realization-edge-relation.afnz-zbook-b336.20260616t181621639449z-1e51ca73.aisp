@@ -1,0 +1,9 @@
+𝔸5.1.run.realization-edge-relation.afnz-zbook-b336.20260616t181621639449z-1e51ca73@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t181621639449z-1e51ca73; goal≜realization-edge-relation; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜realization-edge-relation}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1878; ended≜2026-06-16T18:16:21Z; lessons≜1}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
