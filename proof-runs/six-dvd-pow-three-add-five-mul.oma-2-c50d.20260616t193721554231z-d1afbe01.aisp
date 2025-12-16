@@ -1,0 +1,8 @@
+𝔸5.1.run.six-dvd-pow-three-add-five-mul.oma-2-c50d.20260616t193721554231z-d1afbe01@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t193721554231z-d1afbe01; goal≜six-dvd-pow-three-add-five-mul; agent≜oma-2-c50d; outcome≜failed}
+⟦Π:Provenance⟧{solver≜perttu-mp; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜six-dvd-pow-three-add-five-mul}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜424; ended≜2026-06-16T19:37:21Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
