@@ -1,0 +1,9 @@
+𝔸5.1.run.six-dvd-n-mul-succ-mul-two-n-add-one.afnz-zbook-b336.20260616t192321130369z-97fe67ae@2026-06-16
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260616t192321130369z-97fe67ae; goal≜six-dvd-n-mul-succ-mul-two-n-add-one; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜openai; model≜leanstral-2603; effort≜high}
+⟦Γ:Goal⟧{goal≜six-dvd-n-mul-succ-mul-two-n-add-one}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1899; ended≜2026-06-16T19:23:21Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(openai call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
