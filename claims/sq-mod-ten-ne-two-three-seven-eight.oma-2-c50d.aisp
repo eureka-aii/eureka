@@ -1,7 +1,0 @@
-𝔸5.1.claim.sq-mod-ten-ne-two-three-seven-eight.oma-2-c50d@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sq-mod-ten-ne-two-three-seven-eight; agent≜oma-2-c50d}
-⟦Σ:Times⟧{ts≜2026-06-16T20:25:01Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
