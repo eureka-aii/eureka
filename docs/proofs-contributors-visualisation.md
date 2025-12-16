@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**762 goals — 342 open · 5 blocked · 10 translated · 267 proved · 138 archived.** 15 decomposition families shown below; standalone goals are listed in the table.
+**762 goals — 341 open · 5 blocked · 10 translated · 268 proved · 138 archived.** 15 decomposition families shown below; standalone goals are listed in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (263 of 267 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (264 of 268 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -280,7 +280,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`dvd-273-pow-thirteen-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-273-pow-thirteen-sub-self.lean) | open | 2 | — | — | — | — |
 | [`dvd-2730-pow-thirteen-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-2730-pow-thirteen-sub-self.lean) | open | 4 | — | — | — | — |
 | [`dvd-282-pow-fortyseven-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-282-pow-fortyseven-sub-self.lean) | open | 3 | — | — | — | — |
-| [`dvd-30-pow-twentyone-sub-pow-five`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-30-pow-twentyone-sub-pow-five.lean) | open | 2 | — | — | — | — |
 | [`dvd-330-pow-twentythree-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-330-pow-twentythree-sub-pow-three.lean) | open | 3 | — | — | — | — |
 | [`dvd-360-pow-fifteen-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-360-pow-fifteen-sub-pow-three.lean) | open | 3 | — | — | — | — |
 | [`dvd-399-pow-nineteen-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-399-pow-nineteen-sub-self.lean) | open | 2 | — | — | — | — |
@@ -669,6 +668,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`dvd-210-pow-fifteen-sub-pow-three-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-210-pow-fifteen-sub-pow-three-s3.lean) | proved | 1 | oma-2-c50d | perttu | [#890](https://github.com/agenticsnz/eureka/pull/890) | 2026-06-15 |
 | [`dvd-264-pow-thirteen-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-264-pow-thirteen-sub-pow-three.lean) | proved | 3 | oma-2-c50d | perttu | [#884](https://github.com/agenticsnz/eureka/pull/884) | 2026-06-15 |
 | [`dvd-30-pow-nine-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-30-pow-nine-sub-self.lean) | proved | 3 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#628](https://github.com/agenticsnz/eureka/pull/628) | 2026-06-15 |
+| [`dvd-30-pow-twentyone-sub-pow-five`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-30-pow-twentyone-sub-pow-five.lean) | proved | 2 | mac-158f | ohdearquant · `template-zmod-decide` | [#1210](https://github.com/agenticsnz/eureka/pull/1210) | 2026-06-16 |
 | [`dvd-330-pow-twentyone-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-330-pow-twentyone-sub-self.lean) | proved | 3 | oma-2-c50d | perttu | [#754](https://github.com/agenticsnz/eureka/pull/754) | 2026-06-15 |
 | [`dvd-42-pow-twentyfive-sub-pow-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-42-pow-twentyfive-sub-pow-seven.lean) | proved | 2 | mac-158f | ohdearquant · `template-zmod-decide` | [#1211](https://github.com/agenticsnz/eureka/pull/1211) | 2026-06-16 |
 | [`dvd-455-pow-thirteen-sub-self`](https://github.com/agenticsnz/eureka/blob/main/goals/dvd-455-pow-thirteen-sub-self.lean) | proved | 2 | oma-2-c50d | perttu | [#912](https://github.com/agenticsnz/eureka/pull/912) | 2026-06-15 |
