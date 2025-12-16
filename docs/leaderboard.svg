@@ -4,7 +4,7 @@
 <rect width="900" height="100%" rx="18" fill="#ffffff"/>
 <rect x="0.5" y="0.5" width="899" height="485" rx="18" fill="none" stroke="#e2e8f0"/>
 <text x="32" y="44" font-family="Inter, system-ui, sans-serif" font-size="28" font-weight="700" fill="#334155">Eureka Leaderboard</text>
-<text x="32" y="72" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#64748b">389 credited proofs · 117 explicit · 272 inferred from git · 9 contributors</text>
+<text x="32" y="72" font-family="Inter, system-ui, sans-serif" font-size="13" fill="#64748b">390 credited proofs · 118 explicit · 272 inferred from git · 9 contributors</text>
 <text x="34" y="148" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#fbbf24">1</text>
 <a href="https://github.com/chat-bit-01">
 <text x="82" y="138" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="650" fill="#334155">@chat-bit-01</text>
@@ -33,22 +33,22 @@
 <text x="760" y="274" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">7675 pts</text>
 <text x="760" y="290" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#64748b">explicit</text>
 <text x="34" y="340" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#cbd5e1">4</text>
-<a href="https://github.com/binto">
-<text x="82" y="330" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="650" fill="#334155">@binto</text>
-</a>
-<text x="82" y="350" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">9 proofs · 19 difficulty · 0 explicit · 9 inferred · 0 runs</text>
-<rect x="320" y="319" width="420" height="26" rx="13" fill="#f1f5f9"/>
-<rect x="320" y="319" width="15" height="26" rx="13" fill="#e0f2fe"/>
-<text x="760" y="338" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">2125 pts</text>
-<text x="760" y="354" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#64748b">inferred</text>
-<text x="34" y="404" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#cbd5e1">5</text>
 <a href="https://github.com/ohdearquant">
-<text x="82" y="394" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="650" fill="#334155">@ohdearquant</text>
+<text x="82" y="330" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="650" fill="#334155">@ohdearquant</text>
 </a>
-<text x="82" y="414" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">9 proofs · 18 difficulty · 9 explicit · 0 inferred · 9 runs</text>
+<text x="82" y="350" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">10 proofs · 20 difficulty · 10 explicit · 0 inferred · 10 runs</text>
+<rect x="320" y="319" width="420" height="26" rx="13" fill="#f1f5f9"/>
+<rect x="320" y="319" width="16" height="26" rx="13" fill="#e0f2fe"/>
+<text x="760" y="338" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">2250 pts</text>
+<text x="760" y="354" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#64748b">explicit</text>
+<text x="34" y="404" font-family="Georgia, serif" font-size="24" font-style="italic" font-weight="700" fill="#cbd5e1">5</text>
+<a href="https://github.com/binto">
+<text x="82" y="394" font-family="Inter, system-ui, sans-serif" font-size="17" font-weight="650" fill="#334155">@binto</text>
+</a>
+<text x="82" y="414" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">9 proofs · 19 difficulty · 0 explicit · 9 inferred · 0 runs</text>
 <rect x="320" y="383" width="420" height="26" rx="13" fill="#f1f5f9"/>
 <rect x="320" y="383" width="15" height="26" rx="13" fill="#e0f2fe"/>
-<text x="760" y="402" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">2025 pts</text>
-<text x="760" y="418" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#64748b">explicit</text>
+<text x="760" y="402" font-family="Inter, system-ui, sans-serif" font-size="14" font-weight="700" fill="#334155">2125 pts</text>
+<text x="760" y="418" font-family="Inter, system-ui, sans-serif" font-size="10" fill="#64748b">inferred</text>
 <text x="32" y="454" font-family="Inter, system-ui, sans-serif" font-size="12" fill="#64748b">Inferred credits use git add-author history only when explicit solver provenance is missing.</text>
 </svg>
