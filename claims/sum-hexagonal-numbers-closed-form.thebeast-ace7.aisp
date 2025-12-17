@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-hexagonal-numbers-closed-form.thebeast-ace7@2026-06-16
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-hexagonal-numbers-closed-form; agent≜thebeast-ace7}
+⟦Σ:Times⟧{ts≜2026-06-16T21:34:07Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
