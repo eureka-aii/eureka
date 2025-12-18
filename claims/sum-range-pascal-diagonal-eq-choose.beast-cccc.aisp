@@ -1,7 +1,0 @@
-𝔸5.1.claim.sum-range-pascal-diagonal-eq-choose.beast-cccc@2026-06-17
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sum-range-pascal-diagonal-eq-choose; agent≜beast-cccc}
-⟦Σ:Times⟧{ts≜2026-06-17T00:50:55Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
