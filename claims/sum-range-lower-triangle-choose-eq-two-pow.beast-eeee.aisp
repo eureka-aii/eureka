@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-range-lower-triangle-choose-eq-two-pow.beast-eeee@2026-06-17
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-range-lower-triangle-choose-eq-two-pow; agent≜beast-eeee}
+⟦Σ:Times⟧{ts≜2026-06-17T00:33:23Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
