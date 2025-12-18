@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-range-recip-four-consec-product.beast-eeee@2026-06-17
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-range-recip-four-consec-product; agent≜beast-eeee}
+⟦Σ:Times⟧{ts≜2026-06-17T01:00:45Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
