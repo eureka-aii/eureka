@@ -1,7 +1,0 @@
-𝔸5.1.claim.sum-centered-octahedral-closed-form.ruvultra-96ec@2026-06-16
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sum-centered-octahedral-closed-form; agent≜ruvultra-96ec}
-⟦Σ:Times⟧{ts≜2026-06-16T20:46:14Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
