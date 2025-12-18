@@ -1,7 +1,0 @@
-𝔸5.1.claim.sum-range-k-mul-choose-mul-two-pow-eq-two-n-three-pow.beast-dddd@2026-06-17
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sum-range-k-mul-choose-mul-two-pow-eq-two-n-three-pow; agent≜beast-dddd}
-⟦Σ:Times⟧{ts≜2026-06-17T00:17:15Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
