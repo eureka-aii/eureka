@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-range-recip-odd-pair-consecutive.beast-1111@2026-06-17
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-range-recip-odd-pair-consecutive; agent≜beast-1111}
+⟦Σ:Times⟧{ts≜2026-06-17T01:11:23Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
