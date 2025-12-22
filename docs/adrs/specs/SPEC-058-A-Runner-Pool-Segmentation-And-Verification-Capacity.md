@@ -38,9 +38,9 @@ part of the operator-visible verifier surface.
 
 | Profile | Intended size | Use |
 |---------|---------------|-----|
-| `eureka-prepare` | 1 vCPU / 2 GB | prepare/build lane, cache warming, archive package validation |
-| `eureka-audit` | operator-sized | serial axiom-audit lane |
-| `eureka-replay` | 2 vCPU / 8 GB | leanchecker replay lane |
+| `namespace-profile-eureka-prepare` | 1 vCPU / 2 GB | prepare/build lane, cache warming, archive package validation |
+| `namespace-profile-eureka-audit` | operator-sized | serial axiom-audit lane |
+| `namespace-profile-eureka-replay` | 2 vCPU / 8 GB | leanchecker replay lane |
 
 The workflow must route by verification job role, not by trust in the author.
 A trusted maintainer PR that reaches kernel replay still uses the replay lane.
@@ -53,10 +53,10 @@ stage.
 
 ```text
 detect:              GitHub-hosted
-gate-a-prepare:      eureka-prepare
-gate-a-audit:        eureka-audit
-gate-a-replay:       eureka-replay
-gate-a-archive:      eureka-prepare when archive paths changed
+gate-a-prepare:      namespace-profile-eureka-prepare
+gate-a-audit:        namespace-profile-eureka-audit
+gate-a-replay:       namespace-profile-eureka-replay
+gate-a-archive:      namespace-profile-eureka-prepare when archive paths changed
 gate-a aggregate:    GitHub-hosted
 ```
 
@@ -64,10 +64,10 @@ The `detect` job emits the role-specific runner labels and per-job cache-volume
 flags:
 
 ```text
-prepare_profile = eureka-prepare
-audit_profile   = eureka-audit
-replay_profile  = eureka-replay
-archive_profile = eureka-prepare
+prepare_profile = namespace-profile-eureka-prepare
+audit_profile   = namespace-profile-eureka-audit
+replay_profile  = namespace-profile-eureka-replay
+archive_profile = namespace-profile-eureka-prepare
 ```
 
 The olean-invalidating set still belongs to `tools.gate_a.parallel_modules`;
@@ -252,11 +252,11 @@ Before changing actual runner profile sizes, operators should:
 1. Capture the current open PR count and queued Gate A count.
 2. Pause new autonomous proof PR creation if the namespace queue is already
    saturated.
-3. Keep `eureka-prepare`, `eureka-audit`, and `eureka-replay` available.
+3. Keep `namespace-profile-eureka-prepare`, `namespace-profile-eureka-audit`, and `namespace-profile-eureka-replay` available.
 4. Let existing in-progress Gate A jobs finish.
 5. Cancel only superseded or clearly stuck runs.
-6. Confirm new PRs route prepare/archive work to `eureka-prepare`, audit work
-   to `eureka-audit`, and replay work to `eureka-replay`.
+6. Confirm new PRs route prepare/archive work to `namespace-profile-eureka-prepare`, audit work
+   to `namespace-profile-eureka-audit`, and replay work to `namespace-profile-eureka-replay`.
 7. Let producer agents pull/re-exec the latest harness, or restart them if
    they are inside a long provider call; default coordinated `--prove` now
    queues verified branches.
@@ -368,9 +368,9 @@ ADR-058 is implemented when:
 
 - Gate A detection and aggregation remain on GitHub-hosted runners.
 - Gate A verifier jobs remain on namespace profiles.
-- Prepare/archive work routes to `eureka-prepare`.
-- Axiom audit work routes to `eureka-audit`.
-- Kernel replay work routes to `eureka-replay`.
+- Prepare/archive work routes to `namespace-profile-eureka-prepare`.
+- Axiom audit work routes to `namespace-profile-eureka-audit`.
+- Kernel replay work routes to `namespace-profile-eureka-replay`.
 - Existing docs/specs describe the current role-specific namespace profile split.
 - Fork-support work references this runner policy before enabling automated
   namespace verifier spend for unknown contributors.

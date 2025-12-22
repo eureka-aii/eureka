@@ -1,1 +1,1 @@
-Gate A now routes prepare/archive, audit, and replay work to dedicated Namespace profiles (`eureka-prepare`, `eureka-audit`, and `eureka-replay`) so operators can scale each verifier lane independently.
+Gate A now routes prepare/archive, audit, and replay work to dedicated Namespace profiles (`namespace-profile-eureka-prepare`, `namespace-profile-eureka-audit`, and `namespace-profile-eureka-replay`) so operators can scale each verifier lane independently.

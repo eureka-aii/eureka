@@ -20,9 +20,9 @@ The current Gate A workflow already has the useful split:
 
 - cheap detection and aggregation jobs run on GitHub-hosted `ubuntu-latest`,
 - trusted Lean verification jobs run on namespace.so profiles,
-- prepare/build work routes to `eureka-prepare`,
-- axiom audit work routes to `eureka-audit`,
-- kernel replay work routes to `eureka-replay`.
+- prepare/build work routes to `namespace-profile-eureka-prepare`,
+- axiom audit work routes to `namespace-profile-eureka-audit`,
+- kernel replay work routes to `namespace-profile-eureka-replay`.
 
 That split should become an explicit policy. GitHub-hosted runners are useful
 as cheap elastic intake capacity, but they give less control and operational
@@ -32,10 +32,10 @@ cache volume, sizing, and logs around the verifier boundary.
 
 As of this decision, the operating model is:
 
-- `eureka-prepare`: small prepare/build profile for cache warming, goal builds,
+- `namespace-profile-eureka-prepare`: small prepare/build profile for cache warming, goal builds,
   statement bindings, and archive package validation.
-- `eureka-audit`: axiom-audit profile sized for one resident mathlib image.
-- `eureka-replay`: replay profile sized for leanchecker and full-replay
+- `namespace-profile-eureka-audit`: axiom-audit profile sized for one resident mathlib image.
+- `namespace-profile-eureka-replay`: replay profile sized for leanchecker and full-replay
   headroom.
 - GitHub-hosted runners: cheap actions, protocol checks, docs checks, PR
   intake, labels, generated-board refreshes, and final aggregation.
@@ -54,8 +54,8 @@ service pressure,
 capacity governance**: GitHub-hosted runners are the cheap/intake lane for
 low-trust, low-cost, and non-Lean work; namespace.so runners are the trusted
 verification lane for Gate A and any future central re-check that can admit
-content to the verified library; `eureka-prepare`, `eureka-audit`, and
-`eureka-replay` split the trusted verifier work by job role so the operator can
+content to the verified library; `namespace-profile-eureka-prepare`, `namespace-profile-eureka-audit`, and
+`namespace-profile-eureka-replay` split the trusted verifier work by job role so the operator can
 scale prepare/build, axiom audit, and kernel replay capacity independently,
 
 **and neglected** a single shared runner pool (rejected because noisy agent and
@@ -87,9 +87,9 @@ freely spend namespace verifier capacity.
 |-------|----------------|-------------------|----------|
 | Cheap intake | GitHub-hosted `ubuntu-latest` | Low-cost checks before verifier spend | path filters, PR labels, ADR/spec lint, protocol checks |
 | Required aggregator | GitHub-hosted `ubuntu-latest` | Stable required context wrapper | final `gate-a`, `gate-b` aggregation |
-| Prepare verifier | `eureka-prepare` | Trusted build/cache preparation | goal builds, statement bindings, archive package validation |
-| Audit verifier | `eureka-audit` | Trusted axiom-audit verification | serial `axiom_audit` over changed scope |
-| Replay verifier | `eureka-replay` | Trusted kernel replay | incremental replay and forced full replay |
+| Prepare verifier | `namespace-profile-eureka-prepare` | Trusted build/cache preparation | goal builds, statement bindings, archive package validation |
+| Audit verifier | `namespace-profile-eureka-audit` | Trusted axiom-audit verification | serial `axiom_audit` over changed scope |
+| Replay verifier | `namespace-profile-eureka-replay` | Trusted kernel replay | incremental replay and forced full replay |
 | Scheduled backstop | namespace profile selected by verifier policy | Defense-in-depth verification | daily full replay with small replay chunk |
 | Generated artifacts | GitHub-hosted unless verifier evidence is required | Interruptible maintenance | leaderboard, targets board, visualization refresh |
 | Agent exploration | contributor/local or separate agent pool | Noisy advisory work | local proving, retries, candidate generation |
@@ -106,7 +106,7 @@ freely spend namespace verifier capacity.
 - A workflow that can admit content to `EurekaLibrary` must use the trusted
   verifier lane defined by ADR-049.
 - Gate A jobs should target their role-specific profiles: prepare/archive on
-  `eureka-prepare`, audit on `eureka-audit`, and replay on `eureka-replay`.
+  `namespace-profile-eureka-prepare`, audit on `namespace-profile-eureka-audit`, and replay on `namespace-profile-eureka-replay`.
 - Superseded runs should be cancelled by concurrency groups so stale commits do
   not occupy trusted verifier capacity.
 - Runner sizing is an operator-controlled capacity property; the repository
@@ -128,8 +128,8 @@ The transition rules are:
 
 - Do not rename required contexts. `gate-a` and `gate-b` remain the branch
   protection contexts during the transition.
-- Do not rename namespace profiles during the transition. `eureka-prepare`,
-  `eureka-audit`, and `eureka-replay` remain stable routing labels.
+- Do not rename namespace profiles during the transition. `namespace-profile-eureka-prepare`,
+  `namespace-profile-eureka-audit`, and `namespace-profile-eureka-replay` remain stable routing labels.
 - Do not cancel all existing PR runs as part of the cutover. Superseded runs may
   be cancelled by existing concurrency groups, but active PRs should either
   finish on their current workflow revision or be explicitly rebased/rerun.
