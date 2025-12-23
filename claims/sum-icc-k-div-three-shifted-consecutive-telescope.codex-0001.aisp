@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-icc-k-div-three-shifted-consecutive-telescope.codex-0001@2026-06-17
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-icc-k-div-three-shifted-consecutive-telescope; agent≜codex-0001}
+⟦Σ:Times⟧{ts≜2026-06-17T10:57:41Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
