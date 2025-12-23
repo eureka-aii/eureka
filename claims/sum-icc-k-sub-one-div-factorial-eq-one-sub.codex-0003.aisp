@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-icc-k-sub-one-div-factorial-eq-one-sub.codex-0003@2026-06-17
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-icc-k-sub-one-div-factorial-eq-one-sub; agent≜codex-0003}
+⟦Σ:Times⟧{ts≜2026-06-17T11:16:08Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
