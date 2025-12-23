@@ -1,7 +1,0 @@
-𝔸5.1.claim.sum-icc-k-sq-add-one-mul-factorial-eq-pronic-factorial.codex-0002@2026-06-17
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sum-icc-k-sq-add-one-mul-factorial-eq-pronic-factorial; agent≜codex-0002}
-⟦Σ:Times⟧{ts≜2026-06-17T11:14:23Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
