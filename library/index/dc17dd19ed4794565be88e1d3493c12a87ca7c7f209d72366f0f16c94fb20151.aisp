@@ -1,0 +1,7 @@
+𝔸5.1.lemma.dc17dd19ed47@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜dc17dd19ed4794565be88e1d3493c12a87ca7c7f209d72366f0f16c94fb20151; goal≜sum-icc-k-mul-two-k-sub-one-closed-form; name≜sum_icc_k_mul_two_k_sub_one_closed_form}
+⟦Σ:Source⟧{src≜goals/sum-icc-k-mul-two-k-sub-one-closed-form.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
