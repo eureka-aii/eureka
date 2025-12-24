@@ -1,0 +1,8 @@
+𝔸5.1.lemma.2e31bc828b82@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜2e31bc828b829c1e7f613fc7167ba31786898e9411a9ba28250a658ec24d6952; goal≜consecutive-fib-product-diff-nat-int; name≜consecutive_fib_product_diff_nat_int}
+⟦Σ:Source⟧{src≜goals/consecutive-fib-product-diff-nat-int.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
