@@ -1,0 +1,7 @@
+𝔸5.1.lemma.f560d5fd762d@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜f560d5fd762d6df87a0d33a1528ffc147f193ac2e82f1d37ffbdf69d92d01c8a; goal≜lucas-succ-add-lucas-pred-eq-five-mul-fib; name≜lucas_succ_add_lucas_pred_eq_five_mul_fib}
+⟦Σ:Source⟧{src≜goals/lucas-succ-add-lucas-pred-eq-five-mul-fib.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
