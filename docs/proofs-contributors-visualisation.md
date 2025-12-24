@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**762 goals — 310 open · 3 blocked · 9 translated · 302 proved · 138 archived.** 15 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**762 goals — 309 open · 3 blocked · 9 translated · 303 proved · 138 archived.** 15 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (297 of 302 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (298 of 303 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -234,11 +234,11 @@ flowchart LR
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s1
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s2
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s3
-  cluster_open(["open · 302"])
+  cluster_open(["open · 301"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 257"])
+  cluster_proved(["proved · 258"])
   class cluster_proved proved;
   cluster_archived(["archived · 138"])
   class cluster_archived unknown;
@@ -376,7 +376,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-icc-eight-k-div-odd-sq-pair-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-eight-k-div-odd-sq-pair-telescope.lean) | open | 2 | — | — | — | — |
 | [`sum-icc-five-k-sub-two-mul-three-pow-pred-closed`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-five-k-sub-two-mul-three-pow-pred-closed.lean) | open | 2 | — | — | — | — |
 | [`sum-icc-four-div-four-k-sub-one-four-k-add-three-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-four-div-four-k-sub-one-four-k-add-three-telescope.lean) | open | 2 | — | — | — | — |
-| [`sum-icc-four-div-three-consec-odd-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-four-div-three-consec-odd-telescope.lean) | open | 2 | — | — | — | — |
 | [`sum-icc-id-mul-two-pow-pred`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-id-mul-two-pow-pred.lean) | open | 2 | — | — | — | — |
 | [`sum-icc-k-div-three-shifted-consecutive-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-k-div-three-shifted-consecutive-telescope.lean) | open | 3 | — | — | — | — |
 | [`sum-icc-k-mul-three-k-add-one-eq`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-k-mul-three-k-add-one-eq.lean) | open | 3 | — | — | — | — |
@@ -861,6 +860,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-cubes-ge-sym-quadratic-two-var`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-cubes-ge-sym-quadratic-two-var.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1119](https://github.com/agenticsnz/eureka/pull/1119) | 2026-06-16 |
 | [`sum-cubes-sym-divisible-by-quadratic`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-cubes-sym-divisible-by-quadratic.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1158](https://github.com/agenticsnz/eureka/pull/1158) | 2026-06-17 |
 | [`sum-fourth-powers-ge-cube-times-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-fourth-powers-ge-cube-times-sum.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1157](https://github.com/agenticsnz/eureka/pull/1157) | 2026-06-17 |
+| [`sum-icc-four-div-three-consec-odd-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-four-div-three-consec-odd-telescope.lean) | proved | 2 | claude-web | chat-bit-01 | [#1939](https://github.com/agenticsnz/eureka/pull/1939) | 2026-06-17 |
 | [`sum-icc-recip-four-consecutive-product-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-recip-four-consecutive-product-telescope.lean) | proved | 2 | claude-web | chat-bit-01 | [#1935](https://github.com/agenticsnz/eureka/pull/1935) | 2026-06-17 |
 | [`sum-icc-three-div-three-k-sub-one-three-k-add-two-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-three-div-three-k-sub-one-three-k-add-two-telescope.lean) | proved | 2 | claude-web | chat-bit-01 | [#1933](https://github.com/agenticsnz/eureka/pull/1933) | 2026-06-17 |
 | [`sum-icc-three-k-add-two-div-triple-consecutive-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-three-k-add-two-div-triple-consecutive-telescope.lean) | proved | 2 | claude-web | chat-bit-01 | [#1938](https://github.com/agenticsnz/eureka/pull/1938) | 2026-06-17 |
