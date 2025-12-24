@@ -1,7 +1,0 @@
-𝔸5.1.claim.sum-icc-recip-km1-k-kp1-telescope.codex-0002@2026-06-17
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜sum-icc-recip-km1-k-kp1-telescope; agent≜codex-0002}
-⟦Σ:Times⟧{ts≜2026-06-17T11:18:11Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
