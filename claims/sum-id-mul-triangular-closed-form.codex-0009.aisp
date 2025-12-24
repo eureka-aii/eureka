@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-id-mul-triangular-closed-form.codex-0009@2026-06-17
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-id-mul-triangular-closed-form; agent≜codex-0009}
+⟦Σ:Times⟧{ts≜2026-06-17T11:28:33Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
