@@ -1,0 +1,8 @@
+𝔸5.1.lemma.bb7f2945a667@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜bb7f2945a6670d21016f1b5cda4c0d70ad7818fb9fd639a7b4028666c1c1fb4b; goal≜cyclotomic-three-divides-pow-six-sub-one; name≜cyclotomic_three_divides_pow_six_sub_one}
+⟦Σ:Source⟧{src≜goals/cyclotomic-three-divides-pow-six-sub-one.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
