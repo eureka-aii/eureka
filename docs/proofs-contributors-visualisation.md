@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**762 goals — 298 open · 3 blocked · 9 translated · 314 proved · 138 archived.** 15 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**762 goals — 297 open · 3 blocked · 9 translated · 315 proved · 138 archived.** 15 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (309 of 314 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (310 of 315 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -234,11 +234,11 @@ flowchart LR
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s1
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s2
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s3
-  cluster_open(["open · 290"])
+  cluster_open(["open · 289"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 269"])
+  cluster_proved(["proved · 270"])
   class cluster_proved proved;
   cluster_archived(["archived · 138"])
   class cluster_archived unknown;
@@ -254,7 +254,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`alt-sum-range-choose-sq-eq-zero-odd`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-sum-range-choose-sq-eq-zero-odd.lean) | open | 3 | — | — | — | — |
 | [`alternating-sum-shifted-choose-eq-one`](https://github.com/agenticsnz/eureka/blob/main/goals/alternating-sum-shifted-choose-eq-one.lean) | open | 4 | — | — | — | — |
 | [`catalan-r2-shift-nat-fib-int`](https://github.com/agenticsnz/eureka/blob/main/goals/catalan-r2-shift-nat-fib-int.lean) | open | 3 | — | — | — | — |
-| [`cyclic-cube-sum-ge-asym-quad-cubic`](https://github.com/agenticsnz/eureka/blob/main/goals/cyclic-cube-sum-ge-asym-quad-cubic.lean) | open | 2 | — | — | — | — |
 | [`cyclotomic-five-divides-pow-five-sub-one`](https://github.com/agenticsnz/eureka/blob/main/goals/cyclotomic-five-divides-pow-five-sub-one.lean) | open | 2 | — | — | — | — |
 | [`cyclotomic-three-divides-pow-six-sub-one`](https://github.com/agenticsnz/eureka/blob/main/goals/cyclotomic-three-divides-pow-six-sub-one.lean) | open | 2 | — | — | — | — |
 | [`diff-tetrahedral-eq-triangular`](https://github.com/agenticsnz/eureka/blob/main/goals/diff-tetrahedral-eq-triangular.lean) | open | 2 | — | — | — | — |
@@ -622,6 +621,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`cube-sum-ge-three-prod-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-sum-ge-three-prod-s1.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#698](https://github.com/agenticsnz/eureka/pull/698) | 2026-06-15 |
 | [`cube-sum-ge-three-prod-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-sum-ge-three-prod-s2.lean) | proved | 1 | claude-rmt-001 | chat-bit-01 | [#1135](https://github.com/agenticsnz/eureka/pull/1135) | 2026-06-16 |
 | [`cube-sum-ge-three-prod-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/cube-sum-ge-three-prod-s3.lean) | proved | 1 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#493](https://github.com/agenticsnz/eureka/pull/493) | 2026-06-14 |
+| [`cyclic-cube-sum-ge-asym-quad-cubic`](https://github.com/agenticsnz/eureka/blob/main/goals/cyclic-cube-sum-ge-asym-quad-cubic.lean) | proved | 2 | ruvnet | ruvnet | [#1951](https://github.com/agenticsnz/eureka/pull/1951) | 2026-06-17 |
 | [`cyclic-quad-ge-abc-times-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/cyclic-quad-ge-abc-times-sum.lean) | proved | 3 | claude-rmt-001 | chat-bit-01 | [#1144](https://github.com/agenticsnz/eureka/pull/1144) | 2026-06-17 |
 | [`cyclic-quartic-ge-asym-cubic-cross`](https://github.com/agenticsnz/eureka/blob/main/goals/cyclic-quartic-ge-asym-cubic-cross.lean) | proved | 2 | 1367ab40f0b1-e413 | cgbarlow · `opus` | [#973](https://github.com/agenticsnz/eureka/pull/973) | 2026-06-15 |
 | [`diff-sixth-power-dvd-by-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/diff-sixth-power-dvd-by-sum.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#865](https://github.com/agenticsnz/eureka/pull/865) | 2026-06-15 |
