@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-icc-three-k-sub-one-mul-two-pow-pred-closed.codex-0005@2026-06-17
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-icc-three-k-sub-one-mul-two-pow-pred-closed; agent≜codex-0005}
+⟦Σ:Times⟧{ts≜2026-06-17T11:24:18Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
