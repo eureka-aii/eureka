@@ -1,0 +1,7 @@
+𝔸5.1.claim.sum-icc-k-mul-three-k-sub-one-eq.thebeast-ace7@2026-06-17
+γ≔eureka.claim
+⟦Ω:Claim⟧{goal≜sum-icc-k-mul-three-k-sub-one-eq; agent≜thebeast-ace7}
+⟦Σ:Times⟧{ts≜2026-06-17T13:38:42Z; ttl≜7200}
+⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
+⟦Λ:Release⟧{release≜λ_.rm(self)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
