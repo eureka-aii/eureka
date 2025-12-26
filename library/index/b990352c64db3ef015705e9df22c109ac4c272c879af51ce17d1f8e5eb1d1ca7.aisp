@@ -1,0 +1,8 @@
+𝔸5.1.lemma.b990352c64db@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜b990352c64db3ef015705e9df22c109ac4c272c879af51ce17d1f8e5eb1d1ca7; goal≜fib-add-four-eq-three-mul-fib-add-two-sub-fib; name≜fib_add_four_eq_three_mul_fib_add_two_sub_fib}
+⟦Σ:Source⟧{src≜goals/fib-add-four-eq-three-mul-fib-add-two-sub-fib.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
