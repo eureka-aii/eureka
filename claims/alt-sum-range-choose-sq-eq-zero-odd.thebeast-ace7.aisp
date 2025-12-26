@@ -1,7 +1,0 @@
-𝔸5.1.claim.alt-sum-range-choose-sq-eq-zero-odd.thebeast-ace7@2026-06-17
-γ≔eureka.claim
-⟦Ω:Claim⟧{goal≜alt-sum-range-choose-sq-eq-zero-odd; agent≜thebeast-ace7}
-⟦Σ:Times⟧{ts≜2026-06-17T15:48:34Z; ttl≜7200}
-⟦Γ:Expiry⟧{now>ts+ttl⇒expired}
-⟦Λ:Release⟧{release≜λ_.rm(self)}
-⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
