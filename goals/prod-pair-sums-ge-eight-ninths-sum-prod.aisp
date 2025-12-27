@@ -1,0 +1,20 @@
+𝔸5.1.goal.prod-pair-sums-ge-eight-ninths-sum-prod@2026-06-17
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜prod-pair-sums-ge-eight-ninths-sum-prod
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/prod-pair-sums-ge-eight-ninths-sum-prod.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/prod-pair-sums-ge-eight-ninths-sum-prod.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

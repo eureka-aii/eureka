@@ -1,0 +1,20 @@
+𝔸5.1.goal.ravi-product-le-abc@2026-06-17
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜ravi-product-le-abc
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/ravi-product-le-abc.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/ravi-product-le-abc.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

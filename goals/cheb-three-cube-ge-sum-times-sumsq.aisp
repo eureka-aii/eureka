@@ -1,0 +1,20 @@
+𝔸5.1.goal.cheb-three-cube-ge-sum-times-sumsq@2026-06-17
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜cheb-three-cube-ge-sum-times-sumsq
+  phase≜prove
+  status≜open
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/cheb-three-cube-ge-sum-times-sumsq.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/cheb-three-cube-ge-sum-times-sumsq.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
