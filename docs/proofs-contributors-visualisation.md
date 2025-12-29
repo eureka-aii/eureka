@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**774 goals — 220 open · 3 blocked · 9 translated · 404 proved · 138 archived.** 15 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**774 goals — 218 open · 3 blocked · 9 translated · 406 proved · 138 archived.** 15 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (399 of 404 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (401 of 406 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -234,11 +234,11 @@ flowchart LR
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s1
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s2
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s3
-  cluster_open(["open · 212"])
+  cluster_open(["open · 210"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 359"])
+  cluster_proved(["proved · 361"])
   class cluster_proved proved;
   cluster_archived(["archived · 138"])
   class cluster_archived unknown;
@@ -328,7 +328,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-octagonal-running-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-octagonal-running-closed-form.lean) | open | 3 | — | — | — | — |
 | [`sum-octahedral-centered-squares`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-octahedral-centered-squares.lean) | open | 2 | — | — | — | — |
 | [`sum-odd-gnomon-squares-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-odd-gnomon-squares-closed-form.lean) | open | 3 | — | — | — | — |
-| [`sum-odd-squares-eq`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-odd-squares-eq.lean) | open | 3 | — | — | — | — |
 | [`sum-odd-squares-faulhaber`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-odd-squares-faulhaber.lean) | open | 2 | — | — | — | — |
 | [`sum-one-div-four-k-plus-one-mul-four-k-plus-five`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-one-div-four-k-plus-one-mul-four-k-plus-five.lean) | open | 3 | — | — | — | — |
 | [`sum-one-div-succ-mul-add-four-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-one-div-succ-mul-add-four-telescope.lean) | open | 4 | — | — | — | — |
@@ -417,7 +416,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-range-succ-mul-factorial-eq`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-succ-mul-factorial-eq.lean) | open | 2 | — | — | — | — |
 | [`sum-range-succ-mul-factorial-succ`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-succ-mul-factorial-succ.lean) | open | 2 | — | — | — | — |
 | [`sum-range-succ-sq-mul-two-pow-closed`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-succ-sq-mul-two-pow-closed.lean) | open | 3 | — | — | — | — |
-| [`sum-range-three-k-add-two-mul-two-pow-closed`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-three-k-add-two-mul-two-pow-closed.lean) | open | 2 | — | — | — | — |
 | [`sum-range-three-mul-add-one`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-three-mul-add-one.lean) | open | 2 | — | — | — | — |
 | [`sum-range-triangular-eq-tetrahedral`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-triangular-eq-tetrahedral.lean) | open | 3 | — | — | — | — |
 | [`sum-range-two-k-add-one-div-two-pow-closed`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-two-k-add-one-div-two-pow-closed.lean) | open | 3 | — | — | — | — |
@@ -861,6 +859,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-oblong-eq`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-oblong-eq.lean) | proved | 2 | mac-158f | ohdearquant · `template-sum-induction` | [#2034](https://github.com/agenticsnz/eureka/pull/2034) | 2026-06-17 |
 | [`sum-octagonal-numbers-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-octagonal-numbers-closed-form.lean) | proved | 2 | mac-158f | ohdearquant · `template-sum-induction` | [#2037](https://github.com/agenticsnz/eureka/pull/2037) | 2026-06-17 |
 | [`sum-octahedral-numbers-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-octahedral-numbers-closed-form.lean) | proved | 2 | mac-158f | ohdearquant · `template-sum-induction` | [#2039](https://github.com/agenticsnz/eureka/pull/2039) | 2026-06-17 |
+| [`sum-odd-squares-eq`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-odd-squares-eq.lean) | proved | 3 | mac-158f | ohdearquant · `template-sum-induction` | [#2040](https://github.com/agenticsnz/eureka/pull/2040) | 2026-06-17 |
 | [`sum-pentagonal-pyramidal-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-pentagonal-pyramidal-closed-form.lean) | proved | 3 | mac-158f | ohdearquant · `template-sum-induction` | [#2043](https://github.com/agenticsnz/eureka/pull/2043) | 2026-06-17 |
 | [`sum-pentatope-triple-product`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-pentatope-triple-product.lean) | proved | 2 | mac-158f | ohdearquant · `template-sum-induction` | [#2045](https://github.com/agenticsnz/eureka/pull/2045) | 2026-06-17 |
 | [`sum-quadruple-product-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-quadruple-product-closed-form.lean) | proved | 2 | mac-158f | ohdearquant · `template-sum-induction` | [#2046](https://github.com/agenticsnz/eureka/pull/2046) | 2026-06-17 |
@@ -876,6 +875,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-range-recip-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-recip-two-pow.lean) | proved | 2 | mac-158f | ohdearquant · `template-sum-induction` | [#2069](https://github.com/agenticsnz/eureka/pull/2069) | 2026-06-17 |
 | [`sum-range-sq-add-one-mul-two-pow-closed`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-sq-add-one-mul-two-pow-closed.lean) | proved | 3 | mac-158f | ohdearquant · `template-sum-closedform` | [#2070](https://github.com/agenticsnz/eureka/pull/2070) | 2026-06-17 |
 | [`sum-range-succ-mul-two-pow-eq-closed`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-succ-mul-two-pow-eq-closed.lean) | proved | 2 | mac-158f | ohdearquant · `template-sum-induction` | [#2074](https://github.com/agenticsnz/eureka/pull/2074) | 2026-06-17 |
+| [`sum-range-three-k-add-two-mul-two-pow-closed`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-three-k-add-two-mul-two-pow-closed.lean) | proved | 2 | mac-158f | ohdearquant · `template-sum-closedform` | [#2076](https://github.com/agenticsnz/eureka/pull/2076) | 2026-06-17 |
 | [`sum-sixth-power-two-var-ge-mixed-fourth-second`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sixth-power-two-var-ge-mixed-fourth-second.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1121](https://github.com/agenticsnz/eureka/pull/1121) | 2026-06-16 |
 | [`sum-sq-ge-third-sq-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-ge-third-sq-sum.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1116](https://github.com/agenticsnz/eureka/pull/1116) | 2026-06-16 |
 | [`sum-sq-norm-sq-le-twice-sum-fourth`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-sq-norm-sq-le-twice-sum-fourth.lean) | proved | 2 | claude-rmt-001 | chat-bit-01 | [#1129](https://github.com/agenticsnz/eureka/pull/1129) | 2026-06-16 |
