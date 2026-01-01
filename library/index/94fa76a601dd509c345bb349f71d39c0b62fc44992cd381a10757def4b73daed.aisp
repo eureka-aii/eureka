@@ -1,0 +1,7 @@
+𝔸5.1.lemma.94fa76a601dd@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜94fa76a601dd509c345bb349f71d39c0b62fc44992cd381a10757def4b73daed; goal≜cheb-three-cube-ge-sum-times-sumsq; name≜cheb_three_cube_ge_sum_times_sumsq}
+⟦Σ:Source⟧{src≜goals/cheb-three-cube-ge-sum-times-sumsq.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
