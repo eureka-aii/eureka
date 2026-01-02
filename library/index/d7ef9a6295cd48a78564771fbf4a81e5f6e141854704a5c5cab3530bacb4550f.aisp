@@ -1,0 +1,7 @@
+𝔸5.1.lemma.d7ef9a6295cd@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜d7ef9a6295cd48a78564771fbf4a81e5f6e141854704a5c5cab3530bacb4550f; goal≜sumsq-times-recip-sq-ge-nine; name≜sumsq_times_recip_sq_ge_nine}
+⟦Σ:Source⟧{src≜goals/sumsq-times-recip-sq-ge-nine.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
