@@ -1,0 +1,7 @@
+𝔸5.1.lemma.de56eb0dac77@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜de56eb0dac771d8607508c5e7bc7f14dd22ac2e62ec3d6296375dcc4b7a1bd28; goal≜sum-cubes-sq-le-three-sum-sixth; name≜sum_cubes_sq_le_three_sum_sixth}
+⟦Σ:Source⟧{src≜goals/sum-cubes-sq-le-three-sum-sixth.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
