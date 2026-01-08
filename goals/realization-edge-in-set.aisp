@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜realization-edge-in-set
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜4
 }
 ⟦Σ:Source⟧{
-  src≜backlog/realization-edge-in-set.md
+  src≜packages/eureka-archive-0005/backlog/realization-edge-in-set.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/realization-edge-in-set.lean
+  lean≜packages/eureka-archive-0005/goals/realization-edge-in-set.lean
   sha≜3d821fc9d5d6ab0229aa56c032238cd11ec79137e0dfb9042bb7daa01255d835
   aff≜-20
 }

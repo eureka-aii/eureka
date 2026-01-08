@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜four-var-qm-am-s2
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜decompositions/four-var-qm-am.oma-2-c50d.aisp
+  src≜packages/eureka-archive-0007/decompositions/four-var-qm-am.oma-2-c50d.aisp
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/four-var-qm-am-s2.lean
+  lean≜packages/eureka-archive-0007/goals/four-var-qm-am-s2.lean
   sha≜d7d5c8dbf70df28f6c84ea6530b3e6ea5daa9f873b8e2d73237a9396d0ae3471
   aff≜-20
   depth≜1

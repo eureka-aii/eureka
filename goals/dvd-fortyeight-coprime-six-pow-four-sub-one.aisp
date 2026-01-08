@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜dvd-fortyeight-coprime-six-pow-four-sub-one
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜4
 }
 ⟦Σ:Source⟧{
-  src≜backlog/dvd-fortyeight-coprime-six-pow-four-sub-one.md
+  src≜packages/eureka-archive-0006/backlog/dvd-fortyeight-coprime-six-pow-four-sub-one.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/dvd-fortyeight-coprime-six-pow-four-sub-one.lean
+  lean≜packages/eureka-archive-0006/goals/dvd-fortyeight-coprime-six-pow-four-sub-one.lean
   sha≜abf0e1277118aaf1bfcf298011dcb86ffde90e30929843989862924e095777dd
   aff≜-20
 }

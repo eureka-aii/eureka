@@ -1,0 +1,20 @@
+𝔸5.1.goal.coprime-nsq2-nsq3@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜coprime-nsq2-nsq3
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/coprime-nsq2-nsq3.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/coprime-nsq2-nsq3.lean
+  sha≜124e8926177ca034cc9aa0766a8e94092d4c7dbf2b437235358ce9af250dfe0a
+  aff≜-19
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

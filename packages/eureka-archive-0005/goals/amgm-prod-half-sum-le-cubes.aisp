@@ -1,0 +1,20 @@
+𝔸5.1.goal.amgm-prod-half-sum-le-cubes@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜amgm-prod-half-sum-le-cubes
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/amgm-prod-half-sum-le-cubes.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/amgm-prod-half-sum-le-cubes.lean
+  sha≜dbcc3a5f86007d3c16a399bcfec5546d5a8640f6d47bf856ff90ae473de255e0
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

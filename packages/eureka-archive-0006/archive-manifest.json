@@ -1,0 +1,179 @@
+{
+  "block_id": "eureka-archive-0006",
+  "target_size": 40,
+  "proof_count": 40,
+  "status": "frozen",
+  "source_commit": "cf5cf4f1aa471acc06153595211bf8118cc5a960",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0006.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "bezout-eleven-thirteen-eq-one",
+      "module": "Eureka.BezoutElevenThirteenEqOne"
+    },
+    {
+      "goal": "bezout-five-seven-eq-one",
+      "module": "Eureka.BezoutFiveSevenEqOne"
+    },
+    {
+      "goal": "candido-sum-quartics-twice-square",
+      "module": "Eureka.CandidoSumQuarticsTwiceSquare"
+    },
+    {
+      "goal": "cassini-nat-fib-int",
+      "module": "Eureka.CassiniNatFibInt"
+    },
+    {
+      "goal": "catalan-r2-int-fib",
+      "module": "Eureka.CatalanR2IntFib"
+    },
+    {
+      "goal": "catalan-r3-shift-nat-fib-int",
+      "module": "Eureka.CatalanR3ShiftNatFibInt"
+    },
+    {
+      "goal": "cauchy-schwarz-three-var-product",
+      "module": "Eureka.CauchySchwarzThreeVarProduct"
+    },
+    {
+      "goal": "cauchy-schwarz-two-term",
+      "module": "Eureka.CauchySchwarzTwoTerm"
+    },
+    {
+      "goal": "consecutive-fib-product-diff-nat-int",
+      "module": "Eureka.ConsecutiveFibProductDiffNatInt"
+    },
+    {
+      "goal": "constrained-sum-sq-ge-one-third",
+      "module": "Eureka.ConstrainedSumSqGeOneThird"
+    },
+    {
+      "goal": "coprime-2n1-2n3",
+      "module": "Eureka.Coprime2n12n3"
+    },
+    {
+      "goal": "coprime-3n1-4n1",
+      "module": "Eureka.Coprime3n14n1"
+    },
+    {
+      "goal": "coprime-consec-tri",
+      "module": "Eureka.CoprimeConsecTri"
+    },
+    {
+      "goal": "coprime-fib-sq-fib-succ",
+      "module": "Eureka.CoprimeFibSqFibSucc"
+    },
+    {
+      "goal": "coprime-n-cube-add-one",
+      "module": "Eureka.CoprimeNCubeAddOne"
+    },
+    {
+      "goal": "coprime-n1-nsq1",
+      "module": "Eureka.CoprimeN1Nsq1"
+    },
+    {
+      "goal": "coprime-n2p1-n2p2",
+      "module": "Eureka.CoprimeN2p1N2p2"
+    },
+    {
+      "goal": "coprime-ncube1-ncube2",
+      "module": "Eureka.CoprimeNcube1Ncube2"
+    },
+    {
+      "goal": "coprime-nsq2-nsq3",
+      "module": "Eureka.CoprimeNsq2Nsq3"
+    },
+    {
+      "goal": "coprime-twopow-sub-one-two",
+      "module": "Eureka.CoprimeTwopowSubOneTwo"
+    },
+    {
+      "goal": "cube-mod-eighteen-mem",
+      "module": "Eureka.CubeModEighteenMem"
+    },
+    {
+      "goal": "cube-mod-fourteen-mem",
+      "module": "Eureka.CubeModFourteenMem"
+    },
+    {
+      "goal": "cube-mod-nineteen-mem",
+      "module": "Eureka.CubeModNineteenMem"
+    },
+    {
+      "goal": "cube-mod-twentysix-mem",
+      "module": "Eureka.CubeModTwentysixMem"
+    },
+    {
+      "goal": "cube-of-sum-minus-cubes-div-by-sum",
+      "module": "Eureka.CubeOfSumMinusCubesDivBySum"
+    },
+    {
+      "goal": "cyclic-cube-sum-ge-asym-quad-cubic",
+      "module": "Eureka.CyclicCubeSumGeAsymQuadCubic"
+    },
+    {
+      "goal": "cyclic-quad-ge-abc-times-sum",
+      "module": "Eureka.CyclicQuadGeAbcTimesSum"
+    },
+    {
+      "goal": "cyclotomic-five-divides-pow-five-sub-one",
+      "module": "Eureka.CyclotomicFiveDividesPowFiveSubOne"
+    },
+    {
+      "goal": "cyclotomic-three-divides-pow-six-sub-one",
+      "module": "Eureka.CyclotomicThreeDividesPowSixSubOne"
+    },
+    {
+      "goal": "diff-tetrahedral-eq-triangular",
+      "module": "Eureka.DiffTetrahedralEqTriangular"
+    },
+    {
+      "goal": "diff-twelfth-power-dvd-by-diff-cube",
+      "module": "Eureka.DiffTwelfthPowerDvdByDiffCube"
+    },
+    {
+      "goal": "diff-two-cubes-zmod-seven-ne-three-four",
+      "module": "Eureka.DiffTwoCubesZmodSevenNeThreeFour"
+    },
+    {
+      "goal": "diff-two-squares-zmod-four-ne-two",
+      "module": "Eureka.DiffTwoSquaresZmodFourNeTwo"
+    },
+    {
+      "goal": "dvd-120-pow-seven-sub-pow-three",
+      "module": "Eureka.Dvd120PowSevenSubPowThree"
+    },
+    {
+      "goal": "dvd-fortyeight-coprime-six-pow-four-sub-one",
+      "module": "Eureka.DvdFortyeightCoprimeSixPowFourSubOne"
+    },
+    {
+      "goal": "dvd-sixteen-odd-pow-four-sub-one",
+      "module": "Eureka.DvdSixteenOddPowFourSubOne"
+    },
+    {
+      "goal": "eighth-power-mod-fifteen-mem",
+      "module": "Eureka.EighthPowerModFifteenMem"
+    },
+    {
+      "goal": "eighth-power-mod-seventeen-mem",
+      "module": "Eureka.EighthPowerModSeventeenMem"
+    },
+    {
+      "goal": "eighth-power-mod-sixteen-mem",
+      "module": "Eureka.EighthPowerModSixteenMem"
+    },
+    {
+      "goal": "eighth-power-mod-thirtytwo-mem",
+      "module": "Eureka.EighthPowerModThirtytwoMem"
+    }
+  ]
+}

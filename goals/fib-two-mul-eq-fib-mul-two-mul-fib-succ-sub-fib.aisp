@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜fib-two-mul-eq-fib-mul-two-mul-fib-succ-sub-fib
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/fib-two-mul-eq-fib-mul-two-mul-fib-succ-sub-fib.md
+  src≜packages/eureka-archive-0007/backlog/fib-two-mul-eq-fib-mul-two-mul-fib-succ-sub-fib.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/fib-two-mul-eq-fib-mul-two-mul-fib-succ-sub-fib.lean
+  lean≜packages/eureka-archive-0007/goals/fib-two-mul-eq-fib-mul-two-mul-fib-succ-sub-fib.lean
   sha≜38b5a7dadd7eb3d89536e1f5ba39290c22d1cb7c5af1c2eba4ccf14889358910
   aff≜-20
 }

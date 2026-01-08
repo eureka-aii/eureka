@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜coprime-consec-tri
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/coprime-consec-tri.md
+  src≜packages/eureka-archive-0006/backlog/coprime-consec-tri.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/coprime-consec-tri.lean
+  lean≜packages/eureka-archive-0006/goals/coprime-consec-tri.lean
   sha≜35fe9a2a77311ba09fe59875caa3acf310296c2922538eafce578f6706866ee2
   aff≜-20
 }

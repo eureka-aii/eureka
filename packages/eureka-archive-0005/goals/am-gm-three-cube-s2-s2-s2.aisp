@@ -1,0 +1,21 @@
+𝔸5.1.goal.am-gm-three-cube-s2-s2-s2@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜am-gm-three-cube-s2-s2-s2
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜decompositions/am-gm-three-cube-s2-s2.oma-2-c50d.aisp
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/am-gm-three-cube-s2-s2-s2.lean
+  sha≜a52058e9a45f4315bde29840ae4f223aae77bf9a4c5f98e84e847cf2b3e16fa6
+  aff≜1
+  depth≜3
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

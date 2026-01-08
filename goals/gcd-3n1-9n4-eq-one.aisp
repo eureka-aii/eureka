@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gcd-3n1-9n4-eq-one
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gcd-3n1-9n4-eq-one.md
+  src≜packages/eureka-archive-0007/backlog/gcd-3n1-9n4-eq-one.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gcd-3n1-9n4-eq-one.lean
+  lean≜packages/eureka-archive-0007/goals/gcd-3n1-9n4-eq-one.lean
   sha≜b3f9c1c615e306e4a720ad320dca3559849adbf6be60856a74df63a55bfc021e
   aff≜-20
 }

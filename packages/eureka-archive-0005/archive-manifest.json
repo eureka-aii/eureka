@@ -1,0 +1,179 @@
+{
+  "block_id": "eureka-archive-0005",
+  "target_size": 40,
+  "proof_count": 40,
+  "status": "frozen",
+  "source_commit": "cf5cf4f1aa471acc06153595211bf8118cc5a960",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0005.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "abstract-regular-polyhedron-realizable-iff",
+      "module": "Eureka.AbstractRegularPolyhedronRealizableIff"
+    },
+    {
+      "goal": "am-gm-three-cube-s2",
+      "module": "Eureka.AmGmThreeCubeS2"
+    },
+    {
+      "goal": "am-gm-three-cube",
+      "module": "Eureka.AmGmThreeCube"
+    },
+    {
+      "goal": "am-gm-three-cube-s2-s2",
+      "module": "Eureka.AmGmThreeCubeS2S2"
+    },
+    {
+      "goal": "am-gm-three-cube-s2-s2-s2",
+      "module": "Eureka.AmGmThreeCubeS2S2S2"
+    },
+    {
+      "goal": "am-gm-three-cube-s2-s2-s1",
+      "module": "Eureka.AmGmThreeCubeS2S2S1"
+    },
+    {
+      "goal": "am-gm-three-cube-s1",
+      "module": "Eureka.AmGmThreeCubeS1"
+    },
+    {
+      "goal": "am-gm-three-cube-s2-s1",
+      "module": "Eureka.AmGmThreeCubeS2S1"
+    },
+    {
+      "goal": "am-hm-two-var-s3",
+      "module": "Eureka.AmHmTwoVarS3"
+    },
+    {
+      "goal": "am-hm-two-var-s2",
+      "module": "Eureka.AmHmTwoVarS2"
+    },
+    {
+      "goal": "am-hm-two-var",
+      "module": "Eureka.AmHmTwoVar"
+    },
+    {
+      "goal": "am-hm-two-var-s1",
+      "module": "Eureka.AmHmTwoVarS1"
+    },
+    {
+      "goal": "coprime-succ-sq-add",
+      "module": "Eureka.CoprimeSuccSqAdd"
+    },
+    {
+      "goal": "cube-sum-ge-three-prod-s3",
+      "module": "Eureka.CubeSumGeThreeProdS3"
+    },
+    {
+      "goal": "cube-sum-ge-three-prod",
+      "module": "Eureka.CubeSumGeThreeProd"
+    },
+    {
+      "goal": "cube-sum-ge-three-prod-s1",
+      "module": "Eureka.CubeSumGeThreeProdS1"
+    },
+    {
+      "goal": "cube-sum-ge-three-prod-s2",
+      "module": "Eureka.CubeSumGeThreeProdS2"
+    },
+    {
+      "goal": "gcd-consec-odd-eq-one",
+      "module": "Eureka.GcdConsecOddEqOne"
+    },
+    {
+      "goal": "lcm-self-succ",
+      "module": "Eureka.LcmSelfSucc"
+    },
+    {
+      "goal": "no-int-sq-eq-eight-mul-add-three",
+      "module": "Eureka.NoIntSqEqEightMulAddThree"
+    },
+    {
+      "goal": "no-nat-sq-eq-two-mul-sq-s4",
+      "module": "Eureka.NoNatSqEqTwoMulSqS4"
+    },
+    {
+      "goal": "no-nat-sq-eq-two-mul-sq-s2",
+      "module": "Eureka.NoNatSqEqTwoMulSqS2"
+    },
+    {
+      "goal": "no-nat-sq-eq-two-mul-sq-s3",
+      "module": "Eureka.NoNatSqEqTwoMulSqS3"
+    },
+    {
+      "goal": "no-nat-sq-eq-two-mul-sq-s1",
+      "module": "Eureka.NoNatSqEqTwoMulSqS1"
+    },
+    {
+      "goal": "no-nat-sq-eq-two-mul-sq",
+      "module": "Eureka.NoNatSqEqTwoMulSq"
+    },
+    {
+      "goal": "pow-four-add-pow-four-ge-cube-mul",
+      "module": "Eureka.PowFourAddPowFourGeCubeMul"
+    },
+    {
+      "goal": "realization-edge-in-set",
+      "module": "Eureka.RealizationEdgeInSet"
+    },
+    {
+      "goal": "six-dvd-pow-three-sub-self",
+      "module": "Eureka.SixDvdPowThreeSubSelf"
+    },
+    {
+      "goal": "six-dvd-three-consecutive-int",
+      "module": "Eureka.SixDvdThreeConsecutiveInt"
+    },
+    {
+      "goal": "sixth-power-mod-seven",
+      "module": "Eureka.SixthPowerModSeven"
+    },
+    {
+      "goal": "sophie-germain-factor-dvd",
+      "module": "Eureka.SophieGermainFactorDvd"
+    },
+    {
+      "goal": "sq-mod-seven",
+      "module": "Eureka.SqModSeven"
+    },
+    {
+      "goal": "square-of-sum-ge-three-pairwise",
+      "module": "Eureka.SquareOfSumGeThreePairwise"
+    },
+    {
+      "goal": "sum-cubes-ge-sym-quadratic-two-var",
+      "module": "Eureka.SumCubesGeSymQuadraticTwoVar"
+    },
+    {
+      "goal": "sum-sq-prod-ge-mul-sum",
+      "module": "Eureka.SumSqProdGeMulSum"
+    },
+    {
+      "goal": "weighted-am-gm-cubed",
+      "module": "Eureka.WeightedAmGmCubed"
+    },
+    {
+      "goal": "abc-nine-le-sum-times-pairsum",
+      "module": "Eureka.AbcNineLeSumTimesPairsum"
+    },
+    {
+      "goal": "alt-sum-range-two-k-add-one-eq-signed-n",
+      "module": "Eureka.AltSumRangeTwoKAddOneEqSignedN"
+    },
+    {
+      "goal": "alternating-sum-k-mul-choose-eq-zero",
+      "module": "Eureka.AlternatingSumKMulChooseEqZero"
+    },
+    {
+      "goal": "amgm-prod-half-sum-le-cubes",
+      "module": "Eureka.AmgmProdHalfSumLeCubes"
+    }
+  ]
+}

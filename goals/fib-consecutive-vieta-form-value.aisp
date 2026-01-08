@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜fib-consecutive-vieta-form-value
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/fib-consecutive-vieta-form-value.md
+  src≜packages/eureka-archive-0007/backlog/fib-consecutive-vieta-form-value.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/fib-consecutive-vieta-form-value.lean
+  lean≜packages/eureka-archive-0007/goals/fib-consecutive-vieta-form-value.lean
   sha≜45782a3b614d4745d66a0ee3f525246d023dae6795ba5d8f1c981c70d6a5b87d
   aff≜-20
 }

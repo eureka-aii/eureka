@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜cube-sum-ge-three-prod-s2
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜decompositions/cube-sum-ge-three-prod.oma-2-c50d.aisp
+  src≜packages/eureka-archive-0005/decompositions/cube-sum-ge-three-prod.oma-2-c50d.aisp
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/cube-sum-ge-three-prod-s2.lean
+  lean≜packages/eureka-archive-0005/goals/cube-sum-ge-three-prod-s2.lean
   sha≜39644f1df2a0594bee4a418f0ddbafcd3446048f370a7838c5572c570035cb75
   aff≜-20
   depth≜1

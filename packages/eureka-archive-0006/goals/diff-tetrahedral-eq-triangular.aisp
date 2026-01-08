@@ -1,0 +1,20 @@
+𝔸5.1.goal.diff-tetrahedral-eq-triangular@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜diff-tetrahedral-eq-triangular
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/diff-tetrahedral-eq-triangular.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/diff-tetrahedral-eq-triangular.lean
+  sha≜9969ef2f91122f7b41b5b9a86462656d1418ec140b4d19ee27251677f3425175
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜no-int-sq-eq-eight-mul-add-three
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/no-int-sq-eq-eight-mul-add-three.md
+  src≜packages/eureka-archive-0005/backlog/no-int-sq-eq-eight-mul-add-three.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/no-int-sq-eq-eight-mul-add-three.lean
+  lean≜packages/eureka-archive-0005/goals/no-int-sq-eq-eight-mul-add-three.lean
   sha≜db78f492da91dae62422c70003bb0776b2f23a247c8ff27f6d85dd1ee224d8b9
   aff≜-19
 }

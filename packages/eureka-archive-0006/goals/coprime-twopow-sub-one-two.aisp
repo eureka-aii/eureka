@@ -1,0 +1,20 @@
+𝔸5.1.goal.coprime-twopow-sub-one-two@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜coprime-twopow-sub-one-two
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/coprime-twopow-sub-one-two.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/coprime-twopow-sub-one-two.lean
+  sha≜ae637ab5824e9d44080e745f368d2703dfee862c7175d301711ad3d60a023918
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

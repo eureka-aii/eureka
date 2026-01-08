@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜am-gm-three-cube-s2
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜decompositions/am-gm-three-cube.oma-2-c50d.aisp
+  src≜packages/eureka-archive-0005/decompositions/am-gm-three-cube.oma-2-c50d.aisp
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/am-gm-three-cube-s2.lean
+  lean≜packages/eureka-archive-0005/goals/am-gm-three-cube-s2.lean
   sha≜c957f8003e38bdffac03df79f8c1fbc52f581987a097752ae5479149a327a534
   aff≜-4
   depth≜1

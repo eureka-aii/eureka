@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜cyclic-cube-sum-ge-asym-quad-cubic
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/cyclic-cube-sum-ge-asym-quad-cubic.md
+  src≜packages/eureka-archive-0006/backlog/cyclic-cube-sum-ge-asym-quad-cubic.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/cyclic-cube-sum-ge-asym-quad-cubic.lean
+  lean≜packages/eureka-archive-0006/goals/cyclic-cube-sum-ge-asym-quad-cubic.lean
   sha≜a19fe2694b153eeb69f796d508dc758d8364c9857816288b836c42084d3af493
   aff≜-20
 }

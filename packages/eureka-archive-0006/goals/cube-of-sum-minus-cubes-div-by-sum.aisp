@@ -1,0 +1,20 @@
+𝔸5.1.goal.cube-of-sum-minus-cubes-div-by-sum@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜cube-of-sum-minus-cubes-div-by-sum
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/cube-of-sum-minus-cubes-div-by-sum.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/cube-of-sum-minus-cubes-div-by-sum.lean
+  sha≜cf99f64af9f4a0531b05648ff5435c558a945d33808ccfb172196f634bf17a56
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

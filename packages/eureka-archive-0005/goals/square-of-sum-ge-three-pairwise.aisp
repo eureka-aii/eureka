@@ -1,0 +1,20 @@
+𝔸5.1.goal.square-of-sum-ge-three-pairwise@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜square-of-sum-ge-three-pairwise
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/square-of-sum-ge-three-pairwise.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/square-of-sum-ge-three-pairwise.lean
+  sha≜30486b0b7a7f6a5c7cc4958e68a0d4d34d69cf64877e39cd28df246226bff4ad
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

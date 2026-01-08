@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜coprime-n1-nsq1
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/coprime-n1-nsq1.md
+  src≜packages/eureka-archive-0006/backlog/coprime-n1-nsq1.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/coprime-n1-nsq1.lean
+  lean≜packages/eureka-archive-0006/goals/coprime-n1-nsq1.lean
   sha≜3720aae88547894092649b10c83e70974136e2ecf31aebe9cb2124542313b42d
   aff≜-19
 }

@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜coprime-fib-sq-fib-succ
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/coprime-fib-sq-fib-succ.md
+  src≜packages/eureka-archive-0006/backlog/coprime-fib-sq-fib-succ.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/coprime-fib-sq-fib-succ.lean
+  lean≜packages/eureka-archive-0006/goals/coprime-fib-sq-fib-succ.lean
   sha≜046934e220bcfcf76b75cb1f71ac11ada35292f048e9214ce6182207be6a598e
   aff≜-20
 }

@@ -1,0 +1,20 @@
+𝔸5.1.goal.gcd-2pow-3pow-eq-one@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gcd-2pow-3pow-eq-one
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/gcd-2pow-3pow-eq-one.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gcd-2pow-3pow-eq-one.lean
+  sha≜1392e70e35456541931a1b321fd5252226f7d573fbda03e189fe8d4806424089
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

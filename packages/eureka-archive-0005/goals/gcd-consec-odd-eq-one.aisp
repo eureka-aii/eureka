@@ -1,0 +1,20 @@
+𝔸5.1.goal.gcd-consec-odd-eq-one@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gcd-consec-odd-eq-one
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/gcd-consec-odd-eq-one.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gcd-consec-odd-eq-one.lean
+  sha≜9e735c9a3af7905d299e8ed2e5411de80c33130ad7d30b378f33a9b5f237d9fc
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

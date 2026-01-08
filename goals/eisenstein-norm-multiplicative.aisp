@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜eisenstein-norm-multiplicative
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/eisenstein-norm-multiplicative.md
+  src≜packages/eureka-archive-0007/backlog/eisenstein-norm-multiplicative.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/eisenstein-norm-multiplicative.lean
+  lean≜packages/eureka-archive-0007/goals/eisenstein-norm-multiplicative.lean
   sha≜f53816796dd72c5a3b7dbe2179a9555b6c7dd78a4658ce7bf4dc9532341904b3
   aff≜-20
 }

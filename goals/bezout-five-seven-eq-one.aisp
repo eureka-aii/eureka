@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜bezout-five-seven-eq-one
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/bezout-five-seven-eq-one.md
+  src≜packages/eureka-archive-0006/backlog/bezout-five-seven-eq-one.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/bezout-five-seven-eq-one.lean
+  lean≜packages/eureka-archive-0006/goals/bezout-five-seven-eq-one.lean
   sha≜f9ba13f815dd066a6117269945869375d550f70050bd09decf1e287dfd1f6b2d
   aff≜-20
 }

@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-120-pow-seven-sub-pow-three@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-120-pow-seven-sub-pow-three
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/dvd-120-pow-seven-sub-pow-three.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-120-pow-seven-sub-pow-three.lean
+  sha≜011cd4398f607ac4392afce56b393b1ec6c83afe39afcd18b31a08a72b5d8c6f
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

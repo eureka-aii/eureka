@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜fourth-power-mod-fortyeight-mem
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/fourth-power-mod-fortyeight-mem.md
+  src≜packages/eureka-archive-0007/backlog/fourth-power-mod-fortyeight-mem.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/fourth-power-mod-fortyeight-mem.lean
+  lean≜packages/eureka-archive-0007/goals/fourth-power-mod-fortyeight-mem.lean
   sha≜41df7d6a24a74f13fc4b6fe774efafa6aa1cb14271c3d1217e0c1d4c457a7120
   aff≜-10
 }
