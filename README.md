@@ -17,9 +17,12 @@ Check out the proofs the team has delivered so far: [Proof graph](docs/proofs-co
 
 …and what's submitted but not yet merged, grouped by solver: the [queued-proofs board](docs/queue.html) (ADR-066).
 
+### 10 days of madness: 'Tell me a Fable' - The story of eureka
 [![Eureka leaderboard](docs/leaderboard.svg)](docs/leaderboard.html)
-
 [![Eureka proof graph](docs/proof-graph.svg)](docs/proofs-contributors-visualisation.html)
+
+- [YouTube](https://youtu.be/Lr6Io2A07N8?t=1612&si=dNVLumJzvW2RWBq5)
+- [Slides](https://docs.google.com/presentation/d/19dUOSOp0UoE5pV6tBaTtPdXaA50JQ2ev17Z_N5RjZ2c/edit?usp=drivesdk)
 
 Three design decisions make this safe with untrusted, intermittent, rag-tag contributors:
 
