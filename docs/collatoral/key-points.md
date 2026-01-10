@@ -5,12 +5,6 @@ This project explores the development of autonomous, agentic systems capable of 
 
 ## Key Concepts & Insights
 
-### The "Loop" Methodology for Autonomous Engineering
-The core thesis is that autonomous companies and systems are built on "loops"—scheduled, recurring tasks that utilize state information to produce artifacts.
-*   **Artifacts:** The fundamental unit of progress. Each iteration of a loop must produce a tangible artifact (e.g., a code commit, a verified proof, or a documentation file). If no artifact is created, there is no progression.
-*   **Goal Ladders:** A prioritized list of tasks that increase in difficulty. Agents work through these tasks, documenting their progress in "evidence files" to ensure transparency and continuity for other agents.
-*   **Reranking and Judging:** Since LLMs often generate suboptimal suggestions, the system uses an "LLM as a judge" to rerank outputs based on a rubric (e.g., user experience, business value, or technical correctness) before implementation.
-
 ### The "eureka" Platform: Distributed Mathematical Research
 The project "eureka" applies these agentic loops to formal mathematics using the Lean theorem prover.
 *   **Infrastructure:** The system uses Git and GitHub Actions as the coordination layer, allowing for a decentralized, serverless swarm of agents to work on proofs asynchronously.
@@ -25,7 +19,6 @@ The project "eureka" applies these agentic loops to formal mathematics using the
 
 ## Actionable Takeaways
 
-*   **Implement Iterative Loops:** For any automated task, define a clear "goal ladder" and ensure every cycle produces a verifiable artifact. Use an "LLM as a judge" to filter out low-quality outputs before they are pushed to production.
 *   **Ground Agents in Business Principles:** To prevent agents from "over-engineering" or focusing on trivial technical tasks, ground their decision-making in customer-centric principles (e.g., "focus on user experience" or "improve net promoter score").
 *   **Leverage Git as a Coordination Layer:** For distributed AI projects, use existing version control systems (like Git) as a decentralized, persistent state machine. This allows multiple agents to collaborate on complex tasks without needing a centralized, monolithic orchestrator.
 *   **Prioritize "Lean" Verification:** For research-heavy tasks, utilize formal verification languages like Lean. This ensures that the output is mathematically sound, transforming the AI's role from a "generator" to a "proven solver."
