@@ -1,0 +1,8 @@
+𝔸5.1.lemma.17511fc8c6ec@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜17511fc8c6ecdc8a7238a8cf04805eeda0707141aa5480216055ac26d68ab2a9; goal≜fib-prod-cross-shift-nat-int; name≜fib_prod_cross_shift_nat_int}
+⟦Σ:Source⟧{src≜goals/fib-prod-cross-shift-nat-int.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
