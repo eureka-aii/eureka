@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**798 goals — 169 open · 3 blocked · 9 translated · 359 proved · 258 archived.** 8 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**799 goals — 168 open · 3 blocked · 9 translated · 361 proved · 258 archived.** 8 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (354 of 359 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (356 of 361 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -143,11 +143,11 @@ flowchart LR
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s1
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s2
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s3
-  cluster_open(["open · 162"])
+  cluster_open(["open · 161"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 337"])
+  cluster_proved(["proved · 339"])
   class cluster_proved proved;
   cluster_archived(["archived · 258"])
   class cluster_archived unknown;
@@ -190,7 +190,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`quartic-n4-plus-four-not-prime`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-n4-plus-four-not-prime.lean) | open | 3 | — | — | — | — |
 | [`quartic-plus-four-not-prime`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-plus-four-not-prime.lean) | open | 4 | — | — | — | — |
 | [`quartic-x4-plus-x2-plus-one-dvd-by-minus-factor`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-x4-plus-x2-plus-one-dvd-by-minus-factor.lean) | open | 2 | — | — | — | — |
-| [`ravi-product-le-abc`](https://github.com/agenticsnz/eureka/blob/main/goals/ravi-product-le-abc.lean) | open | 4 | — | — | — | — |
 | [`realization-determines-counts`](https://github.com/agenticsnz/eureka/blob/main/goals/realization-determines-counts.lean) | open | 5 | — | — | — | — |
 | [`realization-edge-relation`](https://github.com/agenticsnz/eureka/blob/main/goals/realization-edge-relation.lean) | open | 2 | — | — | — | — |
 | [`sextic-x6-plus-x3-plus-one-composite-shift`](https://github.com/agenticsnz/eureka/blob/main/goals/sextic-x6-plus-x3-plus-one-composite-shift.lean) | open | 2 | — | — | — | — |
@@ -475,6 +474,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gfac-d3-c3`](https://github.com/agenticsnz/eureka/blob/main/goals/gfac-d3-c3.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2217](https://github.com/agenticsnz/eureka/pull/2217) | 2026-06-19 |
 | [`ggeom-pred-pow-seven-sub-one`](https://github.com/agenticsnz/eureka/blob/main/goals/ggeom-pred-pow-seven-sub-one.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2224](https://github.com/agenticsnz/eureka/pull/2224) | 2026-06-19 |
 | [`ggeom-pred-pow-six-sub-one`](https://github.com/agenticsnz/eureka/blob/main/goals/ggeom-pred-pow-six-sub-one.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2225](https://github.com/agenticsnz/eureka/pull/2225) | 2026-06-19 |
+| [`ggeom-pred-pow-ten-sub-one`](https://github.com/agenticsnz/eureka/blob/main/goals/ggeom-pred-pow-ten-sub-one.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2226](https://github.com/agenticsnz/eureka/pull/2226) | 2026-06-19 |
 | [`ggeom-pred-pow-twelve-sub-one`](https://github.com/agenticsnz/eureka/blob/main/goals/ggeom-pred-pow-twelve-sub-one.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2229](https://github.com/agenticsnz/eureka/pull/2229) | 2026-06-19 |
 | [`ggeom-pred-pow-two-sub-one`](https://github.com/agenticsnz/eureka/blob/main/goals/ggeom-pred-pow-two-sub-one.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2230](https://github.com/agenticsnz/eureka/pull/2230) | 2026-06-19 |
 | [`gself-pow-five-add-pow-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-five-add-pow-one.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2232](https://github.com/agenticsnz/eureka/pull/2232) | 2026-06-19 |
@@ -559,6 +559,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`quartic-n4-plus-four-dvd-by-shift-quadratic`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-n4-plus-four-dvd-by-shift-quadratic.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#1164](https://github.com/agenticsnz/eureka/pull/1164) | 2026-06-16 |
 | [`quartic-sum-ge-abc-times-sum`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-sum-ge-abc-times-sum.lean) | proved | 2 | mac-158f | ohdearquant · `template-nlinarith` | [#1993](https://github.com/agenticsnz/eureka/pull/1993) | 2026-06-17 |
 | [`quartic-x4-plus-64-dvd-by-x2-minus-4x-plus-8`](https://github.com/agenticsnz/eureka/blob/main/goals/quartic-x4-plus-64-dvd-by-x2-minus-4x-plus-8.lean) | proved | 2 | afnz-zbook-b336 | cgbarlow · `leanstral-2603` | [#1168](https://github.com/agenticsnz/eureka/pull/1168) | 2026-06-16 |
+| [`ravi-product-le-abc`](https://github.com/agenticsnz/eureka/blob/main/goals/ravi-product-le-abc.lean) | proved | 4 | claude-web | chat-bit-01 | [#2105](https://github.com/agenticsnz/eureka/pull/2105) | 2026-06-19 |
 | [`schur-inequality-deg-one`](https://github.com/agenticsnz/eureka/blob/main/goals/schur-inequality-deg-one.lean) | proved | 4 | claude-web | chat-bit-01 | [#2108](https://github.com/agenticsnz/eureka/pull/2108) | 2026-06-18 |
 | [`self-dvd-cube-add-square`](https://github.com/agenticsnz/eureka/blob/main/goals/self-dvd-cube-add-square.lean) | proved | 1 | mac-158f | ohdearquant · `template-dvd-cofactor` | [#2117](https://github.com/agenticsnz/eureka/pull/2117) | 2026-06-18 |
 | [`self-dvd-pow-four-add-cube`](https://github.com/agenticsnz/eureka/blob/main/goals/self-dvd-pow-four-add-cube.lean) | proved | 1 | mac-158f | ohdearquant · `template-dvd-cofactor` | [#2118](https://github.com/agenticsnz/eureka/pull/2118) | 2026-06-18 |
