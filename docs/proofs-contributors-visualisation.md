@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**829 goals — 165 open · 3 blocked · 9 translated · 394 proved · 258 archived.** 8 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**830 goals — 165 open · 3 blocked · 9 translated · 395 proved · 258 archived.** 8 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (389 of 394 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (390 of 395 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -147,7 +147,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 372"])
+  cluster_proved(["proved · 373"])
   class cluster_proved proved;
   cluster_archived(["archived · 258"])
   class cluster_archived unknown;
@@ -504,6 +504,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gself-pow-two-pow-six-add-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-six-add-pow-three.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2270](https://github.com/agenticsnz/eureka/pull/2270) | 2026-06-19 |
 | [`gself-pow-two-pow-three-add-pow-two`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-three-add-pow-two.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2272](https://github.com/agenticsnz/eureka/pull/2272) | 2026-06-19 |
 | [`gzmod-132-pow-twelve-sub-pow-two`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-132-pow-twelve-sub-pow-two.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2274](https://github.com/agenticsnz/eureka/pull/2274) | 2026-06-19 |
+| [`gzmod-24-pow-eight-sub-pow-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-24-pow-eight-sub-pow-six.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2275](https://github.com/agenticsnz/eureka/pull/2275) | 2026-06-19 |
 | [`gzmod-24-pow-eleven-sub-pow-nine`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-24-pow-eleven-sub-pow-nine.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2276](https://github.com/agenticsnz/eureka/pull/2276) | 2026-06-19 |
 | [`gzmod-24-pow-fourteen-sub-pow-twelve`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-24-pow-fourteen-sub-pow-twelve.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2277](https://github.com/agenticsnz/eureka/pull/2277) | 2026-06-19 |
 | [`gzmod-24-pow-nine-sub-pow-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-24-pow-nine-sub-pow-seven.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2278](https://github.com/agenticsnz/eureka/pull/2278) | 2026-06-19 |
