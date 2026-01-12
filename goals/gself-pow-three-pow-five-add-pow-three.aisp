@@ -1,0 +1,20 @@
+𝔸5.1.goal.gself-pow-three-pow-five-add-pow-three@2026-06-17
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gself-pow-three-pow-five-add-pow-three
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/gself-pow-three-pow-five-add-pow-three.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gself-pow-three-pow-five-add-pow-three.lean
+  sha≜97070043d00b3b9d73213e36a3be46804213252679b843b08d09c8b4a5c5d84d
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
