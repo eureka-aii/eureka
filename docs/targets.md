@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**163 open · 680 proved · 846 total prove-goals.**
+**163 open · 681 proved · 847 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -466,6 +466,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `ggeom-pred-pow-three-sub-one` — n minus one divides n to the 3 minus one. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus one divides n to the 3 minus one. Provable by exhibiting the cofactor and `ring`. |
 | `ggeom-pred-pow-twelve-sub-one` — n minus one divides n to the 12 minus one. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus one divides n to the 12 minus one. Provable by exhibiting the cofactor and `ring`. |
 | `ggeom-pred-pow-two-sub-one` — n minus one divides n to the 2 minus one. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus one divides n to the 2 minus one. Provable by exhibiting the cofactor and `ring`. |
+| `gpow-diff-eight-pow-five` — n minus 8 divides n to the 5 minus 8 to the 5. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 8 divides n to the 5 minus 8 to the 5. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-diff-eight-pow-four` — n minus 8 divides n to the 4 minus 8 to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 8 divides n to the 4 minus 8 to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-diff-five-pow-four` — n minus 5 divides n to the 4 minus 5 to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 5 divides n to the 4 minus 5 to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-diff-seven-pow-four` — n minus 7 divides n to the 4 minus 7 to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 7 divides n to the 4 minus 7 to the 4. Provable by exhibiting the cofactor and `ring`. |
