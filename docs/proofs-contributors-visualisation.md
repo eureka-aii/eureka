@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**855 goals — 163 open · 3 blocked · 9 translated · 422 proved · 258 archived.** 8 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**856 goals — 163 open · 3 blocked · 9 translated · 423 proved · 258 archived.** 8 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (417 of 422 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (418 of 423 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -147,7 +147,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 400"])
+  cluster_proved(["proved · 401"])
   class cluster_proved proved;
   cluster_archived(["archived · 258"])
   class cluster_archived unknown;
@@ -490,6 +490,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gpow-diff-five-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gpow-diff-five-pow-four.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2303](https://github.com/agenticsnz/eureka/pull/2303) | 2026-06-19 |
 | [`gpow-diff-seven-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gpow-diff-seven-pow-four.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2319](https://github.com/agenticsnz/eureka/pull/2319) | 2026-06-19 |
 | [`gpow-diff-six-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gpow-diff-six-pow-four.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2327](https://github.com/agenticsnz/eureka/pull/2327) | 2026-06-19 |
+| [`gpow-diff-six-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gpow-diff-six-pow-three.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2331](https://github.com/agenticsnz/eureka/pull/2331) | 2026-06-19 |
 | [`gself-pow-five-add-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-five-add-pow-four.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2231](https://github.com/agenticsnz/eureka/pull/2231) | 2026-06-19 |
 | [`gself-pow-five-add-pow-one`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-five-add-pow-one.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2232](https://github.com/agenticsnz/eureka/pull/2232) | 2026-06-19 |
 | [`gself-pow-five-add-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-five-add-pow-three.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | [#2233](https://github.com/agenticsnz/eureka/pull/2233) | 2026-06-19 |
