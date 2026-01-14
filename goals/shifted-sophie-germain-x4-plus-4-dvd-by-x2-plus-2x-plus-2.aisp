@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜shifted-sophie-germain-x4-plus-4-dvd-by-x2-plus-2x-plus-2
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/shifted-sophie-germain-x4-plus-4-dvd-by-x2-plus-2x-plus-2.md
+  src≜packages/eureka-archive-0009/backlog/shifted-sophie-germain-x4-plus-4-dvd-by-x2-plus-2x-plus-2.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/shifted-sophie-germain-x4-plus-4-dvd-by-x2-plus-2x-plus-2.lean
+  lean≜packages/eureka-archive-0009/goals/shifted-sophie-germain-x4-plus-4-dvd-by-x2-plus-2x-plus-2.lean
   sha≜30489b00f67d4bcd045978ddf98f748731f4c67a7ec0bfd65b5ac5ecc6b71c89
   aff≜-10
 }

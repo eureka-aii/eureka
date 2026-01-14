@@ -1,0 +1,20 @@
+𝔸5.1.goal.alternating-sum-shifted-choose-eq-one@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜alternating-sum-shifted-choose-eq-one
+  phase≜prove
+  status≜proved
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/alternating-sum-shifted-choose-eq-one.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/alternating-sum-shifted-choose-eq-one.lean
+  sha≜d435b629fdd231e7bd332ffb46fbee2481070882067bf271fb82ddcee37ace32
+  aff≜-19
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

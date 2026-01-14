@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gpow-diff-five-pow-four
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gpow-diff-five-pow-four.md
+  src≜packages/eureka-archive-0018/backlog/gpow-diff-five-pow-four.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gpow-diff-five-pow-four.lean
+  lean≜packages/eureka-archive-0018/goals/gpow-diff-five-pow-four.lean
   sha≜eaf034a5d0338d8a28e14bdcd97250f3843b1872559aabc9e39f61d4c6abc220
   aff≜0
 }

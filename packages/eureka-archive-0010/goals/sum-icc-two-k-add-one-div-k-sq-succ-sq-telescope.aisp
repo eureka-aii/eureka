@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-icc-two-k-add-one-div-k-sq-succ-sq-telescope@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-icc-two-k-add-one-div-k-sq-succ-sq-telescope
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-icc-two-k-add-one-div-k-sq-succ-sq-telescope.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-icc-two-k-add-one-div-k-sq-succ-sq-telescope.lean
+  sha≜f43608432969d6ed526d7fc454e1846aece55a17da8f424e80b08e7ed24bdc7c
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-even-index-triangular-closed-form@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-even-index-triangular-closed-form
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-even-index-triangular-closed-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-even-index-triangular-closed-form.lean
+  sha≜3c3fdc1f3b293076259c750a2a60fc883742678a04f328098a118c10790b9329
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

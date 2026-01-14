@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gcd-threen-n7-dvd-twentyone
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gcd-threen-n7-dvd-twentyone.md
+  src≜packages/eureka-archive-0008/backlog/gcd-threen-n7-dvd-twentyone.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gcd-threen-n7-dvd-twentyone.lean
+  lean≜packages/eureka-archive-0008/goals/gcd-threen-n7-dvd-twentyone.lean
   sha≜5e7e046b17bc0a279807df171d6fa5420d5b84799ec33173e3ad9f179eeab7f2
   aff≜-10
 }

@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-870-pow-twentynine-sub-self@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-870-pow-twentynine-sub-self
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/dvd-870-pow-twentynine-sub-self.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-870-pow-twentynine-sub-self.lean
+  sha≜000ce7ce7746a90cdebb5f7a7aa9bea84e90c7dd87c5d7ed6ff649aa283533b5
+  aff≜-19
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

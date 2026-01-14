@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜cube-mod-fortythree-mem
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/cube-mod-fortythree-mem.md
+  src≜packages/eureka-archive-0011/backlog/cube-mod-fortythree-mem.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/cube-mod-fortythree-mem.lean
+  lean≜packages/eureka-archive-0011/goals/cube-mod-fortythree-mem.lean
   sha≜087b4a66248e7b4d1aac653b2f1b8d2bb8f79a110c1cdb08cb3a7358153596e2
   aff≜-9
 }

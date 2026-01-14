@@ -1,0 +1,20 @@
+𝔸5.1.goal.numderangements-add-two-int-form@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜numderangements-add-two-int-form
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/numderangements-add-two-int-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/numderangements-add-two-int-form.lean
+  sha≜c9574c88ec264770fe74ce0988e8bae9b34b33392feb33b5b3eed6244a18dcba
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

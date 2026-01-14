@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gcd-quad-factored-n1-eq-n1
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gcd-quad-factored-n1-eq-n1.md
+  src≜packages/eureka-archive-0008/backlog/gcd-quad-factored-n1-eq-n1.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gcd-quad-factored-n1-eq-n1.lean
+  lean≜packages/eureka-archive-0008/goals/gcd-quad-factored-n1-eq-n1.lean
   sha≜f3f5db6b6d94637f6ba8e13001fbb369dd29d4a63e7c1fee0531ad30b30ffce8
   aff≜-10
 }

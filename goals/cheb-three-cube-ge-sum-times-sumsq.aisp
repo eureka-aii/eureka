@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜cheb-three-cube-ge-sum-times-sumsq
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/cheb-three-cube-ge-sum-times-sumsq.md
+  src≜packages/eureka-archive-0014/backlog/cheb-three-cube-ge-sum-times-sumsq.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/cheb-three-cube-ge-sum-times-sumsq.lean
+  lean≜packages/eureka-archive-0014/goals/cheb-three-cube-ge-sum-times-sumsq.lean
   sha≜94fa76a601dd509c345bb349f71d39c0b62fc44992cd381a10757def4b73daed
   aff≜-20
 }

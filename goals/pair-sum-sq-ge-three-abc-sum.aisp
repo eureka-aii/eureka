@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜pair-sum-sq-ge-three-abc-sum
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/pair-sum-sq-ge-three-abc-sum.md
+  src≜packages/eureka-archive-0008/backlog/pair-sum-sq-ge-three-abc-sum.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/pair-sum-sq-ge-three-abc-sum.lean
+  lean≜packages/eureka-archive-0008/goals/pair-sum-sq-ge-three-abc-sum.lean
   sha≜806fa7ee4f56d688c209a5e632d31a9b3e6e49faca199b59099661203575ac6b
   aff≜-20
 }

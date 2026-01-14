@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜pell-d3-no-negative-solution-zmod3
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/pell-d3-no-negative-solution-zmod3.md
+  src≜packages/eureka-archive-0009/backlog/pell-d3-no-negative-solution-zmod3.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/pell-d3-no-negative-solution-zmod3.lean
+  lean≜packages/eureka-archive-0009/goals/pell-d3-no-negative-solution-zmod3.lean
   sha≜4eafe0404cd821737858eb505855fefb65b162320c8551d689f758d97ecd164e
   aff≜-10
 }

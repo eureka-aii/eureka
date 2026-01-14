@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gpow-diff-six-pow-eight
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gpow-diff-six-pow-eight.md
+  src≜packages/eureka-archive-0018/backlog/gpow-diff-six-pow-eight.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gpow-diff-six-pow-eight.lean
+  lean≜packages/eureka-archive-0018/goals/gpow-diff-six-pow-eight.lean
   sha≜1b7f5377bfaee369e9183bb18af2d99bac6b27990057fb3e66888065b355ccc1
   aff≜0
 }

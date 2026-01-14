@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜dvd-462-pow-thirtyone-sub-self
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/dvd-462-pow-thirtyone-sub-self.md
+  src≜packages/eureka-archive-0011/backlog/dvd-462-pow-thirtyone-sub-self.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/dvd-462-pow-thirtyone-sub-self.lean
+  lean≜packages/eureka-archive-0011/goals/dvd-462-pow-thirtyone-sub-self.lean
   sha≜bc5688730af306f0c7c13ca8ad803edb9c2d37b7ab36402136c07163ae3ede96
   aff≜-9
 }

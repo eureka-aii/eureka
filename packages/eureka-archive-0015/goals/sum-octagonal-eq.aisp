@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-octagonal-eq@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-octagonal-eq
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-octagonal-eq.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-octagonal-eq.lean
+  sha≜7118acd1ca25a9a3c12056cb625a253c94c4785970bb4641de4c5322afc4b7e9
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

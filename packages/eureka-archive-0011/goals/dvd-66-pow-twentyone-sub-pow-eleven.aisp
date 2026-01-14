@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-66-pow-twentyone-sub-pow-eleven@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-66-pow-twentyone-sub-pow-eleven
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/dvd-66-pow-twentyone-sub-pow-eleven.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-66-pow-twentyone-sub-pow-eleven.lean
+  sha≜360a80ea8f733f044b5082075aa7661cdfe93feb80dcaed390dbfe38d304bddb
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.pell-d2-rational-bound-gap@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pell-d2-rational-bound-gap
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/pell-d2-rational-bound-gap.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pell-d2-rational-bound-gap.lean
+  sha≜44f0a937e3a75a9233d5a52342162844e3e90a7c99211e0a7ba37ca25042983f
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

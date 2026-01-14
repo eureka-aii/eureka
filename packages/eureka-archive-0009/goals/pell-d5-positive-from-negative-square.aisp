@@ -1,0 +1,20 @@
+𝔸5.1.goal.pell-d5-positive-from-negative-square@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pell-d5-positive-from-negative-square
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/pell-d5-positive-from-negative-square.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pell-d5-positive-from-negative-square.lean
+  sha≜3eb676018565a5babdc8308b2eeaae7b4f995dec695b2b79cf0b4858afd8d469
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

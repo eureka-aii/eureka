@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜pell-d2-negative-seven-ladder-preserves
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/pell-d2-negative-seven-ladder-preserves.md
+  src≜packages/eureka-archive-0011/backlog/pell-d2-negative-seven-ladder-preserves.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/pell-d2-negative-seven-ladder-preserves.lean
+  lean≜packages/eureka-archive-0011/goals/pell-d2-negative-seven-ladder-preserves.lean
   sha≜860717f578ba1eff976f842e5de1a76a68945497c3c67a38f9fb5c7695e46df0
   aff≜-9
 }

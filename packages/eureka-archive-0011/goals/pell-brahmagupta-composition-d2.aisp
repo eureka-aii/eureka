@@ -1,0 +1,20 @@
+𝔸5.1.goal.pell-brahmagupta-composition-d2@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pell-brahmagupta-composition-d2
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/pell-brahmagupta-composition-d2.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pell-brahmagupta-composition-d2.lean
+  sha≜ada08066aac117231c634841c86f77011cd17c45ac51465352d37da3c05bbdff
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.pell-d15-ladder-step-preserves@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pell-d15-ladder-step-preserves
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/pell-d15-ladder-step-preserves.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pell-d15-ladder-step-preserves.lean
+  sha≜a48a1a5e7beadb4b8ebf98f47d8c5fed71c7c1d70e5d576c26523661f5ca6274
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-462-pow-thirtyone-sub-self@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-462-pow-thirtyone-sub-self
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/dvd-462-pow-thirtyone-sub-self.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-462-pow-thirtyone-sub-self.lean
+  sha≜bc5688730af306f0c7c13ca8ad803edb9c2d37b7ab36402136c07163ae3ede96
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

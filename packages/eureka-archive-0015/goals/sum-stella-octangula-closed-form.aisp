@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-stella-octangula-closed-form@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-stella-octangula-closed-form
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-stella-octangula-closed-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-stella-octangula-closed-form.lean
+  sha≜ba0ee7b0b66e552467bae0cceeab1961fe4d065e78a7189c1ac454addea9c4b3
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

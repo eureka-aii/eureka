@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-903-pow-fortythree-sub-self@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-903-pow-fortythree-sub-self
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/dvd-903-pow-fortythree-sub-self.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-903-pow-fortythree-sub-self.lean
+  sha≜3d4918b225e4923e01cdd1024f7abd76817a23227cd00ab21e505d6677b59208
+  aff≜-19
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-icc-four-div-three-consec-odd-telescope@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-icc-four-div-three-consec-odd-telescope
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-icc-four-div-three-consec-odd-telescope.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-icc-four-div-three-consec-odd-telescope.lean
+  sha≜fd4b0028e3d134825d9240fe170a851cd021e287ccb49f89156ba8d68378ba6a
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

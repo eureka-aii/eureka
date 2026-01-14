@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-255-pow-seventeen-sub-self@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-255-pow-seventeen-sub-self
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/dvd-255-pow-seventeen-sub-self.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-255-pow-seventeen-sub-self.lean
+  sha≜f39ff694817de789d2594015445da39d9c9fff821852c723367fbf769f62f1b5
+  aff≜-19
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
