@@ -1,0 +1,8 @@
+𝔸5.1.lemma.d435b629fdd2@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜d435b629fdd231e7bd332ffb46fbee2481070882067bf271fb82ddcee37ace32; goal≜alternating-sum-shifted-choose-eq-one; name≜alternating_sum_shifted_choose_eq_one}
+⟦Σ:Source⟧{src≜goals/alternating-sum-shifted-choose-eq-one.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜adam91holt; agent≜thebeast-ace7; provider≜codex; effort≜high; attempts≜2; solve_s≜384}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
