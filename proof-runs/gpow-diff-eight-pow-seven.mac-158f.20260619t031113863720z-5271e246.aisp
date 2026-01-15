@@ -1,0 +1,8 @@
+𝔸5.1.run.gpow-diff-eight-pow-seven.mac-158f.20260619t031113863720z-5271e246@2026-06-19
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260619t031113863720z-5271e246; goal≜gpow-diff-eight-pow-seven; agent≜mac-158f; outcome≜proved}
+⟦Π:Provenance⟧{solver≜ohdearquant; provider≜claude; model≜template-ring-cofactor}
+⟦Γ:Goal⟧{goal≜gpow-diff-eight-pow-seven}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜0; ended≜2026-06-19T03:11:13Z}
+⟦Σ:Artifact⟧{sha≜36638f4b82e2c7526d549b87dab058859fdf15b1e3843a9685d1df519f9e18ea}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
