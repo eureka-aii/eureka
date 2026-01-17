@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 916 proved · 1073 total prove-goals.**
+**154 open · 917 proved · 1074 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -678,6 +678,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-24-pow-52-sub-pow-fourteen` — 24 divides n to the 52 minus n to the 14, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 52 minus n to the 14, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-53-sub-pow-39` — 24 divides n to the 53 minus n to the 39, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 53 minus n to the 39, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-53-sub-pow-51` — 24 divides n to the 53 minus n to the 51, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 53 minus n to the 51, for every integer n. Provable by exhibiting the cofactor and `ring`. |
+| `gzmod-24-pow-54-sub-pow-twenty` — 24 divides n to the 54 minus n to the 20, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 54 minus n to the 20, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-eight-sub-pow-six` — 24 divides n to the 8 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 8 minus n to the 6, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-eighteen-sub-pow-four` — 24 divides n to the 18 minus n to the 4, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 18 minus n to the 4, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-eighteen-sub-pow-sixteen` — 24 divides n to the 18 minus n to the 16, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 18 minus n to the 16, for every integer n. Provable by exhibiting the cofactor and `ring`. |
