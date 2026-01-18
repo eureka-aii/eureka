@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 1008 proved · 1165 total prove-goals.**
+**154 open · 1009 proved · 1166 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -799,6 +799,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-264-pow-31-sub-pow-21` — 264 divides n to the 31 minus n to the 21, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 31 minus n to the 21, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-264-pow-32-sub-pow-22` — 264 divides n to the 32 minus n to the 22, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 32 minus n to the 22, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-264-pow-33-sub-pow-23` — 264 divides n to the 33 minus n to the 23, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 33 minus n to the 23, for every integer n. Provable by exhibiting the cofactor and `ring`. |
+| `gzmod-264-pow-34-sub-pow-24` — 264 divides n to the 34 minus n to the 24, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 34 minus n to the 24, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-264-pow-35-sub-pow-25` — 264 divides n to the 35 minus n to the 25, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 35 minus n to the 25, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-264-pow-36-sub-pow-26` — 264 divides n to the 36 minus n to the 26, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 36 minus n to the 26, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-264-pow-41-sub-pow-31` — 264 divides n to the 41 minus n to the 31, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 41 minus n to the 31, for every integer n. Provable by exhibiting the cofactor and `ring`. |
