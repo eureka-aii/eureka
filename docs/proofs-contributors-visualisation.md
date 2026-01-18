@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**1133 goals — 154 open · 3 blocked · 9 translated · 264 proved · 703 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**1134 goals — 154 open · 3 blocked · 9 translated · 265 proved · 703 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (260 of 264 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (261 of 265 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -102,7 +102,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 253"])
+  cluster_proved(["proved · 254"])
   class cluster_proved proved;
   cluster_archived(["archived · 703"])
   class cluster_archived unknown;
@@ -502,6 +502,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gzmod-24-pow-twenty-sub-pow-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-24-pow-twenty-sub-pow-six.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2381](https://github.com/agenticsnz/eureka/pull/2381) | 2026-06-19 |
 | [`gzmod-240-pow-21-sub-pow-seventeen`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-240-pow-21-sub-pow-seventeen.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2382](https://github.com/agenticsnz/eureka/pull/2382) | 2026-06-19 |
 | [`gzmod-240-pow-22-sub-pow-eighteen`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-240-pow-22-sub-pow-eighteen.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2383](https://github.com/agenticsnz/eureka/pull/2383) | 2026-06-19 |
+| [`gzmod-240-pow-23-sub-pow-nineteen`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-240-pow-23-sub-pow-nineteen.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2599](https://github.com/agenticsnz/eureka/pull/2599) | 2026-06-19 |
 | [`gzmod-240-pow-eighteen-sub-pow-fourteen`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-240-pow-eighteen-sub-pow-fourteen.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2384](https://github.com/agenticsnz/eureka/pull/2384) | 2026-06-19 |
 | [`gzmod-240-pow-fifteen-sub-pow-eleven`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-240-pow-fifteen-sub-pow-eleven.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2385](https://github.com/agenticsnz/eureka/pull/2385) | 2026-06-19 |
 | [`gzmod-240-pow-nineteen-sub-pow-fifteen`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-240-pow-nineteen-sub-pow-fifteen.lean) | proved | 3 | mac-158f | ohdearquant · `template-zmod-decide` | [#2386](https://github.com/agenticsnz/eureka/pull/2386) | 2026-06-19 |
