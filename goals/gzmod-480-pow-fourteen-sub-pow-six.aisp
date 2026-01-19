@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gzmod-480-pow-fourteen-sub-pow-six
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gzmod-480-pow-fourteen-sub-pow-six.md
+  src≜packages/eureka-archive-0028/backlog/gzmod-480-pow-fourteen-sub-pow-six.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gzmod-480-pow-fourteen-sub-pow-six.lean
+  lean≜packages/eureka-archive-0028/goals/gzmod-480-pow-fourteen-sub-pow-six.lean
   sha≜f2f7842bce8c7c5c32e68cb28077eff4fc5f6aba07bd02436a0ad6bff4ff130b
   aff≜0
 }

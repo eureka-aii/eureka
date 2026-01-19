@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gfac-d4-c4
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gfac-d4-c4.md
+  src≜packages/eureka-archive-0028/backlog/gfac-d4-c4.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gfac-d4-c4.lean
+  lean≜packages/eureka-archive-0028/goals/gfac-d4-c4.lean
   sha≜b8df64055b38cfb61c9a549b4542e396dbf7ac5486b7a1a4d7ecb65051f1c240
   aff≜0
 }
