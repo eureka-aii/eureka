@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gzmod-24-pow-58-sub-pow-32
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gzmod-24-pow-58-sub-pow-32.md
+  src≜packages/eureka-archive-0027/backlog/gzmod-24-pow-58-sub-pow-32.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gzmod-24-pow-58-sub-pow-32.lean
+  lean≜packages/eureka-archive-0027/goals/gzmod-24-pow-58-sub-pow-32.lean
   sha≜1de37727400fd5d6808ecc08c4b9267788e02adf4481d5bedae628bb5df44884
   aff≜0
 }
