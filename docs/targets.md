@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 1035 proved · 1192 total prove-goals.**
+**154 open · 1037 proved · 1194 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -857,9 +857,11 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-504-pow-21-sub-pow-fifteen` — 504 divides n to the 21 minus n to the 15, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 21 minus n to the 15, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-504-pow-22-sub-pow-sixteen` — 504 divides n to the 22 minus n to the 16, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 22 minus n to the 16, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-504-pow-23-sub-pow-seventeen` — 504 divides n to the 23 minus n to the 17, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 23 minus n to the 17, for every integer n. Provable by exhibiting the cofactor and `ring`. |
+| `gzmod-504-pow-eighteen-sub-pow-twelve` — 504 divides n to the 18 minus n to the 12, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 18 minus n to the 12, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-504-pow-fifteen-sub-pow-nine` — 504 divides n to the 15 minus n to the 9, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 15 minus n to the 9, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-504-pow-nineteen-sub-pow-thirteen` — 504 divides n to the 19 minus n to the 13, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 19 minus n to the 13, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-504-pow-seventeen-sub-pow-eleven` — 504 divides n to the 17 minus n to the 11, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 17 minus n to the 11, for every integer n. Provable by exhibiting the cofactor and `ring`. |
+| `gzmod-504-pow-thirteen-sub-pow-seven` — 504 divides n to the 13 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 13 minus n to the 7, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-6-pow-fifteen-sub-pow-one` — 6 divides n to the 15 minus n to the 1, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 6 divides n to the 15 minus n to the 1, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `int-add-neg` — Adding the negation of an integer yields zero. | proved | 1 | — | — | — |
 | `int-neg-neg` — Double negation of an integer is the identity. | proved | 1 | — | — | — |
