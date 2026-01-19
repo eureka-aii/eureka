@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 1046 proved · 1203 total prove-goals.**
+**154 open · 1048 proved · 1205 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -735,6 +735,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-24-pow-63-sub-pow-49` — 24 divides n to the 63 minus n to the 49, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 63 minus n to the 49, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-63-sub-pow-61` — 24 divides n to the 63 minus n to the 61, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 63 minus n to the 61, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-64-sub-pow-30` — 24 divides n to the 64 minus n to the 30, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 64 minus n to the 30, for every integer n. Provable by exhibiting the cofactor and `ring`. |
+| `gzmod-24-pow-64-sub-pow-38` — 24 divides n to the 64 minus n to the 38, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 64 minus n to the 38, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-64-sub-pow-50` — 24 divides n to the 64 minus n to the 50, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 64 minus n to the 50, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-64-sub-pow-62` — 24 divides n to the 64 minus n to the 62, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 64 minus n to the 62, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-24-pow-eight-sub-pow-six` — 24 divides n to the 8 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 8 minus n to the 6, for every integer n. Provable by exhibiting the cofactor and `ring`. |
@@ -871,6 +872,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-504-pow-seventeen-sub-pow-eleven` — 504 divides n to the 17 minus n to the 11, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 17 minus n to the 11, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-504-pow-sixteen-sub-pow-ten` — 504 divides n to the 16 minus n to the 10, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 16 minus n to the 10, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-504-pow-thirteen-sub-pow-seven` — 504 divides n to the 13 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 13 minus n to the 7, for every integer n. Provable by exhibiting the cofactor and `ring`. |
+| `gzmod-504-pow-twelve-sub-pow-six` — 504 divides n to the 12 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 12 minus n to the 6, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-6-pow-fifteen-sub-pow-one` — 6 divides n to the 15 minus n to the 1, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 6 divides n to the 15 minus n to the 1, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `int-add-neg` — Adding the negation of an integer yields zero. | proved | 1 | — | — | — |
 | `int-neg-neg` — Double negation of an integer is the identity. | proved | 1 | — | — | — |
