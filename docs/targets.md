@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 1076 proved · 1233 total prove-goals.**
+**154 open · 1077 proved · 1234 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -390,6 +390,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `fourth-power-mod-thirtytwo-mem` — Every natural number's fourth power is congruent to 0, 1, 16, or 17 modulo 32. | proved | 3 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | Every natural number's fourth power is congruent to 0, 1, 16, or 17 modulo 32. Not a named mathlib lemma in this form. |
 | `fourth-power-mod-three` — The fourth power of any natural number not divisible by 3 leaves remainder 1 on division by 3: if n % 3 ≠ 0 then n⁴ % 3 = 1. | proved | 2 | — | classic identities (fourth-power congruence tower — leaf; compounds on `sq-mod-three`) | Quadratic residues mod 3: n² ≡ 1 (mod 3) for 3∤n, hence n⁴ ≡ 1 (mod 3). Hardy & Wright, An Introduction to the Theory of Numbers. One power up from the proved `sq-mod-three`. |
 | `fourth-power-mod-twentyfive-mem` — Every fourth power modulo 25 lies in the arithmetic-progression set {0,1,6,11,16,21}. | proved | 2 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | Every fourth power modulo 25 lies in the arithmetic-progression set {0,1,6,11,16,21}. Not a named mathlib lemma in this form. |
+| `gbinom-consec-seven-fact-dvd` — The product of 7 consecutive integers n*(n+1)*...*(n+6) is always divisible by 7! = 5040, for every integer n. Equivalently, the binomial coefficient C(n+6,7) is always an integer. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | The product of 7 consecutive integers n*(n+1)*...*(n+6) is always divisible by 7! = 5040, for every integer n. Equivalently, the binomial coefficient C(n+6,7) is always an integer. Provable by exhibiting the cofactor and `ring`. |
 | `gcd-2n1-2n5-dvd-four` — The gcd of 2n+1 and 2n+5 always divides 4. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 2n+1 and 2n+5 always divides 4. Not a named mathlib lemma in this form. |
 | `gcd-2n1-2n7-dvd-six` — The gcd of 2n+1 and 2n+7 always divides 6. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 2n+1 and 2n+7 always divides 6. Not a named mathlib lemma in this form. |
 | `gcd-2n1-3n4-dvd-five` — The gcd of 2n+1 and 3n+4 always divides 5. | proved | 3 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 2n+1 and 3n+4 always divides 5. Not a named mathlib lemma in this form. |
