@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 1092 proved · 1249 total prove-goals.**
+**154 open · 1093 proved · 1250 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -404,6 +404,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gbinom-falling-six-fact-dvd` — The falling factorial n*(n-1)*...*(n-5) is always divisible by 6! = 720, for every integer n. This is the classical C(n,6) = n!/(n-6)!/6! integrality identity. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | The falling factorial n*(n-1)*...*(n-5) is always divisible by 6! = 720, for every integer n. This is the classical C(n,6) = n!/(n-6)!/6! integrality identity. Provable by exhibiting the cofactor and `ring`. |
 | `gbinom-falling-three-fact-dvd` — The falling factorial n*(n-1)*...*(n-2) is always divisible by 3! = 6, for every integer n. This is the classical C(n,3) = n!/(n-3)!/3! integrality identity. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | The falling factorial n*(n-1)*...*(n-2) is always divisible by 3! = 6, for every integer n. This is the classical C(n,3) = n!/(n-3)!/3! integrality identity. Provable by exhibiting the cofactor and `ring`. |
 | `gbinom-poly-nmul2mulnp1mul2mulnm1` — 3 divides n * (2 * n + 1) * (2 * n - 1) for every integer n. Context: n(2n+1)(2n-1) = n(4n^2-1). Universal modulus M=3. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 3 divides n * (2 * n + 1) * (2 * n - 1) for every integer n. Context: n(2n+1)(2n-1) = n(4n^2-1). Universal modulus M=3. Provable by exhibiting the cofactor and `ring`. |
+| `gbinom-poly-nmulnpow2p2` — 3 divides n * (n ^ 2 + 2) for every integer n. Context: n(n^2+2): 3 \| n^3+2n = n^3-n+3n, and 3\|n^3-n, 3\|3n. Universal modulus M=3. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 3 divides n * (n ^ 2 + 2) for every integer n. Context: n(n^2+2): 3 \| n^3+2n = n^3-n+3n, and 3\|n^3-n, 3\|3n. Universal modulus M=3. Provable by exhibiting the cofactor and `ring`. |
 | `gbinom-sp-0-1-5` — 6 divides the product n * (n + 1) * (n + 5) for every integer n. Shifts: (0, 1, 5). Universal modulus M=6. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 6 divides the product n * (n + 1) * (n + 5) for every integer n. Shifts: (0, 1, 5). Universal modulus M=6. Provable by exhibiting the cofactor and `ring`. |
 | `gcd-2n1-2n5-dvd-four` — The gcd of 2n+1 and 2n+5 always divides 4. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 2n+1 and 2n+5 always divides 4. Not a named mathlib lemma in this form. |
 | `gcd-2n1-2n7-dvd-six` — The gcd of 2n+1 and 2n+7 always divides 6. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | The gcd of 2n+1 and 2n+7 always divides 6. Not a named mathlib lemma in this form. |
