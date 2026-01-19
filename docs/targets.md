@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 1020 proved · 1177 total prove-goals.**
+**154 open · 1022 proved · 1179 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -842,8 +842,10 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-48-pow-thirteen-sub-pow-five` — 48 divides n to the 13 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 48 divides n to the 13 minus n to the 5, for every integer n. Provable by a finite `ZMod 48` case check. |
 | `gzmod-48-pow-twelve-sub-pow-four` — 48 divides n to the 12 minus n to the 4, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 48 divides n to the 12 minus n to the 4, for every integer n. Provable by a finite `ZMod 48` case check. |
 | `gzmod-480-pow-21-sub-pow-thirteen` — 480 divides n to the 21 minus n to the 13, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 480 divides n to the 21 minus n to the 13, for every integer n. Provable by exhibiting the cofactor and `ring`. |
+| `gzmod-480-pow-22-sub-pow-fourteen` — 480 divides n to the 22 minus n to the 14, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 480 divides n to the 22 minus n to the 14, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-480-pow-23-sub-pow-fifteen` — 480 divides n to the 23 minus n to the 15, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 480 divides n to the 23 minus n to the 15, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-480-pow-24-sub-pow-sixteen` — 480 divides n to the 24 minus n to the 16, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 480 divides n to the 24 minus n to the 16, for every integer n. Provable by exhibiting the cofactor and `ring`. |
+| `gzmod-480-pow-fifteen-sub-pow-seven` — 480 divides n to the 15 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 480 divides n to the 15 minus n to the 7, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-504-pow-22-sub-pow-sixteen` — 504 divides n to the 22 minus n to the 16, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 504 divides n to the 22 minus n to the 16, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-6-pow-fifteen-sub-pow-one` — 6 divides n to the 15 minus n to the 1, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 6 divides n to the 15 minus n to the 1, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `int-add-neg` — Adding the negation of an integer yields zero. | proved | 1 | — | — | — |
