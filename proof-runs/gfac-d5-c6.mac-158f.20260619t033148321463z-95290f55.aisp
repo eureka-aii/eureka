@@ -1,0 +1,8 @@
+𝔸5.1.run.gfac-d5-c6.mac-158f.20260619t033148321463z-95290f55@2026-06-19
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260619t033148321463z-95290f55; goal≜gfac-d5-c6; agent≜mac-158f; outcome≜proved}
+⟦Π:Provenance⟧{solver≜ohdearquant; provider≜claude; model≜template-ring-cofactor}
+⟦Γ:Goal⟧{goal≜gfac-d5-c6}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜0; ended≜2026-06-19T03:31:48Z}
+⟦Σ:Artifact⟧{sha≜55aea7fcad52e65ad6c36d5987cd674e05a7637ad0d250d1f98cf96337f270ac}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
