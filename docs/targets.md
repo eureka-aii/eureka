@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 1109 proved · 1266 total prove-goals.**
+**154 open · 1110 proved · 1267 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -500,6 +500,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gfac-d4-c6` — the polynomial n^2 + n + 1 divides n^3 + 3*n^2 + 3*n + 2. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | the polynomial n^2 + n + 1 divides n^3 + 3*n^2 + 3*n + 2. Provable by exhibiting the cofactor and `ring`. |
 | `gfac-d5-c0` — the polynomial n^2 - n + 1 divides n^3 + 1. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | the polynomial n^2 - n + 1 divides n^3 + 1. Provable by exhibiting the cofactor and `ring`. |
 | `gfac-d5-c1` — the polynomial n^2 - n + 1 divides n^3 - 2*n^2 + 2*n - 1. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | the polynomial n^2 - n + 1 divides n^3 - 2*n^2 + 2*n - 1. Provable by exhibiting the cofactor and `ring`. |
+| `gfac-d5-c2` — the polynomial n^2 - n + 1 divides n^4 - n^3 + 2*n^2 - n + 1. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | the polynomial n^2 - n + 1 divides n^4 - n^3 + 2*n^2 - n + 1. Provable by exhibiting the cofactor and `ring`. |
 | `ggeom-pred-pow-eight-sub-one` — n minus one divides n to the 8 minus one. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus one divides n to the 8 minus one. Provable by exhibiting the cofactor and `ring`. |
 | `ggeom-pred-pow-eleven-sub-one` — n minus one divides n to the 11 minus one. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus one divides n to the 11 minus one. Provable by exhibiting the cofactor and `ring`. |
 | `ggeom-pred-pow-five-sub-one` — n minus one divides n to the 5 minus one. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus one divides n to the 5 minus one. Provable by exhibiting the cofactor and `ring`. |
