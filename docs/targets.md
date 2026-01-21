@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 1206 proved · 1363 total prove-goals.**
+**154 open · 1207 proved · 1364 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -640,6 +640,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gpow-diff-six-pow-eight` — n minus 6 divides n to the 8 minus 6 to the 8. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 6 divides n to the 8 minus 6 to the 8. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-diff-six-pow-eighteen` — n minus 6 divides n to the 18 minus 6 to the 18. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 6 divides n to the 18 minus 6 to the 18. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-diff-six-pow-eleven` — n minus 6 divides n to the 11 minus 6 to the 11. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 6 divides n to the 11 minus 6 to the 11. Provable by exhibiting the cofactor and `ring`. |
+| `gpow-diff-six-pow-fifteen` — n minus 6 divides n to the 15 minus 6 to the 15. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 6 divides n to the 15 minus 6 to the 15. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-diff-six-pow-five` — n minus 6 divides n to the 5 minus 6 to the 5. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 6 divides n to the 5 minus 6 to the 5. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-diff-six-pow-four` — n minus 6 divides n to the 4 minus 6 to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 6 divides n to the 4 minus 6 to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-diff-six-pow-nine` — n minus 6 divides n to the 9 minus 6 to the 9. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n minus 6 divides n to the 9 minus 6 to the 9. Provable by exhibiting the cofactor and `ring`. |
