@@ -1,0 +1,8 @@
+𝔸5.1.run.gpow-diff-three-pow-sixteen.mac-158f.20260619t092912100245z-65f99f8f@2026-06-19
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260619t092912100245z-65f99f8f; goal≜gpow-diff-three-pow-sixteen; agent≜mac-158f; outcome≜proved}
+⟦Π:Provenance⟧{solver≜ohdearquant; provider≜claude; model≜template-ring-cofactor}
+⟦Γ:Goal⟧{goal≜gpow-diff-three-pow-sixteen}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜0; ended≜2026-06-19T09:29:12Z}
+⟦Σ:Artifact⟧{sha≜8f04d64cbc4703de424a081a5785944910f60652348ff988fe31f8c85cb42723}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
