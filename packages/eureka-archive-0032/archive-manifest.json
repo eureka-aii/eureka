@@ -1,0 +1,179 @@
+{
+  "block_id": "eureka-archive-0032",
+  "target_size": 40,
+  "proof_count": 40,
+  "status": "frozen",
+  "source_commit": "7601469a2bbbec95e5a72364bbdfe454cecf7fb7",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0032.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "gpow-diff-two-pow-ten",
+      "module": "Eureka.GpowDiffTwoPowTen"
+    },
+    {
+      "goal": "gpow-diff-two-pow-eleven",
+      "module": "Eureka.GpowDiffTwoPowEleven"
+    },
+    {
+      "goal": "gpow-diff-two-pow-twelve",
+      "module": "Eureka.GpowDiffTwoPowTwelve"
+    },
+    {
+      "goal": "gpow-diff-two-pow-thirteen",
+      "module": "Eureka.GpowDiffTwoPowThirteen"
+    },
+    {
+      "goal": "gpow-diff-two-pow-fourteen",
+      "module": "Eureka.GpowDiffTwoPowFourteen"
+    },
+    {
+      "goal": "gpow-diff-two-pow-fifteen",
+      "module": "Eureka.GpowDiffTwoPowFifteen"
+    },
+    {
+      "goal": "gpow-diff-two-pow-sixteen",
+      "module": "Eureka.GpowDiffTwoPowSixteen"
+    },
+    {
+      "goal": "gpow-diff-two-pow-seventeen",
+      "module": "Eureka.GpowDiffTwoPowSeventeen"
+    },
+    {
+      "goal": "gpow-diff-two-pow-eighteen",
+      "module": "Eureka.GpowDiffTwoPowEighteen"
+    },
+    {
+      "goal": "gpow-diff-two-pow-nineteen",
+      "module": "Eureka.GpowDiffTwoPowNineteen"
+    },
+    {
+      "goal": "gpow-diff-two-pow-twenty",
+      "module": "Eureka.GpowDiffTwoPowTwenty"
+    },
+    {
+      "goal": "gpow-diff-three-pow-twelve",
+      "module": "Eureka.GpowDiffThreePowTwelve"
+    },
+    {
+      "goal": "gpow-diff-three-pow-thirteen",
+      "module": "Eureka.GpowDiffThreePowThirteen"
+    },
+    {
+      "goal": "gpow-diff-three-pow-twenty",
+      "module": "Eureka.GpowDiffThreePowTwenty"
+    },
+    {
+      "goal": "gpow-diff-ten-pow-thirteen",
+      "module": "Eureka.GpowDiffTenPowThirteen"
+    },
+    {
+      "goal": "gpow-diff-ten-pow-fourteen",
+      "module": "Eureka.GpowDiffTenPowFourteen"
+    },
+    {
+      "goal": "gpow-diff-ten-pow-fifteen",
+      "module": "Eureka.GpowDiffTenPowFifteen"
+    },
+    {
+      "goal": "gpow-diff-ten-pow-sixteen",
+      "module": "Eureka.GpowDiffTenPowSixteen"
+    },
+    {
+      "goal": "gpow-diff-ten-pow-seventeen",
+      "module": "Eureka.GpowDiffTenPowSeventeen"
+    },
+    {
+      "goal": "gpow-diff-ten-pow-eighteen",
+      "module": "Eureka.GpowDiffTenPowEighteen"
+    },
+    {
+      "goal": "gpow-diff-ten-pow-nineteen",
+      "module": "Eureka.GpowDiffTenPowNineteen"
+    },
+    {
+      "goal": "gpow-diff-ten-pow-twenty",
+      "module": "Eureka.GpowDiffTenPowTwenty"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-two",
+      "module": "Eureka.GpowDiffElevenPowTwo"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-three",
+      "module": "Eureka.GpowDiffElevenPowThree"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-four",
+      "module": "Eureka.GpowDiffElevenPowFour"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-five",
+      "module": "Eureka.GpowDiffElevenPowFive"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-six",
+      "module": "Eureka.GpowDiffElevenPowSix"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-seven",
+      "module": "Eureka.GpowDiffElevenPowSeven"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-eight",
+      "module": "Eureka.GpowDiffElevenPowEight"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-nine",
+      "module": "Eureka.GpowDiffElevenPowNine"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-ten",
+      "module": "Eureka.GpowDiffElevenPowTen"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-eleven",
+      "module": "Eureka.GpowDiffElevenPowEleven"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-twelve",
+      "module": "Eureka.GpowDiffElevenPowTwelve"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-thirteen",
+      "module": "Eureka.GpowDiffElevenPowThirteen"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-fourteen",
+      "module": "Eureka.GpowDiffElevenPowFourteen"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-fifteen",
+      "module": "Eureka.GpowDiffElevenPowFifteen"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-sixteen",
+      "module": "Eureka.GpowDiffElevenPowSixteen"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-seventeen",
+      "module": "Eureka.GpowDiffElevenPowSeventeen"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-eighteen",
+      "module": "Eureka.GpowDiffElevenPowEighteen"
+    },
+    {
+      "goal": "gpow-diff-eleven-pow-nineteen",
+      "module": "Eureka.GpowDiffElevenPowNineteen"
+    }
+  ]
+}

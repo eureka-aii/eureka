@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gpow-diff-two-pow-fourteen
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gpow-diff-two-pow-fourteen.md
+  src≜packages/eureka-archive-0032/backlog/gpow-diff-two-pow-fourteen.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gpow-diff-two-pow-fourteen.lean
+  lean≜packages/eureka-archive-0032/goals/gpow-diff-two-pow-fourteen.lean
   sha≜fd6684ff891a7d06158ea72badb031e3f5bb7f8046bfa6b1c79e1a90c713b501
   aff≜0
 }
