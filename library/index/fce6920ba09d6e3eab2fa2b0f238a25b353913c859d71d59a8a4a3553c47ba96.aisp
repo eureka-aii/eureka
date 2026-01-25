@@ -1,0 +1,8 @@
+𝔸5.1.lemma.fce6920ba09d@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜fce6920ba09d6e3eab2fa2b0f238a25b353913c859d71d59a8a4a3553c47ba96; goal≜sum-decagonal-closed-form; name≜sum_decagonal_closed_form}
+⟦Σ:Source⟧{src≜goals/sum-decagonal-closed-form.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
