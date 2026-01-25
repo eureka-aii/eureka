@@ -1,0 +1,8 @@
+𝔸5.1.lemma.c4ab94c3a8cb@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜c4ab94c3a8cb64a0e552c9b7f853dd2796b634536350352f08b8fd77c63bf69b; goal≜prime-pow-eight-mod-480; name≜prime_pow_eight_mod_480}
+⟦Σ:Source⟧{src≜goals/prime-pow-eight-mod-480.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
