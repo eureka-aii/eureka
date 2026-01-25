@@ -1,0 +1,8 @@
+𝔸5.1.lemma.798777ff6942@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜798777ff69424d563027dfcc8798af4824a0fdd4993b27aee86825d0e3c99259; goal≜sum-icc-eight-k-div-odd-sq-pair-telescope; name≜sum_icc_eight_k_div_odd_sq_pair_telescope}
+⟦Σ:Source⟧{src≜goals/sum-icc-eight-k-div-odd-sq-pair-telescope.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
