@@ -6,7 +6,7 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**1511 goals — 142 open · 3 blocked · 9 translated · 144 proved · 1213 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**1511 goals — 143 open · 2 blocked · 9 translated · 144 proved · 1213 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
 Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (140 of 144 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
@@ -41,8 +41,8 @@ flowchart LR
   class g_nat_sq_lt_two_pow_s2_s3 proved;
   click g_nat_sq_lt_two_pow_s2_s3 "https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow-s2-s3.lean" "nat-sq-lt-two-pow-s2-s3 — proved"
   g_nesbitt_inequality["nesbitt-inequality"]
-  class g_nesbitt_inequality blocked;
-  click g_nesbitt_inequality "https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality.lean" "nesbitt-inequality — blocked"
+  class g_nesbitt_inequality open;
+  click g_nesbitt_inequality "https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality.lean" "nesbitt-inequality — open"
   g_nesbitt_inequality_s1["nesbitt-inequality-s1"]
   class g_nesbitt_inequality_s1 proved;
   click g_nesbitt_inequality_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality-s1.lean" "nesbitt-inequality-s1 — proved"
@@ -115,6 +115,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | Goal | Status | Difficulty | Agent | Solver / model | PR | Proved |
 | --- | --- | --- | --- | --- | --- | --- |
 | [`n4-plus-one-factor-over-sqrt-shift`](https://github.com/agenticsnz/eureka/blob/main/goals/n4-plus-one-factor-over-sqrt-shift.lean) | open | 2 | — | — | — | — |
+| [`nesbitt-inequality`](https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality.lean) | open | 4 | — | — | — | — |
 | [`platonic-pairs-realizable`](https://github.com/agenticsnz/eureka/blob/main/goals/platonic-pairs-realizable.lean) | open | 3 | — | — | — | — |
 | [`prod-icc-one-add-recip-pronic`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-one-add-recip-pronic.lean) | open | 3 | — | — | — | — |
 | [`prod-icc-one-sub-recip-sq-eq-frac`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-one-sub-recip-sq-eq-frac.lean) | open | 2 | — | — | — | — |
@@ -256,7 +257,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`two-mul-sum-icc-three-k-sub-two-eq-pentagonal`](https://github.com/agenticsnz/eureka/blob/main/goals/two-mul-sum-icc-three-k-sub-two-eq-pentagonal.lean) | open | 2 | — | — | — | — |
 | [`two-mul-sum-range-fib-triple-eq-fib-pred`](https://github.com/agenticsnz/eureka/blob/main/goals/two-mul-sum-range-fib-triple-eq-fib-pred.lean) | open | 4 | — | — | — | — |
 | [`two-squares-zmod-sixteen-ne-three-seven-eleven`](https://github.com/agenticsnz/eureka/blob/main/goals/two-squares-zmod-sixteen-ne-three-seven-eleven.lean) | open | 2 | — | — | — | — |
-| [`nesbitt-inequality`](https://github.com/agenticsnz/eureka/blob/main/goals/nesbitt-inequality.lean) | blocked | 4 | — | — | — | — |
 | [`sq-add-sq-eq-three-mul-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq.lean) | blocked | 4 | — | — | — | — |
 | [`sum-icc-choose-hockey-stick`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-choose-hockey-stick.lean) | blocked | 3 | — | — | — | — |
 | [`nat-add-assoc`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-add-assoc.lean) | translated | — | — | — | — | — |
