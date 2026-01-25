@@ -1,0 +1,8 @@
+𝔸5.1.lemma.ddd5a2a420e5@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜ddd5a2a420e56eab0e050f7e4add127fe2efe464f662926870c33d0d1b6a3084; goal≜quartic-n4-plus-four-composite; name≜quartic_n4_plus_four_composite_witness}
+⟦Σ:Source⟧{src≜goals/quartic-n4-plus-four-composite.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
