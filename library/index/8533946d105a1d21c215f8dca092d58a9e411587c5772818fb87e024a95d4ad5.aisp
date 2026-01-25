@@ -1,0 +1,8 @@
+𝔸5.1.lemma.8533946d105a@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜8533946d105a1d21c215f8dca092d58a9e411587c5772818fb87e024a95d4ad5; goal≜prod-icc-k-mul-add-two-div-succ-sq-telescope; name≜prod_icc_k_mul_add_two_div_succ_sq_telescope}
+⟦Σ:Source⟧{src≜goals/prod-icc-k-mul-add-two-div-succ-sq-telescope.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
