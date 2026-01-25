@@ -1,0 +1,8 @@
+𝔸5.1.lemma.8ad9f7bc039a@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜8ad9f7bc039a8d755caf4ce1346dc0eb73276b9a77385d9492199a5313e893d7; goal≜prod-one-sub-inv-sq-telescope; name≜prod_one_sub_inv_sq}
+⟦Σ:Source⟧{src≜goals/prod-one-sub-inv-sq-telescope.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
