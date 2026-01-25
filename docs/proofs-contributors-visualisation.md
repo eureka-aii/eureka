@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**1511 goals — 145 open · 3 blocked · 9 translated · 141 proved · 1213 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**1511 goals — 144 open · 3 blocked · 9 translated · 142 proved · 1213 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (137 of 141 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (138 of 142 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -98,11 +98,11 @@ flowchart LR
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s1
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s2
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s3
-  cluster_open(["open · 141"])
+  cluster_open(["open · 140"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 128"])
+  cluster_proved(["proved · 129"])
   class cluster_proved proved;
   cluster_archived(["archived · 1213"])
   class cluster_archived unknown;
@@ -117,7 +117,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`n4-plus-one-factor-over-sqrt-shift`](https://github.com/agenticsnz/eureka/blob/main/goals/n4-plus-one-factor-over-sqrt-shift.lean) | open | 2 | — | — | — | — |
 | [`platonic-pairs-realizable`](https://github.com/agenticsnz/eureka/blob/main/goals/platonic-pairs-realizable.lean) | open | 3 | — | — | — | — |
 | [`prod-icc-k-mul-add-two-div-succ-sq-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-k-mul-add-two-div-succ-sq-telescope.lean) | open | 3 | — | — | — | — |
-| [`prod-icc-k-mul-add-two-div-succ-sq-telescope-half`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-k-mul-add-two-div-succ-sq-telescope-half.lean) | open | 2 | — | — | — | — |
 | [`prod-icc-one-add-recip-k-sq-sub-one-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-one-add-recip-k-sq-sub-one-telescope.lean) | open | 3 | — | — | — | — |
 | [`prod-icc-one-add-recip-pronic`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-one-add-recip-pronic.lean) | open | 3 | — | — | — | — |
 | [`prod-icc-one-sub-recip-sq-eq-frac`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-one-sub-recip-sq-eq-frac.lean) | open | 2 | — | — | — | — |
@@ -407,6 +406,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`pow-five-add-pow-five-ge-quartic-mul`](https://github.com/agenticsnz/eureka/blob/main/goals/pow-five-add-pow-five-ge-quartic-mul.lean) | proved | 3 | ruvnet | ruvnet | [#3006](https://github.com/agenticsnz/eureka/pull/3006) | 2026-06-20 |
 | [`prime-pow-eight-mod-480`](https://github.com/agenticsnz/eureka/blob/main/goals/prime-pow-eight-mod-480.lean) | proved | 4 | ruvnet | ruvnet | [#3007](https://github.com/agenticsnz/eureka/pull/3007) | 2026-06-20 |
 | [`prime-pow-six-mod-504`](https://github.com/agenticsnz/eureka/blob/main/goals/prime-pow-six-mod-504.lean) | proved | 4 | ruvnet | ruvnet | [#3008](https://github.com/agenticsnz/eureka/pull/3008) | 2026-06-20 |
+| [`prod-icc-k-mul-add-two-div-succ-sq-telescope-half`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-k-mul-add-two-div-succ-sq-telescope-half.lean) | proved | 2 | ruvnet | ruvnet | [#3010](https://github.com/agenticsnz/eureka/pull/3010) | 2026-06-20 |
 | [`prod-icc-k-sq-div-pred-mul-succ-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-k-sq-div-pred-mul-succ-telescope.lean) | proved | 2 | ruvnet | ruvnet | [#3011](https://github.com/agenticsnz/eureka/pull/3011) | 2026-06-20 |
 | [`prod-icc-one-add-recip-eq-succ`](https://github.com/agenticsnz/eureka/blob/main/goals/prod-icc-one-add-recip-eq-succ.lean) | proved | 2 | ruvnet | ruvnet | [#3012](https://github.com/agenticsnz/eureka/pull/3012) | 2026-06-20 |
 | [`sq-add-sq-eq-three-mul-sq-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s1.lean) | proved | 1 | p3-b1 | cgbarlow · `opus` | [#323](https://github.com/agenticsnz/eureka/pull/323) | 2026-06-13 |
