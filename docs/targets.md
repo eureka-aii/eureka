@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**154 open · 1327 proved · 1484 total prove-goals.**
+**154 open · 1328 proved · 1485 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -794,6 +794,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gpow-sum-four-pow-eleven` — n plus 4 divides n to the 11 plus 4 to the 11. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n plus 4 divides n to the 11 plus 4 to the 11. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-sum-four-pow-fifteen` — n plus 4 divides n to the 15 plus 4 to the 15. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n plus 4 divides n to the 15 plus 4 to the 15. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-sum-four-pow-five` — n plus 4 divides n to the 5 plus 4 to the 5. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n plus 4 divides n to the 5 plus 4 to the 5. Provable by exhibiting the cofactor and `ring`. |
+| `gpow-sum-four-pow-four` — n plus 4 divides n to the 4 minus 4 to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n plus 4 divides n to the 4 minus 4 to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gpow-sum-four-pow-fourteen` — n plus 4 divides n to the 14 minus 4 to the 14. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n plus 4 divides n to the 14 minus 4 to the 14. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-five-add-pow-four` — n to the 1 divides n to the 5 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 5 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-five-add-pow-one` — n to the 1 divides n to the 5 plus n to the 1. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 5 plus n to the 1. Provable by exhibiting the cofactor and `ring`. |
