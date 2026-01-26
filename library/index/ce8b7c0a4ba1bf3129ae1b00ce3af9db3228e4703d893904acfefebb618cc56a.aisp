@@ -1,0 +1,8 @@
+𝔸5.1.lemma.ce8b7c0a4ba1@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜ce8b7c0a4ba1bf3129ae1b00ce3af9db3228e4703d893904acfefebb618cc56a; goal≜sum-id-mul-triangular-closed-form; name≜sum_id_mul_triangular_closed_form}
+⟦Σ:Source⟧{src≜goals/sum-id-mul-triangular-closed-form.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜cgbarlow; agent≜1367ab40f0b1-e413; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜493}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
