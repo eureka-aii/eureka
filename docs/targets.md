@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**117 open · 1424 proved · 1543 total prove-goals.**
+**117 open · 1425 proved · 1544 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -842,6 +842,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-two-pow-six-add-pow-two` — n to the 2 divides n to the 6 plus n to the 2. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 6 plus n to the 2. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-three-add-pow-two` — n to the 2 divides n to the 3 plus n to the 2. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 3 plus n to the 2. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-104-pow-eighteen-sub-pow-six` — 104 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 104 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 104` case check. |
+| `gzmod-104-pow-fifteen-sub-pow-three` — 104 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 104 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 104` case check. |
 | `gzmod-104-pow-seventeen-sub-pow-five` — 104 divides n to the 17 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 104 divides n to the 17 minus n to the 5, for every integer n. Provable by a finite `ZMod 104` case check. |
 | `gzmod-12-pow-28-sub-pow-two` — 12 divides n to the 28 minus n to the 2, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 12 divides n to the 28 minus n to the 2, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-12-pow-36-sub-pow-two` — 12 divides n to the 36 minus n to the 2, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 12 divides n to the 36 minus n to the 2, for every integer n. Provable by exhibiting the cofactor and `ring`. |
