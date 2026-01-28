@@ -1,0 +1,9 @@
+𝔸5.1.run.sq-add-sq-eq-three-mul-sq-s4-s1.1367ab40f0b1-e413.20260620t101949903205z-c9580976@2026-06-20
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260620t101949903205z-c9580976; goal≜sq-add-sq-eq-three-mul-sq-s4-s1; agent≜1367ab40f0b1-e413; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜max}
+⟦Γ:Goal⟧{goal≜sq-add-sq-eq-three-mul-sq-s4-s1}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜501; ended≜2026-06-20T10:19:49Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜- Eureka.GpowDiffTwelvePowFive - Eureka.GpowSumFourPowSeven - Eureka.GbinomConsecSevenFactDvd - Eureka.GpowSumOnePowEighteen - Eureka.GpowSumOnePowEleven - Eureka.PlatonicPairsRealizable - Eureka.GpowSumFourPowSixteen - Eureka.GpowSumFourPowThree - Eureka.GbinomConsecSix}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
