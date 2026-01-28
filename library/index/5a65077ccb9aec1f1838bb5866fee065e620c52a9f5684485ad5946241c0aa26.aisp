@@ -1,0 +1,8 @@
+𝔸5.1.lemma.5a65077ccb9a@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜5a65077ccb9aec1f1838bb5866fee065e620c52a9f5684485ad5946241c0aa26; goal≜sum-icc-recip-step-four-pair-eq-n-div; name≜sum_icc_recip_step_four_pair_eq_n_div}
+⟦Σ:Source⟧{src≜goals/sum-icc-recip-step-four-pair-eq-n-div.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜adam91holt; agent≜codex-0005; provider≜codex; effort≜medium; attempts≜1; solve_s≜194}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
