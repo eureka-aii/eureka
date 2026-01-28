@@ -1,0 +1,8 @@
+𝔸5.1.lemma.17210d659d08@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜17210d659d084748a523730e5f8c51e3910e10920e3b6bdf2402a1814112497c; goal≜sum-icc-k-sq-add-one-mul-factorial-eq-pronic-factorial; name≜sum_icc_k_sq_add_one_mul_factorial_eq_pronic_factorial}
+⟦Σ:Source⟧{src≜goals/sum-icc-k-sq-add-one-mul-factorial-eq-pronic-factorial.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜adam91holt; agent≜codex-0002; provider≜codex; effort≜medium; attempts≜1; solve_s≜167}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
