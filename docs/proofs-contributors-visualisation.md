@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**1571 goals — 105 open · 3 blocked · 9 translated · 207 proved · 1247 archived.** 6 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**1571 goals — 104 open · 3 blocked · 9 translated · 208 proved · 1247 archived.** 6 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (203 of 207 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (204 of 208 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -65,8 +65,8 @@ flowchart LR
   class g_sq_add_sq_eq_three_mul_sq_s4_s3 blocked;
   click g_sq_add_sq_eq_three_mul_sq_s4_s3 "https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3.lean" "sq-add-sq-eq-three-mul-sq-s4-s3 — blocked"
   g_sq_add_sq_eq_three_mul_sq_s4_s3_s1["sq-add-sq-eq-three-mul-sq-s4-s3-s1"]
-  class g_sq_add_sq_eq_three_mul_sq_s4_s3_s1 open;
-  click g_sq_add_sq_eq_three_mul_sq_s4_s3_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3-s1.lean" "sq-add-sq-eq-three-mul-sq-s4-s3-s1 — open"
+  class g_sq_add_sq_eq_three_mul_sq_s4_s3_s1 proved;
+  click g_sq_add_sq_eq_three_mul_sq_s4_s3_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3-s1.lean" "sq-add-sq-eq-three-mul-sq-s4-s3-s1 — proved"
   g_sq_add_sq_eq_three_mul_sq_s4_s3_s2["sq-add-sq-eq-three-mul-sq-s4-s3-s2"]
   class g_sq_add_sq_eq_three_mul_sq_s4_s3_s2 open;
   click g_sq_add_sq_eq_three_mul_sq_s4_s3_s2 "https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3-s2.lean" "sq-add-sq-eq-three-mul-sq-s4-s3-s2 — open"
@@ -128,7 +128,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sextic-x6-plus-x3-plus-one-composite-shift`](https://github.com/agenticsnz/eureka/blob/main/goals/sextic-x6-plus-x3-plus-one-composite-shift.lean) | open | 2 | — | — | — | — |
 | [`sq-add-sq-eq-three-mul-sq-s4-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s1.lean) | open | 1 | — | — | — | — |
 | [`sq-add-sq-eq-three-mul-sq-s4-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s2.lean) | open | 1 | — | — | — | — |
-| [`sq-add-sq-eq-three-mul-sq-s4-s3-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3-s1.lean) | open | 1 | — | — | — | — |
 | [`sq-add-sq-eq-three-mul-sq-s4-s3-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3-s2.lean) | open | 1 | — | — | — | — |
 | [`sq-add-sq-eq-three-mul-sq-s4-s3-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3-s3.lean) | open | 1 | — | — | — | — |
 | [`sum-icc-choose-hockey-stick`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-choose-hockey-stick.lean) | open | 3 | — | — | — | — |
@@ -423,6 +422,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sq-add-sq-eq-three-mul-sq-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s1.lean) | proved | 1 | p3-b1 | cgbarlow · `opus` | [#323](https://github.com/agenticsnz/eureka/pull/323) | 2026-06-13 |
 | [`sq-add-sq-eq-three-mul-sq-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s2.lean) | proved | 1 | p3-b1 | cgbarlow · `opus` | [#332](https://github.com/agenticsnz/eureka/pull/332) | 2026-06-13 |
 | [`sq-add-sq-eq-three-mul-sq-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s3.lean) | proved | 1 | p3-a1 | cgbarlow · `opus` | [#330](https://github.com/agenticsnz/eureka/pull/330) | 2026-06-13 |
+| [`sq-add-sq-eq-three-mul-sq-s4-s3-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3-s1.lean) | proved | 1 | oma-2-c05e-b23d | perttu | [#3226](https://github.com/agenticsnz/eureka/pull/3226) | 2026-06-20 |
 | [`sq-add-sq-eq-three-mul-sq-s4-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s4.lean) | proved | 1 | oma-2-c05e-b23d | perttu | [#3198](https://github.com/agenticsnz/eureka/pull/3198) | 2026-06-20 |
 | [`sum-heptagonal-numbers-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-heptagonal-numbers-closed-form.lean) | proved | 2 | ruvnet | ruvnet | [#3054](https://github.com/agenticsnz/eureka/pull/3054) | 2026-06-20 |
 | [`sum-hexagonal-numbers-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-hexagonal-numbers-closed-form.lean) | proved | 3 | ruvnet | ruvnet | [#3055](https://github.com/agenticsnz/eureka/pull/3055) | 2026-06-20 |
