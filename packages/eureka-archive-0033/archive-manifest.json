@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0033",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "713c5e19892bf20837b3c63e32d908ddd0e32b0f",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0033.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "nesbitt-inequality-s3",
+      "module": "Eureka.NesbittInequalityS3"
+    },
+    {
+      "goal": "nesbitt-inequality-s4",
+      "module": "Eureka.NesbittInequalityS4"
+    },
+    {
+      "goal": "nesbitt-inequality-s2",
+      "module": "Eureka.NesbittInequalityS2"
+    },
+    {
+      "goal": "nesbitt-inequality-s1",
+      "module": "Eureka.NesbittInequalityS1"
+    },
+    {
+      "goal": "nesbitt-inequality",
+      "module": "Eureka.NesbittInequality"
+    },
+    {
+      "goal": "platonic-pairs-realizable",
+      "module": "Eureka.PlatonicPairsRealizable"
+    },
+    {
+      "goal": "pow-five-add-pow-five-ge-quartic-mul",
+      "module": "Eureka.PowFiveAddPowFiveGeQuarticMul"
+    },
+    {
+      "goal": "prod-one-sub-inv-sq-telescope",
+      "module": "Eureka.ProdOneSubInvSqTelescope"
+    },
+    {
+      "goal": "quartic-plus-four-not-prime",
+      "module": "Eureka.QuarticPlusFourNotPrime"
+    },
+    {
+      "goal": "realization-edge-relation",
+      "module": "Eureka.RealizationEdgeRelation"
+    },
+    {
+      "goal": "sum-one-div-four-k-plus-one-mul-four-k-plus-five",
+      "module": "Eureka.SumOneDivFourKPlusOneMulFourKPlusFive"
+    },
+    {
+      "goal": "sum-one-div-succ-mul-add-four-telescope",
+      "module": "Eureka.SumOneDivSuccMulAddFourTelescope"
+    },
+    {
+      "goal": "hexagonal-eq-triangular-odd-index",
+      "module": "Eureka.HexagonalEqTriangularOddIndex"
+    },
+    {
+      "goal": "nicomachus-sum-cubes-eq-sum-id-sq",
+      "module": "Eureka.NicomachusSumCubesEqSumIdSq"
+    },
+    {
+      "goal": "prime-pow-eight-mod-480",
+      "module": "Eureka.PrimePowEightMod480"
+    },
+    {
+      "goal": "prime-pow-six-mod-504",
+      "module": "Eureka.PrimePowSixMod504"
+    },
+    {
+      "goal": "prod-icc-k-mul-add-two-div-succ-sq-telescope",
+      "module": "Eureka.ProdIccKMulAddTwoDivSuccSqTelescope"
+    },
+    {
+      "goal": "prod-icc-k-mul-add-two-div-succ-sq-telescope-half",
+      "module": "Eureka.ProdIccKMulAddTwoDivSuccSqTelescopeHalf"
+    },
+    {
+      "goal": "prod-icc-k-sq-div-pred-mul-succ-telescope",
+      "module": "Eureka.ProdIccKSqDivPredMulSuccTelescope"
+    },
+    {
+      "goal": "prod-icc-one-add-recip-eq-succ",
+      "module": "Eureka.ProdIccOneAddRecipEqSucc"
+    },
+    {
+      "goal": "prod-icc-one-add-recip-k-sq-sub-one-telescope",
+      "module": "Eureka.ProdIccOneAddRecipKSqSubOneTelescope"
+    },
+    {
+      "goal": "prod-icc-one-add-recip-pronic",
+      "module": "Eureka.ProdIccOneAddRecipPronic"
+    },
+    {
+      "goal": "prod-icc-one-sub-recip-sq-eq-frac",
+      "module": "Eureka.ProdIccOneSubRecipSqEqFrac"
+    },
+    {
+      "goal": "prod-icc-one-sub-two-div-pronic",
+      "module": "Eureka.ProdIccOneSubTwoDivPronic"
+    },
+    {
+      "goal": "prod-icc-succ-add-three-div-self-eq-binom-shift",
+      "module": "Eureka.ProdIccSuccAddThreeDivSelfEqBinomShift"
+    },
+    {
+      "goal": "prod-icc-succ-sq-div-k-mul-add-two-telescope",
+      "module": "Eureka.ProdIccSuccSqDivKMulAddTwoTelescope"
+    },
+    {
+      "goal": "quartic-n4-plus-four-composite",
+      "module": "Eureka.QuarticN4PlusFourComposite"
+    },
+    {
+      "goal": "quartic-n4-plus-four-not-prime",
+      "module": "Eureka.QuarticN4PlusFourNotPrime"
+    },
+    {
+      "goal": "sophie-germain-plus-factor-dvd",
+      "module": "Eureka.SophieGermainPlusFactorDvd"
+    },
+    {
+      "goal": "sq-mod-five-ne-two-three",
+      "module": "Eureka.SqModFiveNeTwoThree"
+    },
+    {
+      "goal": "sq-mod-ten-ne-two-three-seven-eight",
+      "module": "Eureka.SqModTenNeTwoThreeSevenEight"
+    },
+    {
+      "goal": "sum-centered-triangular-closed-form",
+      "module": "Eureka.SumCenteredTriangularClosedForm"
+    },
+    {
+      "goal": "sum-decagonal-closed-form",
+      "module": "Eureka.SumDecagonalClosedForm"
+    },
+    {
+      "goal": "sum-heptagonal-closed-form",
+      "module": "Eureka.SumHeptagonalClosedForm"
+    }
+  ]
+}
