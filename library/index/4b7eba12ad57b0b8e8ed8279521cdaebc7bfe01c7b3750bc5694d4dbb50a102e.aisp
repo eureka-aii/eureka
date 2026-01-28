@@ -1,0 +1,8 @@
+𝔸5.1.lemma.4b7eba12ad57@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜4b7eba12ad57b0b8e8ed8279521cdaebc7bfe01c7b3750bc5694d4dbb50a102e; goal≜sum-pronic-eq-thrice-tetrahedral; name≜sum_pronic_eq_thrice_tetrahedral}
+⟦Σ:Source⟧{src≜goals/sum-pronic-eq-thrice-tetrahedral.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
