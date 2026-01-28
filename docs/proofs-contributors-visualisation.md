@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**1568 goals — 109 open · 3 blocked · 9 translated · 200 proved · 1247 archived.** 6 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**1568 goals — 108 open · 3 blocked · 9 translated · 201 proved · 1247 archived.** 6 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (196 of 200 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (197 of 201 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -107,11 +107,11 @@ flowchart LR
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s1
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s2
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s3
-  cluster_open(["open · 103"])
+  cluster_open(["open · 102"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 187"])
+  cluster_proved(["proved · 188"])
   class cluster_proved proved;
   cluster_archived(["archived · 1247"])
   class cluster_archived unknown;
@@ -132,7 +132,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sq-add-sq-eq-three-mul-sq-s4-s3-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3-s2.lean) | open | 1 | — | — | — | — |
 | [`sq-add-sq-eq-three-mul-sq-s4-s3-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4-s3-s3.lean) | open | 1 | — | — | — | — |
 | [`sum-icc-choose-hockey-stick`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-choose-hockey-stick.lean) | open | 3 | — | — | — | — |
-| [`sum-icc-k-sq-add-one-mul-factorial-eq-pronic-factorial`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-k-sq-add-one-mul-factorial-eq-pronic-factorial.lean) | open | 2 | — | — | — | — |
 | [`sum-product-consecutive-odds-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-product-consecutive-odds-closed-form.lean) | open | 2 | — | — | — | — |
 | [`sum-pronic-eq-thrice-tetrahedral`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-pronic-eq-thrice-tetrahedral.lean) | open | 2 | — | — | — | — |
 | [`sum-range-catalan-mul-catalan-eq-catalan-succ`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-catalan-mul-catalan-eq-catalan-succ.lean) | open | 3 | — | — | — | — |
@@ -434,6 +433,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-icc-four-div-four-k-sub-one-four-k-add-three-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-four-div-four-k-sub-one-four-k-add-three-telescope.lean) | proved | 2 | codex-0001 | adam91holt | [#3106](https://github.com/agenticsnz/eureka/pull/3106) | 2026-06-20 |
 | [`sum-icc-id-mul-two-pow-pred`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-id-mul-two-pow-pred.lean) | proved | 2 | thebeast-ace7 | adam91holt | [#3110](https://github.com/agenticsnz/eureka/pull/3110) | 2026-06-20 |
 | [`sum-icc-k-sq-add-one-mul-factorial-eq-prod`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-k-sq-add-one-mul-factorial-eq-prod.lean) | proved | 3 | codex-0001 | adam91holt | [#3172](https://github.com/agenticsnz/eureka/pull/3172) | 2026-06-20 |
+| [`sum-icc-k-sq-add-one-mul-factorial-eq-pronic-factorial`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-k-sq-add-one-mul-factorial-eq-pronic-factorial.lean) | proved | 2 | codex-0002 | adam91holt | [#3180](https://github.com/agenticsnz/eureka/pull/3180) | 2026-06-20 |
 | [`sum-icc-k-sub-one-div-factorial-eq-one-sub`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-k-sub-one-div-factorial-eq-one-sub.lean) | proved | 3 | thebeast-ace7 | adam91holt | [#3184](https://github.com/agenticsnz/eureka/pull/3184) | 2026-06-20 |
 | [`sum-icc-recip-step-four-pair-eq-n-div`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-recip-step-four-pair-eq-n-div.lean) | proved | 2 | codex-0005 | adam91holt | [#3196](https://github.com/agenticsnz/eureka/pull/3196) | 2026-06-20 |
 | [`sum-icc-three-k-sub-one-mul-two-pow-pred-closed`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-three-k-sub-one-mul-two-pow-pred-closed.lean) | proved | 2 | codex-0005 | adam91holt | [#3202](https://github.com/agenticsnz/eureka/pull/3202) | 2026-06-20 |
