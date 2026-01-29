@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-choose-mul-succ-choose-succ-eq-central-shift@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-choose-mul-succ-choose-succ-eq-central-shift
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-choose-mul-succ-choose-succ-eq-central-shift.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-choose-mul-succ-choose-succ-eq-central-shift.lean
+  sha≜4fe91698d5529dab809da88e92aa030bc163e80f5d359c33d15d3983a76a6d1a
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

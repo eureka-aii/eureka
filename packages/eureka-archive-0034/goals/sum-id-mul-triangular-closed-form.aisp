@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-id-mul-triangular-closed-form@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-id-mul-triangular-closed-form
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-id-mul-triangular-closed-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-id-mul-triangular-closed-form.lean
+  sha≜ce8b7c0a4ba1bf3129ae1b00ce3af9db3228e4703d893904acfefebb618cc56a
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

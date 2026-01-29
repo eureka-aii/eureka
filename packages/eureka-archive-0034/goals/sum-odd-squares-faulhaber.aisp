@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-odd-squares-faulhaber@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-odd-squares-faulhaber
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-odd-squares-faulhaber.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-odd-squares-faulhaber.lean
+  sha≜232df4935f13e28be9567f0a4a83ef4299f44bfd34e38df5dc3dbca73457d865
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
