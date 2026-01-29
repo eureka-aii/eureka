@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**1597 goals — 88 open · 3 blocked · 9 translated · 216 proved · 1281 archived.** 6 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**1597 goals — 87 open · 3 blocked · 9 translated · 217 proved · 1281 archived.** 6 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (212 of 216 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (213 of 217 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The solver shows the recorded AISP login where present, otherwise the merging GitHub user; the model comes from recorded provenance only — never guessed (ADR-023).
 
 ## Dependency lineage
 
@@ -107,11 +107,11 @@ flowchart LR
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s1
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s2
   g_sum_icc_choose_hockey_stick --> g_sum_icc_choose_hockey_stick_s3
-  cluster_open(["open · 83"])
+  cluster_open(["open · 82"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 202"])
+  cluster_proved(["proved · 203"])
   class cluster_proved proved;
   cluster_archived(["archived · 1281"])
   class cluster_archived unknown;
@@ -133,7 +133,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-icc-choose-hockey-stick`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-icc-choose-hockey-stick.lean) | open | 3 | — | — | — | — |
 | [`sum-product-consecutive-odds-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-product-consecutive-odds-closed-form.lean) | open | 2 | — | — | — | — |
 | [`sum-range-fall-three-mul-choose`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fall-three-mul-choose.lean) | open | 4 | — | — | — | — |
-| [`sum-range-four-mul-add-one`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-four-mul-add-one.lean) | open | 2 | — | — | — | — |
 | [`sum-range-half-even-row-choose-eq`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-half-even-row-choose-eq.lean) | open | 3 | — | — | — | — |
 | [`sum-range-id-mul-add-two`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-id-mul-add-two.lean) | open | 3 | — | — | — | — |
 | [`sum-range-id-mul-choose-eq-half`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-id-mul-choose-eq-half.lean) | open | 3 | — | — | — | — |
@@ -439,6 +438,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-range-fib-sq-mul-two-eq`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fib-sq-mul-two-eq.lean) | proved | 3 | ruvnet | ruvnet | [#3277](https://github.com/agenticsnz/eureka/pull/3277) | 2026-06-20 |
 | [`sum-range-fib-two-mul-succ-eq-fib-pred`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-fib-two-mul-succ-eq-fib-pred.lean) | proved | 3 | ruvnet | ruvnet | [#3280](https://github.com/agenticsnz/eureka/pull/3280) | 2026-06-20 |
 | [`sum-range-four-consecutive-product`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-four-consecutive-product.lean) | proved | 3 | ruvnet | ruvnet | [#3283](https://github.com/agenticsnz/eureka/pull/3283) | 2026-06-20 |
+| [`sum-range-four-mul-add-one`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-four-mul-add-one.lean) | proved | 2 | ruvnet | ruvnet | [#3286](https://github.com/agenticsnz/eureka/pull/3286) | 2026-06-20 |
 | [`abc-nine-le-sum-times-pairsum`](https://github.com/agenticsnz/eureka/blob/main/goals/abc-nine-le-sum-times-pairsum.lean) | archived | 3 | claude-rmt-001 | chat-bit-01 | [#1148](https://github.com/agenticsnz/eureka/pull/1148) | 2026-06-17 |
 | [`abstract-regular-polyhedron-classification`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-classification.lean) | archived | 3 | — | — | — | 2026-06-13 |
 | [`abstract-regular-polyhedron-realizable-iff`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-realizable-iff.lean) | archived | 4 | claude-web | chat-bit-01 | [#2171](https://github.com/agenticsnz/eureka/pull/2171) | 2026-06-18 |
