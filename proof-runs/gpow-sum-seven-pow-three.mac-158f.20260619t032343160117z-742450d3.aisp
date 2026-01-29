@@ -1,0 +1,8 @@
+𝔸5.1.run.gpow-sum-seven-pow-three.mac-158f.20260619t032343160117z-742450d3@2026-06-19
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260619t032343160117z-742450d3; goal≜gpow-sum-seven-pow-three; agent≜mac-158f; outcome≜proved}
+⟦Π:Provenance⟧{solver≜ohdearquant; provider≜claude; model≜template-ring-cofactor}
+⟦Γ:Goal⟧{goal≜gpow-sum-seven-pow-three}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜0; ended≜2026-06-19T03:23:43Z}
+⟦Σ:Artifact⟧{sha≜04a48bf6ee52a89e589bdf7b31471bb28f48828f2b4386a7fada6520f9bfa44d}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
