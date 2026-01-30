@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-fib-two-mul-succ-eq-fib-pred@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-fib-two-mul-succ-eq-fib-pred
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-fib-two-mul-succ-eq-fib-pred.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-fib-two-mul-succ-eq-fib-pred.lean
+  sha≜fcd59cdfd9c7b25f09bf897a547b841a2e61dc11eddb333896cd196293c5ea31
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
