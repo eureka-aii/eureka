@@ -1,0 +1,8 @@
+𝔸5.1.lemma.cf13af6183fd@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜cf13af6183fd9789fb6d221a4a1fa3a6659daf803dea25e441d37c519bbe844a; goal≜sum-range-lower-triangle-choose-eq-two-pow; name≜sum_range_lower_triangle_choose_eq_two_pow}
+⟦Σ:Source⟧{src≜goals/sum-range-lower-triangle-choose-eq-two-pow.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
