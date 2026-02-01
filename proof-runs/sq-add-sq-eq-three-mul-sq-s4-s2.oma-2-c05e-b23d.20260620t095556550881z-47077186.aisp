@@ -1,0 +1,8 @@
+𝔸5.1.run.sq-add-sq-eq-three-mul-sq-s4-s2.oma-2-c05e-b23d.20260620t095556550881z-47077186@2026-06-20
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260620t095556550881z-47077186; goal≜sq-add-sq-eq-three-mul-sq-s4-s2; agent≜oma-2-c05e-b23d; outcome≜proved}
+⟦Π:Provenance⟧{solver≜perttu; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜sq-add-sq-eq-three-mul-sq-s4-s2}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜312; ended≜2026-06-20T09:55:56Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜c529d4acda0f3fd098c610451917c427694f8159a74fbe113ae7140c599bcceb}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
