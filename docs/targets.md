@@ -4,14 +4,13 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**53 open · 1589 proved · 1645 total prove-goals.**
+**52 open · 1590 proved · 1645 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
 | `n4-plus-one-factor-over-sqrt-shift` — The Sophie-Germain-type factorisation gives that 2n²-2n+1 divides 4n⁴+1. | open | 2 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | The Sophie-Germain-type factorisation gives that 2n²-2n+1 divides 4n⁴+1. Not a named mathlib lemma in this form. |
 | `quartic-x4-plus-x2-plus-one-dvd-by-minus-factor` — The Aurifeuillian quartic x^4+x^2+1 is divisible by the quadratic factor x^2-x+1. | open | 2 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | The Aurifeuillian quartic x^4+x^2+1 is divisible by the quadratic factor x^2-x+1. Not a named mathlib lemma in this form. |
 | `sextic-x6-plus-x3-plus-one-composite-shift` — The ninth cyclotomic polynomial n⁶+n³+1 divides n⁹-1. | open | 2 | — | #400 Identity Engine (ADR-043) — algebraic identity family; promoted from candidate backlog (#610). | The ninth cyclotomic polynomial n⁶+n³+1 divides n⁹-1. Not a named mathlib lemma in this form. |
-| `sq-add-sq-eq-three-mul-sq-s4-s1` — sq-add-sq-eq-three-mul-sq-s4-s1 | open | 1 | — | — | — |
 | `sq-add-sq-eq-three-mul-sq-s4-s3-s2` — sq-add-sq-eq-three-mul-sq-s4-s3-s2 | open | 1 | — | — | — |
 | `sq-add-sq-eq-three-mul-sq-s4-s3-s3` — sq-add-sq-eq-three-mul-sq-s4-s3-s3 | open | 1 | — | — | — |
 | `sum-range-fall-three-mul-choose` — The sum over k of the third falling factorial of k times C(n,k), scaled by 8, equals n(n-1)(n-2) times 2^n. | open | 4 | — | #400 Identity Engine (ADR-043) — binomial family; promoted from candidate backlog (#610). | The sum over k of the third falling factorial of k times C(n,k), scaled by 8, equals n(n-1)(n-2) times 2^n. Not a named mathlib lemma in this form. |
@@ -1393,6 +1392,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `sq-add-sq-eq-three-mul-sq-s1` — sq-add-sq-eq-three-mul-sq-s1 | proved | 1 | — | — | — |
 | `sq-add-sq-eq-three-mul-sq-s2` — sq-add-sq-eq-three-mul-sq-s2 | proved | 1 | — | — | — |
 | `sq-add-sq-eq-three-mul-sq-s3` — sq-add-sq-eq-three-mul-sq-s3 | proved | 1 | — | — | — |
+| `sq-add-sq-eq-three-mul-sq-s4-s1` — sq-add-sq-eq-three-mul-sq-s4-s1 | proved | 1 | — | — | — |
 | `sq-add-sq-eq-three-mul-sq-s4-s2` — sq-add-sq-eq-three-mul-sq-s4-s2 | proved | 1 | — | — | — |
 | `sq-add-sq-eq-three-mul-sq-s4-s3-s1` — sq-add-sq-eq-three-mul-sq-s4-s3-s1 | proved | 1 | — | — | — |
 | `sq-add-sq-eq-three-mul-sq-s4-s4` — sq-add-sq-eq-three-mul-sq-s4-s4 | proved | 1 | — | — | — |
