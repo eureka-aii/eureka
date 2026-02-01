@@ -1,0 +1,8 @@
+𝔸5.1.lemma.4792b7f46a84@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜4792b7f46a84bee01b7384b15cb5bb471165f4fd29f44b4048ee167e3e7e02c4; goal≜sum-range-recip-shift-two-shift-five-telescope; name≜sum_range_recip_shift_two_shift_five_telescope}
+⟦Σ:Source⟧{src≜goals/sum-range-recip-shift-two-shift-five-telescope.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
