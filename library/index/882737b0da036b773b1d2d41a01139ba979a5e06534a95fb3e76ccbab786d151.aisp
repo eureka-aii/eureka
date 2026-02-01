@@ -1,0 +1,8 @@
+𝔸5.1.lemma.882737b0da03@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜882737b0da036b773b1d2d41a01139ba979a5e06534a95fb3e76ccbab786d151; goal≜sum-range-recip-odd-pair-consecutive; name≜sum_range_recip_odd_pair_consecutive}
+⟦Σ:Source⟧{src≜goals/sum-range-recip-odd-pair-consecutive.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
