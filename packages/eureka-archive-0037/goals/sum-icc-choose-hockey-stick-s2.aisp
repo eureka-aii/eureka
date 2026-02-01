@@ -1,0 +1,21 @@
+𝔸5.1.goal.sum-icc-choose-hockey-stick-s2@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-icc-choose-hockey-stick-s2
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜decompositions/sum-icc-choose-hockey-stick.adam91holt.aisp
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-icc-choose-hockey-stick-s2.lean
+  sha≜e37fdeb054cbd14f4754652ed4fd2c9f7ef8621bd8f24bdce2d7e654aed0ab6e
+  aff≜-10
+  depth≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

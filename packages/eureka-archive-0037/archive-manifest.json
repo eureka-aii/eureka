@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0037",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "1ac3a7e67629651cd15f47212c91559c16063a86",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0037.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "sum-icc-choose-hockey-stick-s1",
+      "module": "Eureka.SumIccChooseHockeyStickS1"
+    },
+    {
+      "goal": "sum-icc-choose-hockey-stick-s3",
+      "module": "Eureka.SumIccChooseHockeyStickS3"
+    },
+    {
+      "goal": "sum-icc-choose-hockey-stick",
+      "module": "Eureka.SumIccChooseHockeyStick"
+    },
+    {
+      "goal": "sum-icc-choose-hockey-stick-s2",
+      "module": "Eureka.SumIccChooseHockeyStickS2"
+    },
+    {
+      "goal": "sum-range-odd-cubes",
+      "module": "Eureka.SumRangeOddCubes"
+    },
+    {
+      "goal": "sum-product-consecutive-odds-closed-form",
+      "module": "Eureka.SumProductConsecutiveOddsClosedForm"
+    },
+    {
+      "goal": "sum-range-k-div-succ-factorial-eq",
+      "module": "Eureka.SumRangeKDivSuccFactorialEq"
+    },
+    {
+      "goal": "sum-range-k-div-succ-factorial-telescope",
+      "module": "Eureka.SumRangeKDivSuccFactorialTelescope"
+    },
+    {
+      "goal": "sum-range-k-mul-choose-mul-three-pow-closed",
+      "module": "Eureka.SumRangeKMulChooseMulThreePowClosed"
+    },
+    {
+      "goal": "sum-range-k-mul-factorial-succ",
+      "module": "Eureka.SumRangeKMulFactorialSucc"
+    },
+    {
+      "goal": "sum-range-k-plus-one-mul-choose",
+      "module": "Eureka.SumRangeKPlusOneMulChoose"
+    },
+    {
+      "goal": "sum-range-k-sq-mul-choose-eq",
+      "module": "Eureka.SumRangeKSqMulChooseEq"
+    },
+    {
+      "goal": "sum-range-k-sub-one-div-factorial-telescope",
+      "module": "Eureka.SumRangeKSubOneDivFactorialTelescope"
+    },
+    {
+      "goal": "sum-range-lower-triangle-choose-eq-two-pow",
+      "module": "Eureka.SumRangeLowerTriangleChooseEqTwoPow"
+    },
+    {
+      "goal": "sum-range-lucas-shift-nat",
+      "module": "Eureka.SumRangeLucasShiftNat"
+    },
+    {
+      "goal": "sum-range-multichoose-two-eq-choose-succ-two",
+      "module": "Eureka.SumRangeMultichooseTwoEqChooseSuccTwo"
+    },
+    {
+      "goal": "sum-range-odd-index-choose-eq-two-pow",
+      "module": "Eureka.SumRangeOddIndexChooseEqTwoPow"
+    },
+    {
+      "goal": "gzmod-104-pow-twenty-sub-pow-eight",
+      "module": "Eureka.Gzmod104PowTwentySubPowEight"
+    },
+    {
+      "goal": "gzmod-120-pow-sixteen-sub-pow-four",
+      "module": "Eureka.Gzmod120PowSixteenSubPowFour"
+    },
+    {
+      "goal": "gzmod-120-pow-ten-sub-pow-six",
+      "module": "Eureka.Gzmod120PowTenSubPowSix"
+    },
+    {
+      "goal": "gzmod-120-pow-twelve-sub-pow-four",
+      "module": "Eureka.Gzmod120PowTwelveSubPowFour"
+    },
+    {
+      "goal": "gzmod-140-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Gzmod140PowFifteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-140-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod140PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-144-pow-eighteen-sub-pow-six",
+      "module": "Eureka.Gzmod144PowEighteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-144-pow-nineteen-sub-pow-seven",
+      "module": "Eureka.Gzmod144PowNineteenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-144-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod144PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-144-pow-twenty-sub-pow-eight",
+      "module": "Eureka.Gzmod144PowTwentySubPowEight"
+    },
+    {
+      "goal": "gzmod-152-pow-thirty-sub-pow-twelve",
+      "module": "Eureka.Gzmod152PowThirtySubPowTwelve"
+    },
+    {
+      "goal": "gpow-sum-six-pow-two",
+      "module": "Eureka.GpowSumSixPowTwo"
+    },
+    {
+      "goal": "gpow-sum-six-pow-three",
+      "module": "Eureka.GpowSumSixPowThree"
+    },
+    {
+      "goal": "gpow-sum-seven-pow-four",
+      "module": "Eureka.GpowSumSevenPowFour"
+    },
+    {
+      "goal": "gpow-sum-seven-pow-five",
+      "module": "Eureka.GpowSumSevenPowFive"
+    },
+    {
+      "goal": "gpow-sum-seven-pow-six",
+      "module": "Eureka.GpowSumSevenPowSix"
+    },
+    {
+      "goal": "gpow-sum-seven-pow-seven",
+      "module": "Eureka.GpowSumSevenPowSeven"
+    }
+  ]
+}
