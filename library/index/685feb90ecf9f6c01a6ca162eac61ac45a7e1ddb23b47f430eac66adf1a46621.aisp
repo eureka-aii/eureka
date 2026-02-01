@@ -1,0 +1,8 @@
+𝔸5.1.lemma.685feb90ecf9@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜685feb90ecf9f6c01a6ca162eac61ac45a7e1ddb23b47f430eac66adf1a46621; goal≜sum-range-odd-num-sq-succ-sq-telescope; name≜sum_range_odd_num_sq_succ_sq_telescope}
+⟦Σ:Source⟧{src≜goals/sum-range-odd-num-sq-succ-sq-telescope.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
