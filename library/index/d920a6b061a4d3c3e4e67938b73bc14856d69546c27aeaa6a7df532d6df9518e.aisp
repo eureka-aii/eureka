@@ -1,0 +1,8 @@
+𝔸5.1.lemma.d920a6b061a4@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜d920a6b061a4d3c3e4e67938b73bc14856d69546c27aeaa6a7df532d6df9518e; goal≜sum-range-triangular-eq-tetrahedral; name≜sum_range_triangular_eq_tetrahedral}
+⟦Σ:Source⟧{src≜goals/sum-range-triangular-eq-tetrahedral.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
