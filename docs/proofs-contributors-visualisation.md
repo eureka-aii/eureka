@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**1725 goals — 15 open · 3 blocked · 9 translated · 281 proved · 1417 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**1726 goals — 14 open · 3 blocked · 9 translated · 283 proved · 1417 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (277 of 281 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (279 of 283 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -92,11 +92,11 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s1
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s2
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s3
-  cluster_open(["open · 14"])
+  cluster_open(["open · 13"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 267"])
+  cluster_proved(["proved · 269"])
   class cluster_proved proved;
   cluster_archived(["archived · 1417"])
   class cluster_archived unknown;
@@ -121,7 +121,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-two-squares-zmod-eight-ne-six`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-two-squares-zmod-eight-ne-six.lean) | open | 3 | — | — | — | — | — |
 | [`sum-two-squares-zmod-four-ne-three`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-two-squares-zmod-four-ne-three.lean) | open | 2 | — | — | — | — | — |
 | [`three-fourth-powers-zmod-sixteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/three-fourth-powers-zmod-sixteen-mem.lean) | open | 3 | — | — | — | — | — |
-| [`two-mul-sum-range-fib-triple-eq-fib-pred`](https://github.com/agenticsnz/eureka/blob/main/goals/two-mul-sum-range-fib-triple-eq-fib-pred.lean) | open | 4 | — | — | — | — | — |
 | [`two-squares-zmod-sixteen-ne-three-seven-eleven`](https://github.com/agenticsnz/eureka/blob/main/goals/two-squares-zmod-sixteen-ne-three-seven-eleven.lean) | open | 2 | — | — | — | — | — |
 | [`sq-add-sq-eq-three-mul-sq`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq.lean) | blocked | 4 | — | — | — | — | — |
 | [`sq-add-sq-eq-three-mul-sq-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s4.lean) | blocked | 1 | — | — | — | — | — |
@@ -336,6 +335,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gpow-sum-twelve-pow-eleven`](https://github.com/agenticsnz/eureka/blob/main/goals/gpow-sum-twelve-pow-eleven.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#3484](https://github.com/agenticsnz/eureka/pull/3484) | 2026-06-20 |
 | [`gpow-sum-twelve-pow-fifteen`](https://github.com/agenticsnz/eureka/blob/main/goals/gpow-sum-twelve-pow-fifteen.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#3488](https://github.com/agenticsnz/eureka/pull/3488) | 2026-06-20 |
 | [`gpow-sum-twelve-pow-five`](https://github.com/agenticsnz/eureka/blob/main/goals/gpow-sum-twelve-pow-five.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#3492](https://github.com/agenticsnz/eureka/pull/3492) | 2026-06-20 |
+| [`gpow-sum-twelve-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gpow-sum-twelve-pow-four.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#3495](https://github.com/agenticsnz/eureka/pull/3495) | 2026-06-20 |
 | [`gzmod-152-pow-twentyone-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-152-pow-twentyone-sub-pow-three.lean) | proved | 3 | claude-web | chat-bit-01 · `template-zmod-decide` | Chris Barlow | [#3353](https://github.com/agenticsnz/eureka/pull/3353) | 2026-06-20 |
 | [`gzmod-152-pow-twentyseven-sub-pow-nine`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-152-pow-twentyseven-sub-pow-nine.lean) | proved | 3 | claude-web | chat-bit-01 · `template-zmod-decide` | Chris Barlow | [#3356](https://github.com/agenticsnz/eureka/pull/3356) | 2026-06-20 |
 | [`gzmod-152-pow-twentysix-sub-pow-eight`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-152-pow-twentysix-sub-pow-eight.lean) | proved | 3 | claude-web | chat-bit-01 · `template-zmod-decide` | Chris Barlow | [#3359](https://github.com/agenticsnz/eureka/pull/3359) | 2026-06-20 |
@@ -416,6 +416,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`two-fib-add-int`](https://github.com/agenticsnz/eureka/blob/main/goals/two-fib-add-int.lean) | proved | 3 | ruvnet | ruvnet | Chris Barlow | [#3489](https://github.com/agenticsnz/eureka/pull/3489) | 2026-06-20 |
 | [`two-fourth-powers-zmod-five-ne-three-four`](https://github.com/agenticsnz/eureka/blob/main/goals/two-fourth-powers-zmod-five-ne-three-four.lean) | proved | 2 | ruvnet | ruvnet | Chris Barlow | [#3493](https://github.com/agenticsnz/eureka/pull/3493) | 2026-06-20 |
 | [`two-mul-sum-icc-three-k-sub-two-eq-pentagonal`](https://github.com/agenticsnz/eureka/blob/main/goals/two-mul-sum-icc-three-k-sub-two-eq-pentagonal.lean) | proved | 2 | ruvnet | ruvnet | Chris Barlow | [#3496](https://github.com/agenticsnz/eureka/pull/3496) | 2026-06-20 |
+| [`two-mul-sum-range-fib-triple-eq-fib-pred`](https://github.com/agenticsnz/eureka/blob/main/goals/two-mul-sum-range-fib-triple-eq-fib-pred.lean) | proved | 4 | ruvnet | ruvnet | Chris Barlow | [#3499](https://github.com/agenticsnz/eureka/pull/3499) | 2026-06-20 |
 | [`abc-nine-le-sum-times-pairsum`](https://github.com/agenticsnz/eureka/blob/main/goals/abc-nine-le-sum-times-pairsum.lean) | archived | 3 | claude-rmt-001 | — | chat-bit-01 | [#1148](https://github.com/agenticsnz/eureka/pull/1148) | 2026-06-17 |
 | [`abstract-regular-polyhedron-classification`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-classification.lean) | archived | 3 | — | — | — | — | 2026-06-13 |
 | [`abstract-regular-polyhedron-realizable-iff`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-realizable-iff.lean) | archived | 4 | claude-web | — | chat-bit-01 | [#2171](https://github.com/agenticsnz/eureka/pull/2171) | 2026-06-18 |
