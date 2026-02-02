@@ -1,0 +1,8 @@
+𝔸5.1.lemma.30b0346abdfa@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜30b0346abdfa01ac948a6cfaf6fc960617cb6ecde952c3cc76873c0a6b55ce93; goal≜two-fib-add-int; name≜two_fib_add_int}
+⟦Σ:Source⟧{src≜goals/two-fib-add-int.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
