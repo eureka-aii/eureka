@@ -1,0 +1,8 @@
+𝔸5.1.lemma.94b6ad24279f@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜94b6ad24279fed5397a9a55e9b4bb4e3706878ca356bb5b0fe107b2950dfc65e; goal≜sum-range-window-five-fib-eq-fib-diff-nat; name≜sum_range_window_five_fib_eq_fib_diff_nat}
+⟦Σ:Source⟧{src≜goals/sum-range-window-five-fib-eq-fib-diff-nat.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
