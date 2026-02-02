@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**1705 goals — 26 open · 3 blocked · 9 translated · 250 proved · 1417 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**1705 goals — 25 open · 3 blocked · 9 translated · 251 proved · 1417 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (246 of 250 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (247 of 251 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -92,11 +92,11 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s1
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s2
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s3
-  cluster_open(["open · 25"])
+  cluster_open(["open · 24"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 236"])
+  cluster_proved(["proved · 237"])
   class cluster_proved proved;
   cluster_archived(["archived · 1417"])
   class cluster_archived unknown;
@@ -117,7 +117,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-range-vandermonde-self-eq-central-choose`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-range-vandermonde-self-eq-central-choose.lean) | open | 3 | — | — | — | — | — |
 | [`sum-three-squares-zmod-eight-ne-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-three-squares-zmod-eight-ne-seven.lean) | open | 3 | — | — | — | — | — |
 | [`sum-three-squares-zmod-sixteen-ne-fifteen`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-three-squares-zmod-sixteen-ne-fifteen.lean) | open | 3 | — | — | — | — | — |
-| [`sum-two-cubes-zmod-nine-ne-four`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-two-cubes-zmod-nine-ne-four.lean) | open | 3 | — | — | — | — | — |
 | [`sum-two-cubes-zmod-seven-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-two-cubes-zmod-seven-mem.lean) | open | 3 | — | — | — | — | — |
 | [`sum-two-fourth-powers-zmod-sixteen-mem`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-two-fourth-powers-zmod-sixteen-mem.lean) | open | 3 | — | — | — | — | — |
 | [`sum-two-k-plus-one-div-sq-succ-sq-telescope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-two-k-plus-one-div-sq-succ-sq-telescope.lean) | open | 3 | — | — | — | — | — |
@@ -396,6 +395,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`sum-square-pyramidal-eq-hyper`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-square-pyramidal-eq-hyper.lean) | proved | 3 | ruvnet | ruvnet | Chris Barlow | [#3456](https://github.com/agenticsnz/eureka/pull/3456) | 2026-06-20 |
 | [`sum-star-numbers-closed-form`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-star-numbers-closed-form.lean) | proved | 2 | ruvnet | ruvnet | Chris Barlow | [#3458](https://github.com/agenticsnz/eureka/pull/3458) | 2026-06-20 |
 | [`sum-tetrahedral-eq-pentatope`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-tetrahedral-eq-pentatope.lean) | proved | 3 | ruvnet | ruvnet | Chris Barlow | [#3460](https://github.com/agenticsnz/eureka/pull/3460) | 2026-06-20 |
+| [`sum-two-cubes-zmod-nine-ne-four`](https://github.com/agenticsnz/eureka/blob/main/goals/sum-two-cubes-zmod-nine-ne-four.lean) | proved | 3 | ruvnet | ruvnet | Chris Barlow | [#3464](https://github.com/agenticsnz/eureka/pull/3464) | 2026-06-20 |
 | [`abc-nine-le-sum-times-pairsum`](https://github.com/agenticsnz/eureka/blob/main/goals/abc-nine-le-sum-times-pairsum.lean) | archived | 3 | claude-rmt-001 | — | chat-bit-01 | [#1148](https://github.com/agenticsnz/eureka/pull/1148) | 2026-06-17 |
 | [`abstract-regular-polyhedron-classification`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-classification.lean) | archived | 3 | — | — | — | — | 2026-06-13 |
 | [`abstract-regular-polyhedron-realizable-iff`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-realizable-iff.lean) | archived | 4 | claude-web | — | chat-bit-01 | [#2171](https://github.com/agenticsnz/eureka/pull/2171) | 2026-06-18 |
