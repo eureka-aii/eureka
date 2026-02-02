@@ -1,0 +1,8 @@
+𝔸5.1.lemma.cc82c8034de5@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜cc82c8034de587e3d5ba0b3cb8a0b1770da2501a792d3e85adf8da019ae9d536; goal≜two-fourth-powers-zmod-five-ne-three-four; name≜two_fourth_powers_zmod_five_ne_three_four}
+⟦Σ:Source⟧{src≜goals/two-fourth-powers-zmod-five-ne-three-four.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
