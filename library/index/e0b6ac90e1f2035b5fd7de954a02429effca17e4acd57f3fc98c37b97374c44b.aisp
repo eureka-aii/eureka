@@ -1,0 +1,8 @@
+𝔸5.1.lemma.e0b6ac90e1f2@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜e0b6ac90e1f2035b5fd7de954a02429effca17e4acd57f3fc98c37b97374c44b; goal≜two-mul-sum-icc-three-k-sub-two-eq-pentagonal; name≜two_mul_sum_icc_three_k_sub_two_eq_pentagonal}
+⟦Σ:Source⟧{src≜goals/two-mul-sum-icc-three-k-sub-two-eq-pentagonal.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
