@@ -1,0 +1,8 @@
+𝔸5.1.lemma.6b8c774c1ca3@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜6b8c774c1ca3490a41e408dbfec89c8ddf1f2f9bbd756980a222d3bf304c4981; goal≜sum-range-three-mul-add-one; name≜sum_range_three_mul_add_one}
+⟦Σ:Source⟧{src≜goals/sum-range-three-mul-add-one.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
