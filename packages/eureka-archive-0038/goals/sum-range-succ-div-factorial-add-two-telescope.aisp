@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-succ-div-factorial-add-two-telescope@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-succ-div-factorial-add-two-telescope
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-succ-div-factorial-add-two-telescope.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-succ-div-factorial-add-two-telescope.lean
+  sha≜4ac0acd05503c0b011a978ab8526c3dd7c00a67d4a278a575bb634070e36972b
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-two-k-succ-mul-choose-eq@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-two-k-succ-mul-choose-eq
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-two-k-succ-mul-choose-eq.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-two-k-succ-mul-choose-eq.lean
+  sha≜33bfea8117218b0fb918b15ebde86d175080f5686044c7c2eaf0092b1c79be6b
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
