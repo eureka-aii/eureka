@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**26 open · 1664 proved · 1693 total prove-goals.**
+**26 open · 1665 proved · 1694 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -906,6 +906,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-170-pow-twentyfour-sub-pow-eight` — 170 divides n to the 24 minus n to the 8, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 170 divides n to the 24 minus n to the 8, for every integer n. Provable by a finite `ZMod 170` case check. |
 | `gzmod-170-pow-twentyone-sub-pow-five` — 170 divides n to the 21 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 170 divides n to the 21 minus n to the 5, for every integer n. Provable by a finite `ZMod 170` case check. |
 | `gzmod-170-pow-twentyseven-sub-pow-eleven` — 170 divides n to the 27 minus n to the 11, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 170 divides n to the 27 minus n to the 11, for every integer n. Provable by a finite `ZMod 170` case check. |
+| `gzmod-170-pow-twentysix-sub-pow-ten` — 170 divides n to the 26 minus n to the 10, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 170 divides n to the 26 minus n to the 10, for every integer n. Provable by a finite `ZMod 170` case check. |
 | `gzmod-170-pow-twentythree-sub-pow-seven` — 170 divides n to the 23 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 170 divides n to the 23 minus n to the 7, for every integer n. Provable by a finite `ZMod 170` case check. |
 | `gzmod-170-pow-twentytwo-sub-pow-six` — 170 divides n to the 22 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 170 divides n to the 22 minus n to the 6, for every integer n. Provable by a finite `ZMod 170` case check. |
 | `gzmod-24-pow-21-sub-pow-nineteen` — 24 divides n to the 21 minus n to the 19, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 24 divides n to the 21 minus n to the 19, for every integer n. Provable by exhibiting the cofactor and `ring`. |
