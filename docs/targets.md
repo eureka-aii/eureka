@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**13 open · 1899 proved · 1915 total prove-goals.**
+**13 open · 1902 proved · 1918 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -880,6 +880,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-23-add-pow-two` — n to the 1 divides n to the 23 plus n to the 2. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 23 plus n to the 2. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-24-add-pow-21` — n to the 1 divides n to the 24 plus n to the 21. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 24 plus n to the 21. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-24-add-pow-22` — n to the 1 divides n to the 24 plus n to the 22. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 24 plus n to the 22. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-24-add-pow-23` — n to the 1 divides n to the 24 plus n to the 23. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 24 plus n to the 23. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-24-add-pow-eight` — n to the 1 divides n to the 24 plus n to the 8. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 24 plus n to the 8. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-five-add-pow-four` — n to the 1 divides n to the 5 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 5 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-five-add-pow-one` — n to the 1 divides n to the 5 plus n to the 1. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 5 plus n to the 1. Provable by exhibiting the cofactor and `ring`. |
@@ -1384,6 +1385,8 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-266-pow-thirty-sub-pow-twelve` — 266 divides n to the 30 minus n to the 12, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 266 divides n to the 30 minus n to the 12, for every integer n. Provable by a finite `ZMod 266` case check. |
 | `gzmod-266-pow-twentyeight-sub-pow-ten` — 266 divides n to the 28 minus n to the 10, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 266 divides n to the 28 minus n to the 10, for every integer n. Provable by a finite `ZMod 266` case check. |
 | `gzmod-266-pow-twentyfive-sub-pow-seven` — 266 divides n to the 25 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 266 divides n to the 25 minus n to the 7, for every integer n. Provable by a finite `ZMod 266` case check. |
+| `gzmod-266-pow-twentyfour-sub-pow-six` — 266 divides n to the 24 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 266 divides n to the 24 minus n to the 6, for every integer n. Provable by a finite `ZMod 266` case check. |
+| `gzmod-266-pow-twentynine-sub-pow-eleven` — 266 divides n to the 29 minus n to the 11, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 266 divides n to the 29 minus n to the 11, for every integer n. Provable by a finite `ZMod 266` case check. |
 | `gzmod-276-pow-24-sub-pow-two` — 276 divides n to the 24 minus n to the 2, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 276 divides n to the 24 minus n to the 2, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-30-pow-five-sub-pow-one` — 30 divides n to the 5 minus n to the 1, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 30 divides n to the 5 minus n to the 1, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-36-pow-eighteen-sub-pow-six` — 36 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 36 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 36` case check. |
