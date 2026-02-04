@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**13 open · 1878 proved · 1894 total prove-goals.**
+**13 open · 1879 proved · 1895 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -1331,6 +1331,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-255-pow-twentyfour-sub-pow-eight` — 255 divides n to the 24 minus n to the 8, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 255 divides n to the 24 minus n to the 8, for every integer n. Provable by a finite `ZMod 255` case check. |
 | `gzmod-255-pow-twentyone-sub-pow-five` — 255 divides n to the 21 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 255 divides n to the 21 minus n to the 5, for every integer n. Provable by a finite `ZMod 255` case check. |
 | `gzmod-255-pow-twentyseven-sub-pow-eleven` — 255 divides n to the 27 minus n to the 11, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 255 divides n to the 27 minus n to the 11, for every integer n. Provable by a finite `ZMod 255` case check. |
+| `gzmod-255-pow-twentysix-sub-pow-ten` — 255 divides n to the 26 minus n to the 10, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 255 divides n to the 26 minus n to the 10, for every integer n. Provable by a finite `ZMod 255` case check. |
 | `gzmod-264-pow-21-sub-pow-eleven` — 264 divides n to the 21 minus n to the 11, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 21 minus n to the 11, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-264-pow-22-sub-pow-twelve` — 264 divides n to the 22 minus n to the 12, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 22 minus n to the 12, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-264-pow-23-sub-pow-thirteen` — 264 divides n to the 23 minus n to the 13, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 264 divides n to the 23 minus n to the 13, for every integer n. Provable by exhibiting the cofactor and `ring`. |
