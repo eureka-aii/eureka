@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**13 open · 1950 proved · 1966 total prove-goals.**
+**13 open · 1951 proved · 1967 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -1437,6 +1437,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-312-pow-eighteen-sub-pow-six` — 312 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 312 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 312` case check. |
 | `gzmod-312-pow-fifteen-sub-pow-three` — 312 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 312 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 312` case check. |
 | `gzmod-312-pow-nineteen-sub-pow-seven` — 312 divides n to the 19 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 312 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 312` case check. |
+| `gzmod-312-pow-sixteen-sub-pow-four` — 312 divides n to the 16 minus n to the 4, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 312 divides n to the 16 minus n to the 4, for every integer n. Provable by a finite `ZMod 312` case check. |
 | `gzmod-36-pow-eighteen-sub-pow-six` — 36 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 36 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 36` case check. |
 | `gzmod-36-pow-eleven-sub-pow-five` — 36 divides n to the 11 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 36 divides n to the 11 minus n to the 5, for every integer n. Provable by a finite `ZMod 36` case check. |
 | `gzmod-36-pow-fifteen-sub-pow-three` — 36 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 36 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 36` case check. |
