@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**13 open · 2053 proved · 2069 total prove-goals.**
+**13 open · 2055 proved · 2071 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -957,6 +957,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-27-add-pow-eight` — n to the 1 divides n to the 27 plus n to the 8. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 27 plus n to the 8. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-27-add-pow-eighteen` — n to the 1 divides n to the 27 plus n to the 18. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 27 plus n to the 18. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-27-add-pow-eleven` — n to the 1 divides n to the 27 plus n to the 11. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 27 plus n to the 11. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-27-add-pow-fifteen` — n to the 1 divides n to the 27 plus n to the 15. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 27 plus n to the 15. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-five-add-pow-four` — n to the 1 divides n to the 5 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 5 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-five-add-pow-one` — n to the 1 divides n to the 5 plus n to the 1. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 5 plus n to the 1. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-five-add-pow-three` — n to the 1 divides n to the 5 plus n to the 3. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 5 plus n to the 3. Provable by exhibiting the cofactor and `ring`. |
@@ -1590,6 +1591,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-72-pow-fourteen-sub-pow-eight` — 72 divides n to the 14 minus n to the 8, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 72 divides n to the 14 minus n to the 8, for every integer n. Provable by a finite `ZMod 72` case check. |
 | `gzmod-72-pow-nine-sub-pow-three` — 72 divides n to the 9 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 72 divides n to the 9 minus n to the 3, for every integer n. Provable by a finite `ZMod 72` case check. |
 | `gzmod-72-pow-nineteen-sub-pow-seven` — 72 divides n to the 19 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 72 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 72` case check. |
+| `gzmod-72-pow-seventeen-sub-pow-five` — 72 divides n to the 17 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 72 divides n to the 17 minus n to the 5, for every integer n. Provable by a finite `ZMod 72` case check. |
 | `hexagonal-eq-triangular-odd-index` — The n-th hexagonal number n(2n-1) equals the (2n-1)-th triangular number. | proved | 1 | — | #400 Identity Engine (ADR-043) — figurate-number family; promoted from candidate backlog (#610). | The n-th hexagonal number n(2n-1) equals the (2n-1)-th triangular number. Not a named mathlib lemma in this form. |
 | `int-add-neg` — Adding the negation of an integer yields zero. | proved | 1 | — | — | — |
 | `int-neg-neg` — Double negation of an integer is the identity. | proved | 1 | — | — | — |
