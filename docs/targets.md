@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 2125 proved · 2139 total prove-goals.**
+**11 open · 2126 proved · 2140 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -993,6 +993,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-28-add-pow-thirteen` — n to the 1 divides n to the 28 plus n to the 13. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 28 plus n to the 13. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-28-add-pow-three` — n to the 1 divides n to the 28 plus n to the 3. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 28 plus n to the 3. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-28-add-pow-twelve` — n to the 1 divides n to the 28 plus n to the 12. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 28 plus n to the 12. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-28-add-pow-twenty` — n to the 1 divides n to the 28 plus n to the 20. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 28 plus n to the 20. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-28-add-pow-two` — n to the 1 divides n to the 28 plus n to the 2. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 28 plus n to the 2. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-29-add-pow-22` — n to the 1 divides n to the 29 plus n to the 22. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 29 plus n to the 22. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-29-add-pow-23` — n to the 1 divides n to the 29 plus n to the 23. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 29 plus n to the 23. Provable by exhibiting the cofactor and `ring`. |
