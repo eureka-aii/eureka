@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**2177 goals — 11 open · 3 blocked · 9 translated · 601 proved · 1553 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**2178 goals — 11 open · 3 blocked · 9 translated · 602 proved · 1553 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (597 of 601 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (598 of 602 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -96,7 +96,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 587"])
+  cluster_proved(["proved · 588"])
   class cluster_proved proved;
   cluster_archived(["archived · 1553"])
   class cluster_archived unknown;
@@ -567,6 +567,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gself-pow-29-add-pow-ten`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-29-add-pow-ten.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3960](https://github.com/agenticsnz/eureka/pull/3960) | 2026-06-21 |
 | [`gself-pow-29-add-pow-thirteen`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-29-add-pow-thirteen.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3961](https://github.com/agenticsnz/eureka/pull/3961) | 2026-06-21 |
 | [`gself-pow-29-add-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-29-add-pow-three.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3962](https://github.com/agenticsnz/eureka/pull/3962) | 2026-06-21 |
+| [`gself-pow-29-add-pow-twelve`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-29-add-pow-twelve.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#3963](https://github.com/agenticsnz/eureka/pull/3963) | 2026-06-21 |
 | [`gself-pow-29-add-pow-twenty`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-29-add-pow-twenty.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3964](https://github.com/agenticsnz/eureka/pull/3964) | 2026-06-21 |
 | [`gself-pow-29-add-pow-two`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-29-add-pow-two.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3965](https://github.com/agenticsnz/eureka/pull/3965) | 2026-06-21 |
 | [`gself-pow-30-add-pow-21`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-30-add-pow-21.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Perttu Isotalo | [#3966](https://github.com/agenticsnz/eureka/pull/3966) | 2026-06-21 |
