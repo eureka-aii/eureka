@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gzmod-360-pow-sixteen-sub-pow-four
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gzmod-360-pow-sixteen-sub-pow-four.md
+  src≜packages/eureka-archive-0045/backlog/gzmod-360-pow-sixteen-sub-pow-four.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gzmod-360-pow-sixteen-sub-pow-four.lean
+  lean≜packages/eureka-archive-0045/goals/gzmod-360-pow-sixteen-sub-pow-four.lean
   sha≜dea2a11bb8c848cd7205444027ac0181107c02ac1a5e38fa8778e62968e3a897
   aff≜0
 }
