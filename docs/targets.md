@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 2390 proved · 2404 total prove-goals.**
+**11 open · 2391 proved · 2405 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -1274,6 +1274,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-fourteen-add-pow-nine` — n to the 1 divides n to the 14 plus n to the 9. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 14 plus n to the 9. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-fourteen-add-pow-seven` — n to the 1 divides n to the 14 plus n to the 7. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 14 plus n to the 7. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-fourteen-add-pow-six` — n to the 1 divides n to the 14 plus n to the 6. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 14 plus n to the 6. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-fourteen-add-pow-ten` — n to the 1 divides n to the 14 plus n to the 10. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 14 plus n to the 10. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-fourteen-add-pow-thirteen` — n to the 1 divides n to the 14 plus n to the 13. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 14 plus n to the 13. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-fourteen-add-pow-twelve` — n to the 1 divides n to the 14 plus n to the 12. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 14 plus n to the 12. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-six-add-pow-five` — n to the 1 divides n to the 6 plus n to the 5. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 1 divides n to the 6 plus n to the 5. Provable by exhibiting the cofactor and `ring`. |
