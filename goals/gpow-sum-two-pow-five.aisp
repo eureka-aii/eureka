@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gpow-sum-two-pow-five
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gpow-sum-two-pow-five.md
+  src≜packages/eureka-archive-0047/backlog/gpow-sum-two-pow-five.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gpow-sum-two-pow-five.lean
+  lean≜packages/eureka-archive-0047/goals/gpow-sum-two-pow-five.lean
   sha≜4c9953189c5d2538d0b771e166141eb92386a7239c0da6809766e9b4e23b87fc
   aff≜0
 }

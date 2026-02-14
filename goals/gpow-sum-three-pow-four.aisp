@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gpow-sum-three-pow-four
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gpow-sum-three-pow-four.md
+  src≜packages/eureka-archive-0047/backlog/gpow-sum-three-pow-four.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gpow-sum-three-pow-four.lean
+  lean≜packages/eureka-archive-0047/goals/gpow-sum-three-pow-four.lean
   sha≜bf6f3b1d159cb3e099365e25f57607eaaef3bfb7ea472fe8cfe2ec6fff5ff03d
   aff≜0
 }
