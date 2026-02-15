@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 2532 proved · 2546 total prove-goals.**
+**11 open · 2533 proved · 2547 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -1423,6 +1423,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-three-pow-24-add-pow-seven` — n to the 3 divides n to the 24 plus n to the 7. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 24 plus n to the 7. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-24-add-pow-seventeen` — n to the 3 divides n to the 24 plus n to the 17. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 24 plus n to the 17. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-24-add-pow-six` — n to the 3 divides n to the 24 plus n to the 6. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 24 plus n to the 6. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-three-pow-24-add-pow-twelve` — n to the 3 divides n to the 24 plus n to the 12. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 24 plus n to the 12. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-24-add-pow-twenty` — n to the 3 divides n to the 24 plus n to the 20. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 24 plus n to the 20. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-25-add-pow-21` — n to the 3 divides n to the 25 plus n to the 21. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 25 plus n to the 21. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-five-add-pow-four` — n to the 3 divides n to the 5 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 5 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
