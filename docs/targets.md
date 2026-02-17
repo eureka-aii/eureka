@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 2586 proved · 2600 total prove-goals.**
+**11 open · 2587 proved · 2601 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -1479,6 +1479,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-three-pow-27-add-pow-six` — n to the 3 divides n to the 27 plus n to the 6. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 6. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-27-add-pow-sixteen` — n to the 3 divides n to the 27 plus n to the 16. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 16. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-27-add-pow-thirteen` — n to the 3 divides n to the 27 plus n to the 13. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 13. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-three-pow-27-add-pow-twenty` — n to the 3 divides n to the 27 plus n to the 20. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 20. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-five-add-pow-four` — n to the 3 divides n to the 5 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 5 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-five-add-pow-three` — n to the 3 divides n to the 5 plus n to the 3. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 5 plus n to the 3. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-four-add-pow-three` — n to the 3 divides n to the 4 plus n to the 3. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 4 plus n to the 3. Provable by exhibiting the cofactor and `ring`. |
