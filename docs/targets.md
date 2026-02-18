@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 2597 proved · 2611 total prove-goals.**
+**11 open · 2598 proved · 2612 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -1474,6 +1474,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-three-pow-27-add-pow-25` — n to the 3 divides n to the 27 plus n to the 25. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 25. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-27-add-pow-26` — n to the 3 divides n to the 27 plus n to the 26. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 26. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-27-add-pow-eighteen` — n to the 3 divides n to the 27 plus n to the 18. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 18. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-three-pow-27-add-pow-eleven` — n to the 3 divides n to the 27 plus n to the 11. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 11. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-27-add-pow-fifteen` — n to the 3 divides n to the 27 plus n to the 15. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 15. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-27-add-pow-fourteen` — n to the 3 divides n to the 27 plus n to the 14. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 14. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-27-add-pow-seven` — n to the 3 divides n to the 27 plus n to the 7. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 27 plus n to the 7. Provable by exhibiting the cofactor and `ring`. |
