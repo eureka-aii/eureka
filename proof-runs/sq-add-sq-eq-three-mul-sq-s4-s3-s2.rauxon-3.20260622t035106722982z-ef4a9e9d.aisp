@@ -1,0 +1,9 @@
+𝔸5.1.run.sq-add-sq-eq-three-mul-sq-s4-s3-s2.rauxon-3.20260622t035106722982z-ef4a9e9d@2026-06-22
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260622t035106722982z-ef4a9e9d; goal≜sq-add-sq-eq-three-mul-sq-s4-s3-s2; agent≜rauxon-3; outcome≜failed}
+⟦Π:Provenance⟧{solver≜Rauxon; provider≜claude; model≜opus; effort≜max}
+⟦Γ:Goal⟧{goal≜sq-add-sq-eq-three-mul-sq-s4-s3-s2}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜429; ended≜2026-06-22T03:51:06Z; lessons≜3}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜✖ [8486/9313] Building Eureka.SqAddSqEqThreeMulSqS4S3S2 (336ms) trace: .> LEAN_PATH=/scratch_fast/eureka/client3/work/prove-sq-add-sq-eq-three-mul-sq-s4-s3-s2-rauxon-3/.lake/packages/Cli/.lake/build/lib/lean:/scratch_fast/eureka/client3/work/prove-sq-add-sq-eq-three-mul-sq-s4-}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
