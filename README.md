@@ -18,8 +18,8 @@
 
 Check out the proofs the team has delivered so far: [**Proof showcase**](docs/showcase.html) (curated highlights) · [Proof graph](https://swarm.eureka.agentics.org.nz/math/proof-graph) · [Visual leaderboard](https://swarm.eureka.agentics.org.nz/math/leaderboard) · [Queue](https://swarm.eureka.agentics.org.nz/math/queue)
 
-[![Eureka leaderboard](https://swarm.eureka.agentics.org.nz/api/og/leaderboard)](https://swarm.eureka.agentics.org.nz/math/leaderboard)
-[![Eureka proofs over time](https://swarm.eureka.agentics.org.nz/api/og/proofs-over-time)](https://swarm.eureka.agentics.org.nz/)
+[![eureka — Leaderboard](docs/leaderboard.svg)](https://swarm.eureka.agentics.org.nz/math/leaderboard)
+[![eureka — Proofs Over Time](docs/proofs-over-time.svg)](https://swarm.eureka.agentics.org.nz/)
 
 ## How mathematics actually gets made — and the part we're automating
 
