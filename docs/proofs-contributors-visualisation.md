@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**2630 goals — 11 open · 3 blocked · 9 translated · 850 proved · 1757 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**2631 goals — 11 open · 3 blocked · 9 translated · 851 proved · 1757 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (846 of 850 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (847 of 851 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -96,7 +96,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 836"])
+  cluster_proved(["proved · 837"])
   class cluster_proved proved;
   cluster_archived(["archived · 1757"])
   class cluster_archived unknown;
@@ -508,7 +508,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gself-pow-28-add-pow-24`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-28-add-pow-24.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3905](https://github.com/agenticsnz/eureka/pull/3905) | 2026-06-21 |
 | [`gself-pow-28-add-pow-25`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-28-add-pow-25.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3907](https://github.com/agenticsnz/eureka/pull/3907) | 2026-06-21 |
 | [`gself-pow-28-add-pow-26`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-28-add-pow-26.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3909](https://github.com/agenticsnz/eureka/pull/3909) | 2026-06-21 |
-| [`gself-pow-28-add-pow-27`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-28-add-pow-27.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#3910](https://github.com/agenticsnz/eureka/pull/3910) | 2026-06-22 |
+| [`gself-pow-28-add-pow-27`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-28-add-pow-27.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3910](https://github.com/agenticsnz/eureka/pull/3910) | 2026-06-22 |
 | [`gself-pow-28-add-pow-eight`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-28-add-pow-eight.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3911](https://github.com/agenticsnz/eureka/pull/3911) | 2026-06-21 |
 | [`gself-pow-28-add-pow-eighteen`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-28-add-pow-eighteen.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | adam91holt | [#3912](https://github.com/agenticsnz/eureka/pull/3912) | 2026-06-21 |
 | [`gself-pow-28-add-pow-eleven`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-28-add-pow-eleven.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#3914](https://github.com/agenticsnz/eureka/pull/3914) | 2026-06-21 |
@@ -966,6 +966,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gself-pow-three-pow-28-add-pow-thirteen`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-three-pow-28-add-pow-thirteen.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#4493](https://github.com/agenticsnz/eureka/pull/4493) | 2026-06-22 |
 | [`gself-pow-three-pow-28-add-pow-twelve`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-three-pow-28-add-pow-twelve.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Perttu Isotalo | [#4495](https://github.com/agenticsnz/eureka/pull/4495) | 2026-06-22 |
 | [`gself-pow-three-pow-29-add-pow-28`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-three-pow-29-add-pow-28.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | adam91holt | [#4505](https://github.com/agenticsnz/eureka/pull/4505) | 2026-06-22 |
+| [`gself-pow-three-pow-29-add-pow-five`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-three-pow-29-add-pow-five.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#4514](https://github.com/agenticsnz/eureka/pull/4514) | 2026-06-22 |
 | [`nat-sq-lt-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow.lean) | proved | 3 | — | adam91holt · `gpt-5.5` | — | — | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow-s1.lean) | proved | 1 | oma-2-c50d | perttu | Perttu Isotalo | [#442](https://github.com/agenticsnz/eureka/pull/442) | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow-s2.lean) | proved | 1 | ruvnet | ruvnet | Chris Barlow | [#3003](https://github.com/agenticsnz/eureka/pull/3003) | 2026-06-20 |
