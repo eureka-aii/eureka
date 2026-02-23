@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 2633 proved · 2647 total prove-goals.**
+**11 open · 2634 proved · 2648 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -1198,6 +1198,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-four-pow-nine-add-pow-four` — n to the 4 divides n to the 9 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 4 divides n to the 9 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-four-pow-nine-add-pow-seven` — n to the 4 divides n to the 9 plus n to the 7. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 4 divides n to the 9 plus n to the 7. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-four-pow-nine-add-pow-six` — n to the 4 divides n to the 9 plus n to the 6. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 4 divides n to the 9 plus n to the 6. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-four-pow-nineteen-add-pow-eight` — n to the 4 divides n to the 19 plus n to the 8. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 4 divides n to the 19 plus n to the 8. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-four-pow-nineteen-add-pow-eighteen` — n to the 4 divides n to the 19 plus n to the 18. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 4 divides n to the 19 plus n to the 18. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-four-pow-nineteen-add-pow-eleven` — n to the 4 divides n to the 19 plus n to the 11. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 4 divides n to the 19 plus n to the 11. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-four-pow-nineteen-add-pow-fifteen` — n to the 4 divides n to the 19 plus n to the 15. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 4 divides n to the 19 plus n to the 15. Provable by exhibiting the cofactor and `ring`. |
