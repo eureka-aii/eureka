@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 2958 proved · 2972 total prove-goals.**
+**11 open · 2960 proved · 2974 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -1825,6 +1825,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-two-pow-29-add-pow-sixteen` — n to the 2 divides n to the 29 plus n to the 16. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 29 plus n to the 16. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-29-add-pow-ten` — n to the 2 divides n to the 29 plus n to the 10. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 29 plus n to the 10. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-29-add-pow-thirteen` — n to the 2 divides n to the 29 plus n to the 13. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 29 plus n to the 13. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-two-pow-29-add-pow-twelve` — n to the 2 divides n to the 29 plus n to the 12. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 29 plus n to the 12. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-five-add-pow-four` — n to the 2 divides n to the 5 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 5 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-five-add-pow-three` — n to the 2 divides n to the 5 plus n to the 3. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 5 plus n to the 3. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-five-add-pow-two` — n to the 2 divides n to the 5 plus n to the 2. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 5 plus n to the 2. Provable by exhibiting the cofactor and `ring`. |
@@ -2403,6 +2404,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-455-pow-eighteen-sub-pow-six` — 455 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 455 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 455` case check. |
 | `gzmod-455-pow-fifteen-sub-pow-three` — 455 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 455 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 455` case check. |
 | `gzmod-455-pow-nineteen-sub-pow-seven` — 455 divides n to the 19 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 455 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 455` case check. |
+| `gzmod-455-pow-seventeen-sub-pow-five` — 455 divides n to the 17 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 455 divides n to the 17 minus n to the 5, for every integer n. Provable by a finite `ZMod 455` case check. |
 | `gzmod-455-pow-sixteen-sub-pow-four` — 455 divides n to the 16 minus n to the 4, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 455 divides n to the 16 minus n to the 4, for every integer n. Provable by a finite `ZMod 455` case check. |
 | `gzmod-468-pow-eighteen-sub-pow-six` — 468 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 468 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 468` case check. |
 | `gzmod-468-pow-fifteen-sub-pow-three` — 468 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 468 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 468` case check. |
