@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 2949 proved · 2963 total prove-goals.**
+**11 open · 2950 proved · 2964 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -2397,6 +2397,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-44-pow-thirteen-sub-pow-three` — 44 divides n to the 13 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 44 divides n to the 13 minus n to the 3, for every integer n. Provable by a finite `ZMod 44` case check. |
 | `gzmod-45-pow-eighteen-sub-pow-six` — 45 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 45 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 45` case check. |
 | `gzmod-45-pow-fifteen-sub-pow-three` — 45 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 45 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 45` case check. |
+| `gzmod-45-pow-nineteen-sub-pow-seven` — 45 divides n to the 19 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 45 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 45` case check. |
 | `gzmod-45-pow-seventeen-sub-pow-five` — 45 divides n to the 17 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 45 divides n to the 17 minus n to the 5, for every integer n. Provable by a finite `ZMod 45` case check. |
 | `gzmod-48-pow-eight-sub-pow-four` — 48 divides n to the 8 minus n to the 4, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 48 divides n to the 8 minus n to the 4, for every integer n. Provable by a finite `ZMod 48` case check. |
 | `gzmod-48-pow-eighteen-sub-pow-six` — 48 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 48 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 48` case check. |
