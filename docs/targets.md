@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 2999 proved · 3013 total prove-goals.**
+**11 open · 3001 proved · 3015 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -222,6 +222,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `faulhaber-cube-sum-coeff-three` — A Faulhaber power sum (degree 3, coefficient 3) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-cube-sum-coeff-twelve` — A Faulhaber power sum (degree 3, coefficient 12) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-cube-sum-coeff-twenty` — A Faulhaber power sum (degree 3, coefficient 20) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
+| `faulhaber-cube-sum-coeff-twentyfive` — A Faulhaber power sum (degree 3, coefficient 25) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-square-sum-coeff-eight` — A Faulhaber power sum (degree 2, coefficient 8) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-square-sum-coeff-five` — A Faulhaber power sum (degree 2, coefficient 5) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-square-sum-coeff-four` — A Faulhaber power sum (degree 2, coefficient 4) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
@@ -2488,6 +2489,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-52-pow-eighteen-sub-pow-six` — 52 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 52 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 52` case check. |
 | `gzmod-52-pow-fifteen-sub-pow-three` — 52 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 52 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 52` case check. |
 | `gzmod-52-pow-nineteen-sub-pow-seven` — 52 divides n to the 19 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 52 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 52` case check. |
+| `gzmod-52-pow-seventeen-sub-pow-five` — 52 divides n to the 17 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 52 divides n to the 17 minus n to the 5, for every integer n. Provable by a finite `ZMod 52` case check. |
 | `gzmod-56-pow-eighteen-sub-pow-six` — 56 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 56 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 56` case check. |
 | `gzmod-56-pow-eleven-sub-pow-five` — 56 divides n to the 11 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 56 divides n to the 11 minus n to the 5, for every integer n. Provable by a finite `ZMod 56` case check. |
 | `gzmod-56-pow-fifteen-sub-pow-three` — 56 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 56 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 56` case check. |
