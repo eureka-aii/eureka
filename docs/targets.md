@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3026 proved · 3040 total prove-goals.**
+**11 open · 3027 proved · 3041 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -2515,6 +2515,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-54-pow-twentytwo-sub-pow-four` — 54 divides n to the 22 minus n to the 4, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 54 divides n to the 22 minus n to the 4, for every integer n. Provable by a finite `ZMod 54` case check. |
 | `gzmod-546-pow-eighteen-sub-pow-six` — 546 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 546 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 546` case check. |
 | `gzmod-546-pow-fifteen-sub-pow-three` — 546 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 546 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 546` case check. |
+| `gzmod-546-pow-nineteen-sub-pow-seven` — 546 divides n to the 19 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 546 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 546` case check. |
 | `gzmod-56-pow-eighteen-sub-pow-six` — 56 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 56 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 56` case check. |
 | `gzmod-56-pow-eleven-sub-pow-five` — 56 divides n to the 11 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 56 divides n to the 11 minus n to the 5, for every integer n. Provable by a finite `ZMod 56` case check. |
 | `gzmod-56-pow-fifteen-sub-pow-three` — 56 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 56 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 56` case check. |
