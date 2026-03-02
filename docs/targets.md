@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3069 proved · 3083 total prove-goals.**
+**11 open · 3072 proved · 3086 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -257,6 +257,8 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `faulhaber-quintic-sum-coeff-eighteen` — A Faulhaber power sum (degree 5, coefficient 18) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-quintic-sum-coeff-eleven` — A Faulhaber power sum (degree 5, coefficient 11) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-quintic-sum-coeff-fifteen` — A Faulhaber power sum (degree 5, coefficient 15) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
+| `faulhaber-quintic-sum-coeff-four` — A Faulhaber power sum (degree 5, coefficient 4) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
+| `faulhaber-quintic-sum-coeff-fourteen` — A Faulhaber power sum (degree 5, coefficient 14) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-square-sum-coeff-eight` — A Faulhaber power sum (degree 2, coefficient 8) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-square-sum-coeff-five` — A Faulhaber power sum (degree 2, coefficient 5) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `faulhaber-square-sum-coeff-four` — A Faulhaber power sum (degree 2, coefficient 4) closed form: the finite sum over k in range n has the stated closed form. | proved | 5 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
@@ -2571,6 +2573,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-60-pow-eleven-sub-pow-three` — 60 divides n to the 11 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 60 divides n to the 11 minus n to the 3, for every integer n. Provable by a finite `ZMod 60` case check. |
 | `gzmod-60-pow-seven-sub-pow-three` — 60 divides n to the 7 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 60 divides n to the 7 minus n to the 3, for every integer n. Provable by a finite `ZMod 60` case check. |
 | `gzmod-624-pow-eighteen-sub-pow-six` — 624 divides n to the 18 minus n to the 6, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 624 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 624` case check. |
+| `gzmod-624-pow-nineteen-sub-pow-seven` — 624 divides n to the 19 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 624 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 624` case check. |
 | `gzmod-624-pow-seventeen-sub-pow-five` — 624 divides n to the 17 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 624 divides n to the 17 minus n to the 5, for every integer n. Provable by a finite `ZMod 624` case check. |
 | `gzmod-624-pow-sixteen-sub-pow-four` — 624 divides n to the 16 minus n to the 4, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 624 divides n to the 16 minus n to the 4, for every integer n. Provable by a finite `ZMod 624` case check. |
 | `gzmod-66-pow-51-sub-pow-one` — 66 divides n to the 51 minus n to the 1, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 66 divides n to the 51 minus n to the 1, for every integer n. Provable by exhibiting the cofactor and `ring`. |
