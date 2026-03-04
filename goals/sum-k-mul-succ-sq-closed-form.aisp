@@ -4,7 +4,7 @@
   id≜sum-k-mul-succ-sq-closed-form
   phase≜prove
   status≜archived
-  difficulty≜2
+  difficulty≜1
 }
 ⟦Σ:Source⟧{
   src≜packages/eureka-archive-0015/backlog/sum-k-mul-succ-sq-closed-form.md

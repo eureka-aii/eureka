@@ -4,7 +4,7 @@
   id≜sumsq-ge-ab-plus-bc
   phase≜prove
   status≜archived
-  difficulty≜2
+  difficulty≜1
 }
 ⟦Σ:Source⟧{
   src≜packages/eureka-archive-0016/backlog/sumsq-ge-ab-plus-bc.md

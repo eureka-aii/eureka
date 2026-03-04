@@ -4,7 +4,7 @@
   id≜sum-icc-five-k-sub-two-mul-three-pow-pred-closed
   phase≜prove
   status≜archived
-  difficulty≜2
+  difficulty≜1
 }
 ⟦Σ:Source⟧{
   src≜packages/eureka-archive-0015/backlog/sum-icc-five-k-sub-two-mul-three-pow-pred-closed.md

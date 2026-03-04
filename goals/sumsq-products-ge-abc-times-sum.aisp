@@ -4,7 +4,7 @@
   id≜sumsq-products-ge-abc-times-sum
   phase≜prove
   status≜archived
-  difficulty≜2
+  difficulty≜1
 }
 ⟦Σ:Source⟧{
   src≜packages/eureka-archive-0013/backlog/sumsq-products-ge-abc-times-sum.md

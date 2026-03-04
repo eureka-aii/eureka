@@ -4,7 +4,7 @@
   id≜sum-two-k-sub-one-mul-two-pow
   phase≜prove
   status≜archived
-  difficulty≜2
+  difficulty≜1
 }
 ⟦Σ:Source⟧{
   src≜packages/eureka-archive-0013/backlog/sum-two-k-sub-one-mul-two-pow.md

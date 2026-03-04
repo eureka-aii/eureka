@@ -4,7 +4,7 @@
   id≜sum-range-fib-sq-eq-fib-mul-fib-succ
   phase≜prove
   status≜archived
-  difficulty≜3
+  difficulty≜1
 }
 ⟦Σ:Source⟧{
   src≜packages/eureka-archive-0013/backlog/sum-range-fib-sq-eq-fib-mul-fib-succ.md

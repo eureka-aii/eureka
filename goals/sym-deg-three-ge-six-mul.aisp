@@ -4,7 +4,7 @@
   id≜sym-deg-three-ge-six-mul
   phase≜prove
   status≜archived
-  difficulty≜3
+  difficulty≜1
 }
 ⟦Σ:Source⟧{
   src≜packages/eureka-archive-0016/backlog/sym-deg-three-ge-six-mul.md

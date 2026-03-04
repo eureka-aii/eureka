@@ -4,7 +4,7 @@
   id≜sum-range-sq-mul-four-pow-closed
   phase≜prove
   status≜archived
-  difficulty≜3
+  difficulty≜1
 }
 ⟦Σ:Source⟧{
   src≜packages/eureka-archive-0015/backlog/sum-range-sq-mul-four-pow-closed.md

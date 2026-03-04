@@ -4,7 +4,7 @@
   id≜sum-range-two-k-sub-one-mul-three-pow-closed
   phase≜prove
   status≜archived
-  difficulty≜2
+  difficulty≜1
 }
 ⟦Σ:Source⟧{
   src≜packages/eureka-archive-0013/backlog/sum-range-two-k-sub-one-mul-three-pow-closed.md
