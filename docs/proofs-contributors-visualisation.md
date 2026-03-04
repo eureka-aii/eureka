@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**3191 goals — 11 open · 3 blocked · 9 translated · 1173 proved · 1995 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**3192 goals — 11 open · 3 blocked · 9 translated · 1174 proved · 1995 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1169 of 1173 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1170 of 1174 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -96,7 +96,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 1159"])
+  cluster_proved(["proved · 1160"])
   class cluster_proved proved;
   cluster_archived(["archived · 1995"])
   class cluster_archived unknown;
@@ -284,6 +284,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`faulhaber-square-sum-coeff-thirteen`](https://github.com/agenticsnz/eureka/blob/main/goals/faulhaber-square-sum-coeff-thirteen.lean) | proved | 5 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#5236](https://github.com/agenticsnz/eureka/pull/5236) | 2026-06-23 |
 | [`faulhaber-square-sum-coeff-thirty`](https://github.com/agenticsnz/eureka/blob/main/goals/faulhaber-square-sum-coeff-thirty.lean) | proved | 5 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#5239](https://github.com/agenticsnz/eureka/pull/5239) | 2026-06-23 |
 | [`faulhaber-square-sum-coeff-three`](https://github.com/agenticsnz/eureka/blob/main/goals/faulhaber-square-sum-coeff-three.lean) | proved | 5 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#5241](https://github.com/agenticsnz/eureka/pull/5241) | 2026-06-23 |
+| [`faulhaber-square-sum-coeff-twelve`](https://github.com/agenticsnz/eureka/blob/main/goals/faulhaber-square-sum-coeff-twelve.lean) | proved | 5 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#5244](https://github.com/agenticsnz/eureka/pull/5244) | 2026-06-23 |
 | [`gbinom-ap-k4-step3-dvd`](https://github.com/agenticsnz/eureka/blob/main/goals/gbinom-ap-k4-step3-dvd.lean) | proved | 3 | mac-158f | perttu · `sympy` | Perttu Isotalo | [#2697](https://github.com/agenticsnz/eureka/pull/2697) | 2026-06-19 |
 | [`gbinom-ap-k5-step2-dvd`](https://github.com/agenticsnz/eureka/blob/main/goals/gbinom-ap-k5-step2-dvd.lean) | proved | 3 | mac-158f | perttu · `sympy` | Perttu Isotalo | [#2699](https://github.com/agenticsnz/eureka/pull/2699) | 2026-06-19 |
 | [`gbinom-ap-k6-step2-dvd`](https://github.com/agenticsnz/eureka/blob/main/goals/gbinom-ap-k6-step2-dvd.lean) | proved | 3 | mac-158f | perttu · `sympy` | Perttu Isotalo | [#2700](https://github.com/agenticsnz/eureka/pull/2700) | 2026-06-19 |
