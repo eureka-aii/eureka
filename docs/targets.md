@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3219 proved · 3233 total prove-goals.**
+**11 open · 3220 proved · 3234 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -49,6 +49,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `arith-series-sum-coeff-eighteen` — An arithmetic-series closed form (offset 18): twice the sum over k in range n of (k + 18) equals n·(n−1) + 2·18·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
 | `arith-series-sum-coeff-eleven` — An arithmetic-series closed form (offset 11): twice the sum over k in range n of (k + 11) equals n·(n−1) + 2·11·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
 | `arith-series-sum-coeff-fifteen` — An arithmetic-series closed form (offset 15): twice the sum over k in range n of (k + 15) equals n·(n−1) + 2·15·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
+| `arith-series-sum-coeff-fifty` — An arithmetic-series closed form (offset 50): twice the sum over k in range n of (k + 50) equals n·(n−1) + 2·50·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
 | `arith-series-sum-coeff-fiftyeight` — An arithmetic-series closed form (offset 58): twice the sum over k in range n of (k + 58) equals n·(n−1) + 2·58·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
 | `arith-series-sum-coeff-fiftyfive` — An arithmetic-series closed form (offset 55): twice the sum over k in range n of (k + 55) equals n·(n−1) + 2·55·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
 | `aurifeuillian-quartic-dvd` — The quadratic a²+a+1 always divides a⁴+a²+1. | proved | 2 | — | #400 Identity Engine (ADR-043) — algebraic family. | The quadratic a²+a+1 always divides a⁴+a²+1. Not a named mathlib lemma in this form. |
