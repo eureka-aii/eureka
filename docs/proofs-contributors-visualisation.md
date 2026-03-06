@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**3310 goals — 11 open · 3 blocked · 9 translated · 1224 proved · 2063 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**3313 goals — 11 open · 3 blocked · 9 translated · 1227 proved · 2063 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1220 of 1224 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1223 of 1227 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -96,7 +96,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 1210"])
+  cluster_proved(["proved · 1213"])
   class cluster_proved proved;
   cluster_archived(["archived · 2063"])
   class cluster_archived unknown;
@@ -170,11 +170,14 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`alt-geometric-ratio-seventyfour`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-seventyfour.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5362](https://github.com/agenticsnz/eureka/pull/5362) | 2026-06-23 |
 | [`alt-geometric-ratio-seventynine`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-seventynine.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5361](https://github.com/agenticsnz/eureka/pull/5361) | 2026-06-23 |
 | [`alt-geometric-ratio-seventyone`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-seventyone.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5364](https://github.com/agenticsnz/eureka/pull/5364) | 2026-06-23 |
+| [`alt-geometric-ratio-seventyseven`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-seventyseven.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5363](https://github.com/agenticsnz/eureka/pull/5363) | 2026-06-23 |
 | [`alt-geometric-ratio-seventysix`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-seventysix.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5365](https://github.com/agenticsnz/eureka/pull/5365) | 2026-06-23 |
 | [`alt-geometric-ratio-seventythree`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-seventythree.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5366](https://github.com/agenticsnz/eureka/pull/5366) | 2026-06-23 |
 | [`alt-geometric-ratio-seventytwo`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-seventytwo.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5367](https://github.com/agenticsnz/eureka/pull/5367) | 2026-06-23 |
 | [`alt-geometric-ratio-six`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-six.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5368](https://github.com/agenticsnz/eureka/pull/5368) | 2026-06-23 |
 | [`alt-geometric-ratio-sixteen`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-sixteen.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5369](https://github.com/agenticsnz/eureka/pull/5369) | 2026-06-23 |
+| [`alt-geometric-ratio-sixty`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-sixty.lean) | proved | 5 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5371](https://github.com/agenticsnz/eureka/pull/5371) | 2026-06-23 |
+| [`alt-geometric-ratio-sixtyeight`](https://github.com/agenticsnz/eureka/blob/main/goals/alt-geometric-ratio-sixtyeight.lean) | proved | 5 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5372](https://github.com/agenticsnz/eureka/pull/5372) | 2026-06-23 |
 | [`arith-series-sum-coeff-eight`](https://github.com/agenticsnz/eureka/blob/main/goals/arith-series-sum-coeff-eight.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5295](https://github.com/agenticsnz/eureka/pull/5295) | 2026-06-23 |
 | [`arith-series-sum-coeff-eighteen`](https://github.com/agenticsnz/eureka/blob/main/goals/arith-series-sum-coeff-eighteen.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5298](https://github.com/agenticsnz/eureka/pull/5298) | 2026-06-23 |
 | [`arith-series-sum-coeff-eleven`](https://github.com/agenticsnz/eureka/blob/main/goals/arith-series-sum-coeff-eleven.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5296](https://github.com/agenticsnz/eureka/pull/5296) | 2026-06-23 |
