@@ -1,0 +1,20 @@
+𝔸5.1.goal.alt-geometric-ratio-seventyseven@2026-06-23
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜alt-geometric-ratio-seventyseven
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/alt-geometric-ratio-seventyseven.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/alt-geometric-ratio-seventyseven.lean
+  sha≜c77d1f1e6924d37e64be80f87169de7f5899506851f00cbb8dfdc6095fa799bb
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.85;τ≜◊⁺⟩
