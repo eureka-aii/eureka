@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3309 proved · 3323 total prove-goals.**
+**11 open · 3311 proved · 3325 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -90,6 +90,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `alt-geometric-ratio-thirtyone` — An alternating geometric series closed form (ratio -31): (31+1) times the sum over k in range n of (-31)^k equals 1 - (-31)^n. | proved | 1 | — | self-seeded alternating-geometric identity family. | geometric telescoping with ratio -r; proved by induction on n. |
 | `alt-geometric-ratio-thirtyseven` — An alternating geometric series closed form (ratio -37): (37+1) times the sum over k in range n of (-37)^k equals 1 - (-37)^n. | proved | 1 | — | self-seeded alternating-geometric identity family. | geometric telescoping with ratio -r; proved by induction on n. |
 | `alt-geometric-ratio-thirtysix` — An alternating geometric series closed form (ratio -36): (36+1) times the sum over k in range n of (-36)^k equals 1 - (-36)^n. | proved | 1 | — | self-seeded alternating-geometric identity family. | geometric telescoping with ratio -r; proved by induction on n. |
+| `alt-geometric-ratio-thirtythree` — An alternating geometric series closed form (ratio -33): (33+1) times the sum over k in range n of (-33)^k equals 1 - (-33)^n. | proved | 5 | — | self-seeded alternating-geometric identity family. | geometric telescoping with ratio -r; proved by induction on n. |
 | `alt-sum-range-choose-sq-eq-zero-odd` — For odd n, the alternating sum of (-1)^k times the square of n-choose-k vanishes. | proved | 3 | — | #400 Identity Engine (ADR-043) — binomial family; promoted from candidate backlog (#610). | For odd n, the alternating sum of (-1)^k times the square of n-choose-k vanishes. Not a named mathlib lemma in this form. |
 | `alt-sum-range-sq-eq-signed-pronic` — Twice the alternating sum of the first n+1 squares equals (-1)^n times the n-th pronic number n(n+1). | proved | 1 | — | #400 Identity Engine (ADR-043) — closed-form sum family; promoted from candidate backlog. | Twice the alternating sum of the first n+1 squares equals (-1)^n times the n-th pronic number n(n+1). Not a named mathlib lemma in this form. |
 | `alt-sum-range-two-k-add-one-eq-signed-n` — The alternating sum of the odd numbers (2k+1) over k below n equals (-1)^(n+1) times n. | proved | 2 | — | #400 Identity Engine (ADR-043) — binomial family; promoted from candidate backlog (#610). | The alternating sum of the odd numbers (2k+1) over k below n equals (-1)^(n+1) times n. Not a named mathlib lemma in this form. |
@@ -2261,6 +2262,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-189-pow-twentytwo-sub-pow-four` — 189 divides n to the 22 minus n to the 4, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 189 divides n to the 22 minus n to the 4, for every integer n. Provable by a finite `ZMod 189` case check. |
 | `gzmod-192-pow-twentyfive-sub-pow-nine` — 192 divides n to the 25 minus n to the 9, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 192` case check. |
 | `gzmod-192-pow-twentyfour-sub-pow-eight` — 192 divides n to the 24 minus n to the 8, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 192` case check. |
+| `gzmod-192-pow-twentythree-sub-pow-seven` — 192 divides n to the 23 minus n to the 7, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 192` case check. |
 | `gzmod-195-pow-eighteen-sub-pow-six` — 195 divides n to the 18 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 195 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 195` case check. |
 | `gzmod-195-pow-fifteen-sub-pow-three` — 195 divides n to the 15 minus n to the 3, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 195 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 195` case check. |
 | `gzmod-195-pow-nineteen-sub-pow-seven` — 195 divides n to the 19 minus n to the 7, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 195 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 195` case check. |
