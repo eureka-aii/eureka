@@ -1,0 +1,20 @@
+𝔸5.1.goal.gzmod-192-pow-twentytwo-sub-pow-six@2026-06-23
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gzmod-192-pow-twentytwo-sub-pow-six
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/gzmod-192-pow-twentytwo-sub-pow-six.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gzmod-192-pow-twentytwo-sub-pow-six.lean
+  sha≜b2364ec6998d550e48d52b9d1533eb9a37e2018f4ea6b108a093652a4b6fb424
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
