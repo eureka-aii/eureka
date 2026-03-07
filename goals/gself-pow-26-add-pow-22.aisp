@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gself-pow-26-add-pow-22
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gself-pow-26-add-pow-22.md
+  src≜packages/eureka-archive-0058/backlog/gself-pow-26-add-pow-22.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gself-pow-26-add-pow-22.lean
+  lean≜packages/eureka-archive-0058/goals/gself-pow-26-add-pow-22.lean
   sha≜8f768b682c434821681f594ce3e7577413ba5e2905c26584c196cad02ae4d7d3
   aff≜0
 }
