@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3330 proved · 3344 total prove-goals.**
+**11 open · 3334 proved · 3348 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -144,6 +144,10 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `arith-series-sum-coeff-forty` — An arithmetic-series closed form (offset 40): twice the sum over k in range n of (k + 40) equals n·(n−1) + 2·40·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
 | `arith-series-sum-coeff-fortyeight` — An arithmetic-series closed form (offset 48): twice the sum over k in range n of (k + 48) equals n·(n−1) + 2·48·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
 | `arith-series-sum-coeff-fortyfive` — An arithmetic-series closed form (offset 45): twice the sum over k in range n of (k + 45) equals n·(n−1) + 2·45·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
+| `arith-series-sum-coeff-fortyfour` — An arithmetic-series closed form (offset 44): twice the sum over k in range n of (k + 44) equals n·(n−1) + 2·44·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
+| `arith-series-sum-coeff-fortynine` — An arithmetic-series closed form (offset 49): twice the sum over k in range n of (k + 49) equals n·(n−1) + 2·49·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
+| `arith-series-sum-coeff-fortyone` — An arithmetic-series closed form (offset 41): twice the sum over k in range n of (k + 41) equals n·(n−1) + 2·41·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
+| `arith-series-sum-coeff-fortyseven` — An arithmetic-series closed form (offset 47): twice the sum over k in range n of (k + 47) equals n·(n−1) + 2·47·n. | proved | 1 | — | self-seeded arithmetic-series identity family. | Gauss summation; proved by induction on n. |
 | `aurifeuillian-quartic-dvd` — The quadratic a²+a+1 always divides a⁴+a²+1. | proved | 2 | — | #400 Identity Engine (ADR-043) — algebraic family. | The quadratic a²+a+1 always divides a⁴+a²+1. Not a named mathlib lemma in this form. |
 | `bezout-eleven-thirteen-eq-one` — There exist integers x, y with 11x + 13y = 1. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | There exist integers x, y with 11x + 13y = 1. Not a named mathlib lemma in this form. |
 | `bezout-five-seven-eq-one` — There exist integers x, y with 5x + 7y = 1. | proved | 2 | — | #400 Identity Engine (ADR-043) — gcd/coprimality family; promoted from candidate backlog (#610). | There exist integers x, y with 5x + 7y = 1. Not a named mathlib lemma in this form. |
