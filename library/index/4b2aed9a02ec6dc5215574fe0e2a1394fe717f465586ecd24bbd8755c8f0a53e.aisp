@@ -1,0 +1,8 @@
+𝔸5.1.lemma.4b2aed9a02ec@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜4b2aed9a02ec6dc5215574fe0e2a1394fe717f465586ecd24bbd8755c8f0a53e; goal≜faulhaber-cube-sum-coeff-fiftyeight; name≜faulhaber_cube_sum_coeff_fiftyeight}
+⟦Σ:Source⟧{src≜goals/faulhaber-cube-sum-coeff-fiftyeight.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.85;τ≜◊⁺⟩
