@@ -1,0 +1,8 @@
+𝔸5.1.lemma.afbfd73bc946@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜afbfd73bc94649617fa672403f5a5cfe28fb2dcfc7de2de2f2b6c461538d461b; goal≜faulhaber-cube-sum-coeff-sixtynine; name≜faulhaber_cube_sum_coeff_sixtynine}
+⟦Σ:Source⟧{src≜goals/faulhaber-cube-sum-coeff-sixtynine.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.85;τ≜◊⁺⟩
