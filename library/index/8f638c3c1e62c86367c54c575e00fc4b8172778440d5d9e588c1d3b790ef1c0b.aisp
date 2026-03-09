@@ -1,0 +1,8 @@
+𝔸5.1.lemma.8f638c3c1e62@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜8f638c3c1e62c86367c54c575e00fc4b8172778440d5d9e588c1d3b790ef1c0b; goal≜faulhaber-quintic-sum-coeff-fiftynine; name≜faulhaber_quintic_sum_coeff_fiftynine}
+⟦Σ:Source⟧{src≜goals/faulhaber-quintic-sum-coeff-fiftynine.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.85;τ≜◊⁺⟩
