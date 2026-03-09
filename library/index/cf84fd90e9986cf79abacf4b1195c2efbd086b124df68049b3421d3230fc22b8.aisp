@@ -1,0 +1,8 @@
+𝔸5.1.lemma.cf84fd90e998@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜cf84fd90e9986cf79abacf4b1195c2efbd086b124df68049b3421d3230fc22b8; goal≜faulhaber-quartic-sum-coeff-fiftyseven; name≜faulhaber_quartic_sum_coeff_fiftyseven}
+⟦Σ:Source⟧{src≜goals/faulhaber-quartic-sum-coeff-fiftyseven.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.85;τ≜◊⁺⟩
