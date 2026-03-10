@@ -1,0 +1,8 @@
+𝔸5.1.lemma.975bc28eacf1@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜975bc28eacf14d382fb2533c7189c3b94a71a55e1e7920efc17e02bd0ae57425; goal≜faulhaber-square-sum-coeff-seventyone; name≜faulhaber_square_sum_coeff_seventyone}
+⟦Σ:Source⟧{src≜goals/faulhaber-square-sum-coeff-seventyone.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.85;τ≜◊⁺⟩
