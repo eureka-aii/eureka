@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3509 proved · 3523 total prove-goals.**
+**11 open · 3512 proved · 3526 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -806,6 +806,9 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `geometric-series-ratio-fortyseven` — A geometric series with ratio 47 closed form: the finite sum over k in range n has the stated closed form. | proved | 1 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `geometric-series-ratio-fortysix` — A geometric series with ratio 46 closed form: the finite sum over k in range n has the stated closed form. | proved | 1 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `geometric-series-ratio-fortythree` — A geometric series with ratio 43 closed form: the finite sum over k in range n has the stated closed form. | proved | 1 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
+| `geometric-series-ratio-fortytwo` — A geometric series with ratio 42 closed form: the finite sum over k in range n has the stated closed form. | proved | 1 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
+| `geometric-series-ratio-four` — A geometric series with ratio 4 closed form: the finite sum over k in range n has the stated closed form. | proved | 1 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
+| `geometric-series-ratio-fourteen` — A geometric series with ratio 14 closed form: the finite sum over k in range n has the stated closed form. | proved | 1 | — | self-seeded finite-sum closed-form family. | proved by induction on n with `ring`. |
 | `geud-30-pow-69-sub-self` — 30 (= 2 * 3 * 5) divides n to the 69 minus n, for every integer n. Here 30 is the EXACT maximal universal divisor P(69): the product of all primes p with (p-1) dividing 68. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 30 (= 2 * 3 * 5) divides n to the 69 minus n, for every integer n. Here 30 is the EXACT maximal universal divisor P(69): the product of all primes p with (p-1) dividing 68. Provable by exhibiting the cofactor and `ring`. |
 | `geud-30-pow-77-sub-self` — 30 (= 2 * 3 * 5) divides n to the 77 minus n, for every integer n. Here 30 is the EXACT maximal universal divisor P(77): the product of all primes p with (p-1) dividing 76. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 30 (= 2 * 3 * 5) divides n to the 77 minus n, for every integer n. Here 30 is the EXACT maximal universal divisor P(77): the product of all primes p with (p-1) dividing 76. Provable by exhibiting the cofactor and `ring`. |
 | `geud-30-pow-five-sub-self` — 30 (= 2 * 3 * 5) divides n to the 5 minus n, for every integer n. Here 30 is the EXACT maximal universal divisor P(5): the product of all primes p with (p-1) dividing 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 30 (= 2 * 3 * 5) divides n to the 5 minus n, for every integer n. Here 30 is the EXACT maximal universal divisor P(5): the product of all primes p with (p-1) dividing 4. Provable by exhibiting the cofactor and `ring`. |
