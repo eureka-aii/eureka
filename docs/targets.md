@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3571 proved · 3585 total prove-goals.**
+**11 open · 3574 proved · 3588 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -2394,6 +2394,9 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-105-pow-seventeen-sub-pow-five` — 105 divides n to the 17 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 105` case check. |
 | `gzmod-105-pow-sixteen-sub-pow-four` — 105 divides n to the 16 minus n to the 4, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 105` case check. |
 | `gzmod-108-pow-twentyfour-sub-pow-six` — 108 divides n to the 24 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 108` case check. |
+| `gzmod-108-pow-twentyone-sub-pow-three` — 108 divides n to the 21 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 108` case check. |
+| `gzmod-108-pow-twentythree-sub-pow-five` — 108 divides n to the 23 minus n to the 5, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 108` case check. |
+| `gzmod-108-pow-twentytwo-sub-pow-four` — 108 divides n to the 22 minus n to the 4, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 108` case check. |
 | `gzmod-112-pow-eighteen-sub-pow-six` — 112 divides n to the 18 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 112 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 112` case check. |
 | `gzmod-112-pow-nineteen-sub-pow-seven` — 112 divides n to the 19 minus n to the 7, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 112 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 112` case check. |
 | `gzmod-112-pow-seventeen-sub-pow-five` — 112 divides n to the 17 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 112 divides n to the 17 minus n to the 5, for every integer n. Provable by a finite `ZMod 112` case check. |
