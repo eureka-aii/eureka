@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3600 proved · 3614 total prove-goals.**
+**11 open · 3601 proved · 3615 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -2562,6 +2562,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-204-pow-nineteen-sub-pow-three` — 204 divides n to the 19 minus n to the 3, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 204` case check. |
 | `gzmod-204-pow-twenty-sub-pow-four` — 204 divides n to the 20 minus n to the 4, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 204` case check. |
 | `gzmod-204-pow-twentyone-sub-pow-five` — 204 divides n to the 21 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 204` case check. |
+| `gzmod-204-pow-twentytwo-sub-pow-six` — 204 divides n to the 22 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 204` case check. |
 | `gzmod-208-pow-eighteen-sub-pow-six` — 208 divides n to the 18 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 208 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 208` case check. |
 | `gzmod-208-pow-nineteen-sub-pow-seven` — 208 divides n to the 19 minus n to the 7, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 208 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 208` case check. |
 | `gzmod-208-pow-seventeen-sub-pow-five` — 208 divides n to the 17 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 208 divides n to the 17 minus n to the 5, for every integer n. Provable by a finite `ZMod 208` case check. |
