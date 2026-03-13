@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3608 proved · 3622 total prove-goals.**
+**11 open · 3610 proved · 3624 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -3110,8 +3110,10 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-63-pow-sixteen-sub-pow-four` — 63 divides n to the 16 minus n to the 4, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 63 divides n to the 16 minus n to the 4, for every integer n. Provable by a finite `ZMod 63` case check. |
 | `gzmod-63-pow-ten-sub-pow-four` — 63 divides n to the 10 minus n to the 4, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 63 divides n to the 10 minus n to the 4, for every integer n. Provable by a finite `ZMod 63` case check. |
 | `gzmod-63-pow-twentyone-sub-pow-three` — 63 divides n to the 21 minus n to the 3, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 63 divides n to the 21 minus n to the 3, for every integer n. Provable by a finite `ZMod 63` case check. |
-| `gzmod-630-pow-fifteen-sub-pow-three` — 630 divides n to the 15 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 630 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 630` case check. |
-| `gzmod-630-pow-nineteen-sub-pow-seven` — 630 divides n to the 19 minus n to the 7, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 630 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 630` case check. |
+| `gzmod-630-pow-eighteen-sub-pow-six` — 630 divides n to the 18 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 630 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 630` case check. |
+| `gzmod-630-pow-fifteen-sub-pow-three` — 630 divides n to the 15 minus n to the 3, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 630 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 630` case check. |
+| `gzmod-630-pow-nineteen-sub-pow-seven` — 630 divides n to the 19 minus n to the 7, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 630 divides n to the 19 minus n to the 7, for every integer n. Provable by a finite `ZMod 630` case check. |
+| `gzmod-64-pow-twentyfive-sub-pow-nine` — 64 divides n to the 25 minus n to the 9, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 64 divides n to the 25 minus n to the 9, for every integer n. Provable by a finite `ZMod 64` case check. |
 | `gzmod-66-pow-51-sub-pow-one` — 66 divides n to the 51 minus n to the 1, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 66 divides n to the 51 minus n to the 1, for every integer n. Provable by exhibiting the cofactor and `ring`. |
 | `gzmod-72-pow-eighteen-sub-pow-six` — 72 divides n to the 18 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 72 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 72` case check. |
 | `gzmod-72-pow-eleven-sub-pow-five` — 72 divides n to the 11 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 72 divides n to the 11 minus n to the 5, for every integer n. Provable by a finite `ZMod 72` case check. |
