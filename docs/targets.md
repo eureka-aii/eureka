@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3627 proved · 3641 total prove-goals.**
+**11 open · 3628 proved · 3642 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -3131,7 +3131,8 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-66-pow-seventeen-sub-pow-seven` — 66 divides n to the 17 minus n to the 7, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 66 divides n to the 17 minus n to the 7, for every integer n. Provable by a finite `ZMod 66` case check. |
 | `gzmod-66-pow-sixteen-sub-pow-six` — 66 divides n to the 16 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 66 divides n to the 16 minus n to the 6, for every integer n. Provable by a finite `ZMod 66` case check. |
 | `gzmod-66-pow-thirteen-sub-pow-three` — 66 divides n to the 13 minus n to the 3, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 66 divides n to the 13 minus n to the 3, for every integer n. Provable by a finite `ZMod 66` case check. |
-| `gzmod-68-pow-nineteen-sub-pow-three` — 68 divides n to the 19 minus n to the 3, for every integer n. | proved | 3 | — | self-seeded polynomial-divisibility identity family. | 68 divides n to the 19 minus n to the 3, for every integer n. Provable by a finite `ZMod 68` case check. |
+| `gzmod-68-pow-nineteen-sub-pow-three` — 68 divides n to the 19 minus n to the 3, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 68 divides n to the 19 minus n to the 3, for every integer n. Provable by a finite `ZMod 68` case check. |
+| `gzmod-68-pow-twenty-sub-pow-four` — 68 divides n to the 20 minus n to the 4, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 68 divides n to the 20 minus n to the 4, for every integer n. Provable by a finite `ZMod 68` case check. |
 | `gzmod-72-pow-eighteen-sub-pow-six` — 72 divides n to the 18 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 72 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 72` case check. |
 | `gzmod-72-pow-eleven-sub-pow-five` — 72 divides n to the 11 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 72 divides n to the 11 minus n to the 5, for every integer n. Provable by a finite `ZMod 72` case check. |
 | `gzmod-72-pow-fifteen-sub-pow-three` — 72 divides n to the 15 minus n to the 3, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 72 divides n to the 15 minus n to the 3, for every integer n. Provable by a finite `ZMod 72` case check. |
