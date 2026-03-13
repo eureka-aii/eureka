@@ -1,0 +1,20 @@
+𝔸5.1.goal.gzmod-64-pow-twentythree-sub-pow-seven@2026-06-18
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gzmod-64-pow-twentythree-sub-pow-seven
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/gzmod-64-pow-twentythree-sub-pow-seven.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gzmod-64-pow-twentythree-sub-pow-seven.lean
+  sha≜14d7c042fba2be864ceea70236381661066f5ed2732f7a56f68b9baf088870de
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
