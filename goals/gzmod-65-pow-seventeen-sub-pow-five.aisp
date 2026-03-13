@@ -1,0 +1,20 @@
+𝔸5.1.goal.gzmod-65-pow-seventeen-sub-pow-five@2026-06-18
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gzmod-65-pow-seventeen-sub-pow-five
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/gzmod-65-pow-seventeen-sub-pow-five.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gzmod-65-pow-seventeen-sub-pow-five.lean
+  sha≜ee90ce5529d2ae040b4ef866dc77721ae2bf84efb5ac2e5f098a102c2d17ddaa
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
