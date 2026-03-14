@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**3663 goals — 11 open · 3 blocked · 9 translated · 1441 proved · 2199 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**3664 goals — 11 open · 3 blocked · 9 translated · 1442 proved · 2199 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1437 of 1441 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1438 of 1442 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -96,7 +96,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 1427"])
+  cluster_proved(["proved · 1428"])
   class cluster_proved proved;
   cluster_archived(["archived · 2199"])
   class cluster_archived unknown;
@@ -1556,6 +1556,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gzmod-70-pow-sixteen-sub-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-70-pow-sixteen-sub-pow-four.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5774](https://github.com/agenticsnz/eureka/pull/5774) | 2026-06-24 |
 | [`gzmod-720-pow-eighteen-sub-pow-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-720-pow-eighteen-sub-pow-six.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5775](https://github.com/agenticsnz/eureka/pull/5775) | 2026-06-24 |
 | [`gzmod-720-pow-nineteen-sub-pow-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-720-pow-nineteen-sub-pow-seven.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5776](https://github.com/agenticsnz/eureka/pull/5776) | 2026-06-24 |
+| [`gzmod-720-pow-seventeen-sub-pow-five`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-720-pow-seventeen-sub-pow-five.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5778](https://github.com/agenticsnz/eureka/pull/5778) | 2026-06-24 |
 | [`gzmod-720-pow-sixteen-sub-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-720-pow-sixteen-sub-pow-four.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5779](https://github.com/agenticsnz/eureka/pull/5779) | 2026-06-24 |
 | [`nat-sq-lt-two-pow`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow.lean) | proved | 3 | — | adam91holt · `gpt-5.5` | — | — | 2026-06-14 |
 | [`nat-sq-lt-two-pow-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/nat-sq-lt-two-pow-s1.lean) | proved | 1 | oma-2-c50d | perttu | Perttu Isotalo | [#442](https://github.com/agenticsnz/eureka/pull/442) | 2026-06-14 |
