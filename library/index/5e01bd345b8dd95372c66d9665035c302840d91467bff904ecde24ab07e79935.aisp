@@ -1,0 +1,8 @@
+𝔸5.1.lemma.5e01bd345b8d@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜5e01bd345b8dd95372c66d9665035c302840d91467bff904ecde24ab07e79935; goal≜odd-square-sum-coeff-fiftysix; name≜odd_square_sum_coeff_fiftysix}
+⟦Σ:Source⟧{src≜goals/odd-square-sum-coeff-fiftysix.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.70;τ≜◊⁺⟩
