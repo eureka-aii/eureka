@@ -1,0 +1,20 @@
+𝔸5.1.goal.demo-add-comm@2026-06-24
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜demo-add-comm
+  phase≜prove
+  status≜open
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/demo-add-comm.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/demo-add-comm.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
