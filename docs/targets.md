@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**11 open · 3729 proved · 3743 total prove-goals.**
+**11 open · 3730 proved · 3744 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -2542,6 +2542,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gzmod-160-pow-sixteen-sub-pow-eight` — 160 divides n to the 16 minus n to the 8, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 160 divides n to the 16 minus n to the 8, for every integer n. Provable by a finite `ZMod 160` case check. |
 | `gzmod-160-pow-thirteen-sub-pow-five` — 160 divides n to the 13 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 160 divides n to the 13 minus n to the 5, for every integer n. Provable by a finite `ZMod 160` case check. |
 | `gzmod-160-pow-twentyone-sub-pow-five` — 160 divides n to the 21 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 160` case check. |
+| `gzmod-160-pow-twentythree-sub-pow-seven` — 160 divides n to the 23 minus n to the 7, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 160` case check. |
 | `gzmod-160-pow-twentytwo-sub-pow-six` — 160 divides n to the 22 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | provable by a finite `ZMod 160` case check. |
 | `gzmod-168-pow-eighteen-sub-pow-six` — 168 divides n to the 18 minus n to the 6, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 168 divides n to the 18 minus n to the 6, for every integer n. Provable by a finite `ZMod 168` case check. |
 | `gzmod-168-pow-eleven-sub-pow-five` — 168 divides n to the 11 minus n to the 5, for every integer n. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | 168 divides n to the 11 minus n to the 5, for every integer n. Provable by a finite `ZMod 168` case check. |
