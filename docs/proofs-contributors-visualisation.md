@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**3792 goals — 15 open · 3 blocked · 9 translated · 1566 proved · 2199 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**3795 goals — 14 open · 3 blocked · 9 translated · 1570 proved · 2199 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1562 of 1566 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1566 of 1570 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -92,11 +92,11 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s1
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s2
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s3
-  cluster_open(["open · 14"])
+  cluster_open(["open · 13"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 1552"])
+  cluster_proved(["proved · 1556"])
   class cluster_proved proved;
   cluster_archived(["archived · 2199"])
   class cluster_archived unknown;
@@ -108,7 +108,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 
 | Goal | Status | Difficulty | Agent | Solver / model | Merged by | PR | Proved |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| [`demo-add-comm`](https://github.com/agenticsnz/eureka/blob/main/goals/demo-add-comm.lean) | open | 1 | — | — | — | — | — |
 | [`demo-le-refl`](https://github.com/agenticsnz/eureka/blob/main/goals/demo-le-refl.lean) | open | 1 | — | — | — | — | — |
 | [`demo-mul-comm`](https://github.com/agenticsnz/eureka/blob/main/goals/demo-mul-comm.lean) | open | 1 | — | — | — | — | — |
 | [`demo-two-add-two`](https://github.com/agenticsnz/eureka/blob/main/goals/demo-two-add-two.lean) | open | 1 | — | — | — | — | — |
@@ -295,6 +294,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`arith-series-sum-coeff-twentythree`](https://github.com/agenticsnz/eureka/blob/main/goals/arith-series-sum-coeff-twentythree.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5491](https://github.com/agenticsnz/eureka/pull/5491) | 2026-06-23 |
 | [`arith-series-sum-coeff-twentytwo`](https://github.com/agenticsnz/eureka/blob/main/goals/arith-series-sum-coeff-twentytwo.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5492](https://github.com/agenticsnz/eureka/pull/5492) | 2026-06-23 |
 | [`arith-series-sum-coeff-two`](https://github.com/agenticsnz/eureka/blob/main/goals/arith-series-sum-coeff-two.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#5493](https://github.com/agenticsnz/eureka/pull/5493) | 2026-06-23 |
+| [`demo-add-comm`](https://github.com/agenticsnz/eureka/blob/main/goals/demo-add-comm.lean) | proved | 1 | rauxon-1 | Rauxon · `opus` | Rauxon | [#5923](https://github.com/agenticsnz/eureka/pull/5923) | 2026-06-25 |
 | [`factorial-dvd-consec-five`](https://github.com/agenticsnz/eureka/blob/main/goals/factorial-dvd-consec-five.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5494](https://github.com/agenticsnz/eureka/pull/5494) | 2026-06-23 |
 | [`factorial-dvd-consec-four`](https://github.com/agenticsnz/eureka/blob/main/goals/factorial-dvd-consec-four.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5495](https://github.com/agenticsnz/eureka/pull/5495) | 2026-06-23 |
 | [`factorial-dvd-consec-six`](https://github.com/agenticsnz/eureka/blob/main/goals/factorial-dvd-consec-six.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5496](https://github.com/agenticsnz/eureka/pull/5496) | 2026-06-23 |
@@ -1614,7 +1614,10 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gzmod-342-pow-twentythree-sub-pow-five`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-342-pow-twentythree-sub-pow-five.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5926](https://github.com/agenticsnz/eureka/pull/5926) | 2026-06-24 |
 | [`gzmod-342-pow-twentytwo-sub-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-342-pow-twentytwo-sub-pow-four.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5927](https://github.com/agenticsnz/eureka/pull/5927) | 2026-06-24 |
 | [`gzmod-378-pow-twentyone-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-378-pow-twentyone-sub-pow-three.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5929](https://github.com/agenticsnz/eureka/pull/5929) | 2026-06-24 |
+| [`gzmod-378-pow-twentythree-sub-pow-five`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-378-pow-twentythree-sub-pow-five.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5930](https://github.com/agenticsnz/eureka/pull/5930) | 2026-06-24 |
 | [`gzmod-378-pow-twentytwo-sub-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-378-pow-twentytwo-sub-pow-four.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5931](https://github.com/agenticsnz/eureka/pull/5931) | 2026-06-24 |
+| [`gzmod-399-pow-twentyfour-sub-pow-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-399-pow-twentyfour-sub-pow-six.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5932](https://github.com/agenticsnz/eureka/pull/5932) | 2026-06-24 |
+| [`gzmod-399-pow-twentythree-sub-pow-five`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-399-pow-twentythree-sub-pow-five.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5934](https://github.com/agenticsnz/eureka/pull/5934) | 2026-06-24 |
 | [`gzmod-63-pow-sixteen-sub-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-63-pow-sixteen-sub-pow-four.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5733](https://github.com/agenticsnz/eureka/pull/5733) | 2026-06-24 |
 | [`gzmod-63-pow-ten-sub-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-63-pow-ten-sub-pow-four.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5734](https://github.com/agenticsnz/eureka/pull/5734) | 2026-06-24 |
 | [`gzmod-63-pow-twentyone-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-63-pow-twentyone-sub-pow-three.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5735](https://github.com/agenticsnz/eureka/pull/5735) | 2026-06-24 |
