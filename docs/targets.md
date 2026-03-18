@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**13 open · 3781 proved · 3797 total prove-goals.**
+**13 open · 3782 proved · 3798 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -2080,6 +2080,7 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-three-pow-28-add-pow-four` — n to the 3 divides n to the 28 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 28 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-28-add-pow-fourteen` — n to the 3 divides n to the 28 plus n to the 14. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 28 plus n to the 14. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-28-add-pow-seven` — n to the 3 divides n to the 28 plus n to the 7. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 28 plus n to the 7. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-three-pow-28-add-pow-sixteen` — n to the 3 divides n to the 28 plus n to the 16. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 28 plus n to the 16. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-28-add-pow-ten` — n to the 3 divides n to the 28 plus n to the 10. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 28 plus n to the 10. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-28-add-pow-thirteen` — n to the 3 divides n to the 28 plus n to the 13. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 28 plus n to the 13. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-three-pow-28-add-pow-three` — n to the 3 divides n to the 28 plus n to the 3. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 3 divides n to the 28 plus n to the 3. Provable by exhibiting the cofactor and `ring`. |
