@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**3916 goals — 11 open · 3 blocked · 9 translated · 1694 proved · 2199 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**3917 goals — 11 open · 3 blocked · 9 translated · 1695 proved · 2199 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1690 of 1694 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1691 of 1695 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -96,7 +96,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 1680"])
+  cluster_proved(["proved · 1681"])
   class cluster_proved proved;
   cluster_archived(["archived · 2199"])
   class cluster_archived unknown;
@@ -1812,10 +1812,11 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`shift-square-sum-coeff-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seven.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6089](https://github.com/agenticsnz/eureka/pull/6089) | 2026-06-24 |
 | [`shift-square-sum-coeff-seventeen`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventeen.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6090](https://github.com/agenticsnz/eureka/pull/6090) | 2026-06-24 |
 | [`shift-square-sum-coeff-seventy`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventy.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6091](https://github.com/agenticsnz/eureka/pull/6091) | 2026-06-24 |
+| [`shift-square-sum-coeff-seventyeight`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventyeight.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6092](https://github.com/agenticsnz/eureka/pull/6092) | 2026-06-24 |
 | [`shift-square-sum-coeff-seventyfive`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventyfive.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6093](https://github.com/agenticsnz/eureka/pull/6093) | 2026-06-24 |
-| [`shift-square-sum-coeff-seventyfour`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventyfour.lean) | proved | 4 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6094](https://github.com/agenticsnz/eureka/pull/6094) | 2026-06-24 |
+| [`shift-square-sum-coeff-seventyfour`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventyfour.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6094](https://github.com/agenticsnz/eureka/pull/6094) | 2026-06-24 |
 | [`shift-square-sum-coeff-seventynine`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventynine.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6095](https://github.com/agenticsnz/eureka/pull/6095) | 2026-06-24 |
-| [`shift-square-sum-coeff-seventyone`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventyone.lean) | proved | 4 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6096](https://github.com/agenticsnz/eureka/pull/6096) | 2026-06-24 |
+| [`shift-square-sum-coeff-seventyone`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventyone.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6096](https://github.com/agenticsnz/eureka/pull/6096) | 2026-06-24 |
 | [`shift-square-sum-coeff-seventyseven`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-seventyseven.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6097](https://github.com/agenticsnz/eureka/pull/6097) | 2026-06-24 |
 | [`sq-add-sq-eq-three-mul-sq-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s1.lean) | proved | 1 | p3-b1 | cgbarlow · `opus` | Chris Barlow | [#323](https://github.com/agenticsnz/eureka/pull/323) | 2026-06-13 |
 | [`sq-add-sq-eq-three-mul-sq-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/sq-add-sq-eq-three-mul-sq-s2.lean) | proved | 1 | p3-b1 | cgbarlow · `opus` | Chris Barlow | [#332](https://github.com/agenticsnz/eureka/pull/332) | 2026-06-13 |
