@@ -1,0 +1,8 @@
+𝔸5.1.lemma.352acdf95762@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜352acdf95762c1642a27a95cd18d340d03ca56374182eb31888a527f48e288c5; goal≜shift-square-sum-coeff-seventyfour; name≜shift_square_sum_coeff_seventyfour}
+⟦Σ:Source⟧{src≜goals/shift-square-sum-coeff-seventyfour.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.70;τ≜◊⁺⟩
