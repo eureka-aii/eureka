@@ -1,0 +1,8 @@
+𝔸5.1.lemma.f74f2626b440@2026-06-24
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜f74f2626b44088e075ea741725faeff3aad3b52eba09ae01c29c623a7c2c7e0d; goal≜sum-two-cubes-zmod-eighteen-ne-twelve; name≜sum_two_cubes_zmod_eighteen_ne_twelve}
+⟦Σ:Source⟧{src≜goals/sum-two-cubes-zmod-eighteen-ne-twelve.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜decide; attempts≜1}
+⟦Ε⟧⟨δ≜0.40;τ≜◊⁺⟩
