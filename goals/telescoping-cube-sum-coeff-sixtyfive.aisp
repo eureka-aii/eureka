@@ -1,0 +1,20 @@
+𝔸5.1.goal.telescoping-cube-sum-coeff-sixtyfive@2026-06-23
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜telescoping-cube-sum-coeff-sixtyfive
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/telescoping-cube-sum-coeff-sixtyfive.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/telescoping-cube-sum-coeff-sixtyfive.lean
+  sha≜7150d1b7bae58cdbd97ce44b21a053ab323e48973df29e8776d24fa32db3a903
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.75;τ≜◊⁺⟩
