@@ -1,0 +1,8 @@
+𝔸5.1.lemma.1081fca472e5@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜1081fca472e5b922bdb419b1923ae121f9d745fcdca6b6ca8e5386e86fd0a28d; goal≜telescoping-quartic-sum-coeff-sixtysix; name≜telescoping_quartic_sum_coeff_sixtysix}
+⟦Σ:Source⟧{src≜goals/telescoping-quartic-sum-coeff-sixtysix.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.75;τ≜◊⁺⟩
