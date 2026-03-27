@@ -1,0 +1,20 @@
+𝔸5.1.goal.telescoping-quartic-sum-coeff-seventyseven@2026-06-23
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜telescoping-quartic-sum-coeff-seventyseven
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/telescoping-quartic-sum-coeff-seventyseven.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/telescoping-quartic-sum-coeff-seventyseven.lean
+  sha≜be3ca1f473421877746ea575eaaf69ea4d742aaf3adfa462c610390d4653abc5
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.75;τ≜◊⁺⟩
