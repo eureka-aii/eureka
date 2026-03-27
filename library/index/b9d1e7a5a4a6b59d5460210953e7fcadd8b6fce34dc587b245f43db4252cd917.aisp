@@ -1,0 +1,8 @@
+𝔸5.1.lemma.b9d1e7a5a4a6@2026-06-25
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜b9d1e7a5a4a6b59d5460210953e7fcadd8b6fce34dc587b245f43db4252cd917; goal≜putnam-1966-a3; name≜putnam_1966_a3}
+⟦Σ:Source⟧{src≜goals/putnam-1966-a3.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜Rauxon; agent≜rauxon-2; provider≜claude; model≜opus; effort≜high; attempts≜1; solve_s≜1419}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

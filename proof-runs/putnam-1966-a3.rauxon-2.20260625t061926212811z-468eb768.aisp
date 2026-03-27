@@ -1,0 +1,8 @@
+𝔸5.1.run.putnam-1966-a3.rauxon-2.20260625t061926212811z-468eb768@2026-06-25
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260625t061926212811z-468eb768; goal≜putnam-1966-a3; agent≜rauxon-2; outcome≜proved}
+⟦Π:Provenance⟧{solver≜Rauxon; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜putnam-1966-a3}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜1419; ended≜2026-06-25T06:19:26Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜b9d1e7a5a4a6b59d5460210953e7fcadd8b6fce34dc587b245f43db4252cd917}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
