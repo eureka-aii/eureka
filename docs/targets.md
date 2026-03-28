@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**214 open · 4158 proved · 4375 total prove-goals.**
+**214 open · 4161 proved · 4378 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -4358,6 +4358,9 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `telescoping-quartic-sum-coeff-two` — A telescoping power-sum closed form (coefficient 2, exponent 4): the finite sum over k in range n equals 2·n^4. | proved | 1 | — | self-seeded telescoping finite-sum identity family. | follows from (k+1)^4 − k^4 telescoping; proved by induction on n. |
 | `telescoping-quintic-sum-coeff-eight` — A telescoping power-sum closed form (coefficient 8, exponent 5): the finite sum over k in range n equals 8·n^5. | proved | 1 | — | self-seeded telescoping finite-sum identity family. | follows from (k+1)^5 − k^5 telescoping; proved by induction on n. |
 | `telescoping-quintic-sum-coeff-eighteen` — A telescoping power-sum closed form (coefficient 18, exponent 5): the finite sum over k in range n equals 18·n^5. | proved | 1 | — | self-seeded telescoping finite-sum identity family. | follows from (k+1)^5 − k^5 telescoping; proved by induction on n. |
+| `telescoping-quintic-sum-coeff-eighty` — A telescoping power-sum closed form (coefficient 80, exponent 5): the finite sum over k in range n equals 80·n^5. | proved | 1 | — | self-seeded telescoping finite-sum identity family. | follows from (k+1)^5 − k^5 telescoping; proved by induction on n. |
+| `telescoping-quintic-sum-coeff-eleven` — A telescoping power-sum closed form (coefficient 11, exponent 5): the finite sum over k in range n equals 11·n^5. | proved | 1 | — | self-seeded telescoping finite-sum identity family. | follows from (k+1)^5 − k^5 telescoping; proved by induction on n. |
+| `telescoping-quintic-sum-coeff-fifteen` — A telescoping power-sum closed form (coefficient 15, exponent 5): the finite sum over k in range n equals 15·n^5. | proved | 1 | — | self-seeded telescoping finite-sum identity family. | follows from (k+1)^5 − k^5 telescoping; proved by induction on n. |
 | `telescoping-quintic-sum-coeff-fifty` — A telescoping power-sum closed form (coefficient 50, exponent 5): the finite sum over k in range n equals 50·n^5. | proved | 1 | — | self-seeded telescoping finite-sum identity family. | follows from (k+1)^5 − k^5 telescoping; proved by induction on n. |
 | `telescoping-quintic-sum-coeff-fiftyeight` — A telescoping power-sum closed form (coefficient 58, exponent 5): the finite sum over k in range n equals 58·n^5. | proved | 1 | — | self-seeded telescoping finite-sum identity family. | follows from (k+1)^5 − k^5 telescoping; proved by induction on n. |
 | `tenth-power-mod-eleven-mem` — Every tenth power is congruent to only 0 or 1 modulo the prime 11 (Fermat's little theorem boundary case). | proved | 1 | — | #400 Identity Engine (ADR-043) — power-residue family; promoted from candidate backlog (#610). | Every tenth power is congruent to only 0 or 1 modulo the prime 11 (Fermat's little theorem boundary case). Not a named mathlib lemma in this form. |
