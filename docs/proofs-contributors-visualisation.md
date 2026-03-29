@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**4417 goals — 212 open · 3 blocked · 9 translated · 1994 proved · 2199 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**4418 goals — 212 open · 3 blocked · 9 translated · 1995 proved · 2199 archived.** 5 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1990 of 1994 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (1991 of 1995 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -96,7 +96,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 1980"])
+  cluster_proved(["proved · 1981"])
   class cluster_proved proved;
   cluster_archived(["archived · 2199"])
   class cluster_archived unknown;
@@ -2322,6 +2322,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`telescoping-quintic-sum-coeff-nineteen`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-quintic-sum-coeff-nineteen.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6437](https://github.com/agenticsnz/eureka/pull/6437) | 2026-06-25 |
 | [`telescoping-quintic-sum-coeff-one`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-quintic-sum-coeff-one.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6438](https://github.com/agenticsnz/eureka/pull/6438) | 2026-06-25 |
 | [`telescoping-quintic-sum-coeff-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-quintic-sum-coeff-seven.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6439](https://github.com/agenticsnz/eureka/pull/6439) | 2026-06-25 |
+| [`telescoping-quintic-sum-coeff-seventeen`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-quintic-sum-coeff-seventeen.lean) | proved | 4 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#6440](https://github.com/agenticsnz/eureka/pull/6440) | 2026-06-25 |
 | [`telescoping-quintic-sum-coeff-seventyeight`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-quintic-sum-coeff-seventyeight.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6442](https://github.com/agenticsnz/eureka/pull/6442) | 2026-06-25 |
 | [`telescoping-quintic-sum-coeff-seventyfive`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-quintic-sum-coeff-seventyfive.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6443](https://github.com/agenticsnz/eureka/pull/6443) | 2026-06-25 |
 | [`telescoping-quintic-sum-coeff-seventyfour`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-quintic-sum-coeff-seventyfour.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6444](https://github.com/agenticsnz/eureka/pull/6444) | 2026-06-25 |
