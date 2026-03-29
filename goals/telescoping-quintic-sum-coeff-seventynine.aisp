@@ -1,0 +1,20 @@
+𝔸5.1.goal.telescoping-quintic-sum-coeff-seventynine@2026-06-23
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜telescoping-quintic-sum-coeff-seventynine
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/telescoping-quintic-sum-coeff-seventynine.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/telescoping-quintic-sum-coeff-seventynine.lean
+  sha≜a128bb1e3fa2506cc3cd66efb422084f291fd73d2fa8d493a2da23811b47bcc7
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.75;τ≜◊⁺⟩
