@@ -1,0 +1,8 @@
+𝔸5.1.lemma.fb330a1df807@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜fb330a1df807ee737cfbb44518018260efcfa8bc5d9e771905a3a12b92eb5a92; goal≜telescoping-quintic-sum-coeff-sixtynine; name≜telescoping_quintic_sum_coeff_sixtynine}
+⟦Σ:Source⟧{src≜goals/telescoping-quintic-sum-coeff-sixtynine.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.75;τ≜◊⁺⟩
