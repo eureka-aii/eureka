@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**4510 goals — 218 open · 5 blocked · 9 translated · 2079 proved · 2199 archived.** 7 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**4511 goals — 216 open · 5 blocked · 9 translated · 2082 proved · 2199 archived.** 7 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (2075 of 2079 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (2078 of 2082 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -44,11 +44,11 @@ flowchart LR
   class g_putnam_1966_b1 blocked;
   click g_putnam_1966_b1 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1.lean" "putnam-1966-b1 — blocked"
   g_putnam_1966_b1_s1["putnam-1966-b1-s1"]
-  class g_putnam_1966_b1_s1 open;
-  click g_putnam_1966_b1_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s1.lean" "putnam-1966-b1-s1 — open"
+  class g_putnam_1966_b1_s1 proved;
+  click g_putnam_1966_b1_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s1.lean" "putnam-1966-b1-s1 — proved"
   g_putnam_1966_b1_s2["putnam-1966-b1-s2"]
-  class g_putnam_1966_b1_s2 open;
-  click g_putnam_1966_b1_s2 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s2.lean" "putnam-1966-b1-s2 — open"
+  class g_putnam_1966_b1_s2 proved;
+  click g_putnam_1966_b1_s2 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s2.lean" "putnam-1966-b1-s2 — proved"
   g_putnam_1966_b1_s3["putnam-1966-b1-s3"]
   class g_putnam_1966_b1_s3 open;
   click g_putnam_1966_b1_s3 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s3.lean" "putnam-1966-b1-s3 — open"
@@ -134,7 +134,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 2065"])
+  cluster_proved(["proved · 2066"])
   class cluster_proved proved;
   cluster_archived(["archived · 2199"])
   class cluster_archived unknown;
@@ -304,8 +304,6 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`putnam-1966-a4`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a4.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1966-a5`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a5.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1966-a6`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6.lean) | open | 4 | — | — | — | — | — |
-| [`putnam-1966-b1-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s1.lean) | open | 1 | — | — | — | — | — |
-| [`putnam-1966-b1-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s2.lean) | open | 1 | — | — | — | — | — |
 | [`putnam-1966-b1-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s3.lean) | open | 1 | — | — | — | — | — |
 | [`putnam-1966-b1-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s4.lean) | open | 1 | — | — | — | — | — |
 | [`putnam-1966-b2`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b2.lean) | open | 4 | — | — | — | — | — |
@@ -2032,6 +2030,8 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`putnam-1965-a1`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1965-a1.lean) | proved | 4 | rauxon-2 | Rauxon · `opus` | Rauxon | [#6268](https://github.com/agenticsnz/eureka/pull/6268) | 2026-06-25 |
 | [`putnam-1965-b5`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1965-b5.lean) | proved | 4 | rauxon-2 | Rauxon · `opus` | Rauxon | [#6295](https://github.com/agenticsnz/eureka/pull/6295) | 2026-06-25 |
 | [`putnam-1966-a3`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a3.lean) | proved | 4 | rauxon-2 | Rauxon · `opus` | Rauxon | [#6311](https://github.com/agenticsnz/eureka/pull/6311) | 2026-06-25 |
+| [`putnam-1966-b1-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s1.lean) | proved | 1 | rauxon-1 | Rauxon · `opus` | Rauxon | [#6505](https://github.com/agenticsnz/eureka/pull/6505) | 2026-06-26 |
+| [`putnam-1966-b1-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s2.lean) | proved | 1 | rauxon-1 | Rauxon · `opus` | Rauxon | [#6508](https://github.com/agenticsnz/eureka/pull/6508) | 2026-06-26 |
 | [`shift-square-sum-coeff-eight`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-eight.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6051](https://github.com/agenticsnz/eureka/pull/6051) | 2026-06-24 |
 | [`shift-square-sum-coeff-eighteen`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-eighteen.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6052](https://github.com/agenticsnz/eureka/pull/6052) | 2026-06-24 |
 | [`shift-square-sum-coeff-eighty`](https://github.com/agenticsnz/eureka/blob/main/goals/shift-square-sum-coeff-eighty.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6054](https://github.com/agenticsnz/eureka/pull/6054) | 2026-06-24 |
@@ -2457,6 +2457,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`telescoping-sextic-sum-coeff-seventyseven`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-sextic-sum-coeff-seventyseven.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6531](https://github.com/agenticsnz/eureka/pull/6531) | 2026-06-25 |
 | [`telescoping-sextic-sum-coeff-seventysix`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-sextic-sum-coeff-seventysix.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6532](https://github.com/agenticsnz/eureka/pull/6532) | 2026-06-25 |
 | [`telescoping-sextic-sum-coeff-seventytwo`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-sextic-sum-coeff-seventytwo.lean) | proved | 1 | claude-web | chat-bit-01 · `ring` | Chris Barlow | [#6534](https://github.com/agenticsnz/eureka/pull/6534) | 2026-06-25 |
+| [`telescoping-sextic-sum-coeff-six`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-sextic-sum-coeff-six.lean) | proved | 4 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#6535](https://github.com/agenticsnz/eureka/pull/6535) | 2026-06-25 |
 | [`abc-nine-le-sum-times-pairsum`](https://github.com/agenticsnz/eureka/blob/main/goals/abc-nine-le-sum-times-pairsum.lean) | archived | 3 | claude-rmt-001 | — | chat-bit-01 | [#1148](https://github.com/agenticsnz/eureka/pull/1148) | 2026-06-17 |
 | [`abstract-regular-polyhedron-classification`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-classification.lean) | archived | 3 | — | — | — | — | 2026-06-13 |
 | [`abstract-regular-polyhedron-realizable-iff`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-realizable-iff.lean) | archived | 4 | claude-web | — | chat-bit-01 | [#2171](https://github.com/agenticsnz/eureka/pull/2171) | 2026-06-18 |
