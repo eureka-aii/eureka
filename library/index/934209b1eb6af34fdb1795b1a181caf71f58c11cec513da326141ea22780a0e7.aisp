@@ -1,0 +1,8 @@
+𝔸5.1.lemma.934209b1eb6a@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜934209b1eb6af34fdb1795b1a181caf71f58c11cec513da326141ea22780a0e7; goal≜telescoping-sextic-sum-coeff-sixty; name≜telescoping_sextic_sum_coeff_sixty}
+⟦Σ:Source⟧{src≜goals/telescoping-sextic-sum-coeff-sixty.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.75;τ≜◊⁺⟩
