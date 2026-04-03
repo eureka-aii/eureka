@@ -1,0 +1,20 @@
+𝔸5.1.goal.gzmod-2-pow-six-sub-pow-three@2026-06-25
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gzmod-2-pow-six-sub-pow-three
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/gzmod-2-pow-six-sub-pow-three.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gzmod-2-pow-six-sub-pow-three.lean
+  sha≜ceabee59b679f1c156d1d79e3c6181a4a50e88595c3c9a1bcbca351a1cc94fcc
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
