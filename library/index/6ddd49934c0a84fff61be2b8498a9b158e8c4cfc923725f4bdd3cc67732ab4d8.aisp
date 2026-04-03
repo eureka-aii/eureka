@@ -1,0 +1,8 @@
+𝔸5.1.lemma.6ddd49934c0a@2026-06-25
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜6ddd49934c0a84fff61be2b8498a9b158e8c4cfc923725f4bdd3cc67732ab4d8; goal≜gzmod-2-pow-seven-sub-pow-three; name≜gzmod_2_pow_seven_sub_pow_three}
+⟦Σ:Source⟧{src≜goals/gzmod-2-pow-seven-sub-pow-three.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜decide; attempts≜1}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
