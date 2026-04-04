@@ -1,0 +1,9 @@
+𝔸5.1.run.putnam-1962-a3.rauxon-1.20260625t011141094604z-22be57a6@2026-06-25
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260625t011141094604z-22be57a6; goal≜putnam-1962-a3; agent≜rauxon-1; outcome≜failed}
+⟦Π:Provenance⟧{solver≜Rauxon; provider≜claude; model≜opus; effort≜max}
+⟦Γ:Goal⟧{goal≜putnam-1962-a3}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜5740; ended≜2026-06-25T01:11:41Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(claude call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
