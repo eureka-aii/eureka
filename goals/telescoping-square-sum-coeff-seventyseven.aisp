@@ -1,0 +1,20 @@
+𝔸5.1.goal.telescoping-square-sum-coeff-seventyseven@2026-06-23
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜telescoping-square-sum-coeff-seventyseven
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/telescoping-square-sum-coeff-seventyseven.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/telescoping-square-sum-coeff-seventyseven.lean
+  sha≜6865ef5bfbbcde897b8de37a96be6a869dfb96d348d31995d1c6c1212054e11e
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.75;τ≜◊⁺⟩
