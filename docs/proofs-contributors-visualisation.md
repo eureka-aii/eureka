@@ -6,9 +6,9 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**4596 goals — 215 open · 7 blocked · 9 translated · 2166 proved · 2199 archived.** 9 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**4597 goals — 215 open · 7 blocked · 9 translated · 2167 proved · 2199 archived.** 9 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
-Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (2162 of 2166 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
+Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (2163 of 2167 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
 ## Dependency lineage
 
@@ -168,7 +168,7 @@ flowchart LR
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
-  cluster_proved(["proved · 2149"])
+  cluster_proved(["proved · 2150"])
   class cluster_proved proved;
   cluster_archived(["archived · 2199"])
   class cluster_archived unknown;
@@ -2576,6 +2576,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`telescoping-square-sum-coeff-fortyseven`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-square-sum-coeff-fortyseven.lean) | proved | 4 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#6622](https://github.com/agenticsnz/eureka/pull/6622) | 2026-06-25 |
 | [`telescoping-square-sum-coeff-fortysix`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-square-sum-coeff-fortysix.lean) | proved | 4 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#6623](https://github.com/agenticsnz/eureka/pull/6623) | 2026-06-25 |
 | [`telescoping-square-sum-coeff-fortythree`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-square-sum-coeff-fortythree.lean) | proved | 4 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#6624](https://github.com/agenticsnz/eureka/pull/6624) | 2026-06-25 |
+| [`telescoping-square-sum-coeff-fortytwo`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-square-sum-coeff-fortytwo.lean) | proved | 4 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#6625](https://github.com/agenticsnz/eureka/pull/6625) | 2026-06-26 |
 | [`telescoping-square-sum-coeff-four`](https://github.com/agenticsnz/eureka/blob/main/goals/telescoping-square-sum-coeff-four.lean) | proved | 4 | claude-web | chat-bit-01 · `template-induction-ring` | Chris Barlow | [#6626](https://github.com/agenticsnz/eureka/pull/6626) | 2026-06-25 |
 | [`abc-nine-le-sum-times-pairsum`](https://github.com/agenticsnz/eureka/blob/main/goals/abc-nine-le-sum-times-pairsum.lean) | archived | 3 | claude-rmt-001 | — | chat-bit-01 | [#1148](https://github.com/agenticsnz/eureka/pull/1148) | 2026-06-17 |
 | [`abstract-regular-polyhedron-classification`](https://github.com/agenticsnz/eureka/blob/main/goals/abstract-regular-polyhedron-classification.lean) | archived | 3 | — | — | — | — | 2026-06-13 |
