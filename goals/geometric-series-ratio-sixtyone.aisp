@@ -1,0 +1,20 @@
+𝔸5.1.goal.geometric-series-ratio-sixtyone@2026-06-23
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜geometric-series-ratio-sixtyone
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/geometric-series-ratio-sixtyone.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/geometric-series-ratio-sixtyone.lean
+  sha≜a4711e2c529cc739ffa4ae9b00639e310ddfdb33dbaa306e13736f4c4e63b297
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.85;τ≜◊⁺⟩
