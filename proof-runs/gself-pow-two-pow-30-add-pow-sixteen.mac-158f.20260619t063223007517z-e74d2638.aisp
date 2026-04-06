@@ -1,7 +1,7 @@
 𝔸5.1.run.gself-pow-two-pow-30-add-pow-sixteen.mac-158f.20260619t063223007517z-e74d2638@2026-06-19
 γ≔eureka.proof.run
 ⟦Ω:Run⟧{id≜20260619t063223007517z-e74d2638; goal≜gself-pow-two-pow-30-add-pow-sixteen; agent≜mac-158f; outcome≜proved}
-⟦Π:Provenance⟧{solver≜ohdearquant; provider≜claude; model≜template-ring-cofactor}
+⟦Π:Provenance⟧{solver≜ohdearquant; provider≜python; model≜sympy}
 ⟦Γ:Goal⟧{goal≜gself-pow-two-pow-30-add-pow-sixteen}
 ⟦Λ:Metrics⟧{attempts≜1; solve_s≜0; ended≜2026-06-19T06:32:23Z}
 ⟦Σ:Artifact⟧{sha≜925042b11181833d1a4fbe6dc5040e9ca7be7588eb35923538eae04f0252a0a3}
