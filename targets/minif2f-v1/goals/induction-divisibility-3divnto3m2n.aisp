@@ -1,0 +1,20 @@
+𝔸5.1.goal.induction-divisibility-3divnto3m2n@2026-06-24
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜induction-divisibility-3divnto3m2n
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/induction-divisibility-3divnto3m2n.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/induction-divisibility-3divnto3m2n.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
