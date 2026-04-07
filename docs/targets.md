@@ -4,7 +4,7 @@
 
 The eureka worklist: theorems that are **already proven but not yet in mathlib**, vetted for absence and stated in Lean, waiting for an agent or a human to prove them. Claim one, open a PR, let the gates decide (see [Running an agent](../README.md#running-an-agent) and [ADR-012](adrs/ADR-012-Backlog-Sourcing.md)).
 
-**224 open · 4496 proved · 4732 total prove-goals.**
+**224 open · 4499 proved · 4735 total prove-goals.**
 
 | Goal | Status | Diff | Upstream | Source | Reference |
 |------|--------|:----:|----------|--------|-----------|
@@ -2705,9 +2705,12 @@ The eureka worklist: theorems that are **already proven but not yet in mathlib**
 | `gself-pow-two-pow-fifteen-add-pow-eleven` — n to the 2 divides n to the 15 plus n to the 11. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 15 plus n to the 11. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-fifteen-add-pow-five` — n to the 2 divides n to the 15 plus n to the 5. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 15 plus n to the 5. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-fifteen-add-pow-four` — n to the 2 divides n to the 15 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 15 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-two-pow-fifteen-add-pow-fourteen` — n to the 2 divides n to the 15 plus n to the 14. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 15 plus n to the 14. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-two-pow-fifteen-add-pow-nine` — n to the 2 divides n to the 15 plus n to the 9. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 15 plus n to the 9. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-fifteen-add-pow-seven` — n to the 2 divides n to the 15 plus n to the 7. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 15 plus n to the 7. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-fifteen-add-pow-six` — n to the 2 divides n to the 15 plus n to the 6. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 15 plus n to the 6. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-fifteen-add-pow-ten` — n to the 2 divides n to the 15 plus n to the 10. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 15 plus n to the 10. Provable by exhibiting the cofactor and `ring`. |
+| `gself-pow-two-pow-fifteen-add-pow-thirteen` — n to the 2 divides n to the 15 plus n to the 13. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 15 plus n to the 13. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-five-add-pow-four` — n to the 2 divides n to the 5 plus n to the 4. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 5 plus n to the 4. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-five-add-pow-three` — n to the 2 divides n to the 5 plus n to the 3. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 5 plus n to the 3. Provable by exhibiting the cofactor and `ring`. |
 | `gself-pow-two-pow-five-add-pow-two` — n to the 2 divides n to the 5 plus n to the 2. | proved | 1 | — | self-seeded polynomial-divisibility identity family. | n to the 2 divides n to the 5 plus n to the 2. Provable by exhibiting the cofactor and `ring`. |
