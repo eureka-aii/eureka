@@ -6,7 +6,7 @@ A visualiser for the swarm's proof graph (issue #371): every prove-goal, its sta
 
 > An **interactive** version — pan/zoom, click-to-detail panel, filterable table — is generated alongside this file at [`docs/proofs-contributors-visualisation.html`](proofs-contributors-visualisation.html) (open it locally or via GitHub Pages; the browser renders it, GitHub shows the source).
 
-**4760 goals — 224 open · 12 blocked · 9 translated · 2282 proved · 2233 archived.** 14 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
+**4764 goals — 227 open · 13 blocked · 9 translated · 2282 proved · 2233 archived.** 15 decomposition families shown below; standalone goals (no lineage) are folded into one summary cluster per status — the interactive page expands a cluster into its goals on click, and every goal is listed individually in the table.
 
 Solving agent, PR and the GitHub user who merged it are resolved from the `prove(…)` merge commits (2278 of 2282 proved goals carry a per-goal prove-PR; the rest predate that convention and are left blank). The **solver** shows the recorded AISP login only — never guessed (ADR-023), so a goal with no recorded solver shows “—”; **merged by** is the GitHub user who landed the PR (who merged it, not who solved it), shown in its own column so the two are never conflated. The model comes from recorded provenance only.
 
@@ -97,6 +97,21 @@ flowchart LR
   g_putnam_1966_a1_s3["putnam-1966-a1-s3"]
   class g_putnam_1966_a1_s3 proved;
   click g_putnam_1966_a1_s3 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a1-s3.lean" "putnam-1966-a1-s3 — proved"
+  g_putnam_1966_a6["putnam-1966-a6"]
+  class g_putnam_1966_a6 blocked;
+  click g_putnam_1966_a6 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6.lean" "putnam-1966-a6 — blocked"
+  g_putnam_1966_a6_s1["putnam-1966-a6-s1"]
+  class g_putnam_1966_a6_s1 open;
+  click g_putnam_1966_a6_s1 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6-s1.lean" "putnam-1966-a6-s1 — open"
+  g_putnam_1966_a6_s2["putnam-1966-a6-s2"]
+  class g_putnam_1966_a6_s2 open;
+  click g_putnam_1966_a6_s2 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6-s2.lean" "putnam-1966-a6-s2 — open"
+  g_putnam_1966_a6_s3["putnam-1966-a6-s3"]
+  class g_putnam_1966_a6_s3 open;
+  click g_putnam_1966_a6_s3 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6-s3.lean" "putnam-1966-a6-s3 — open"
+  g_putnam_1966_a6_s4["putnam-1966-a6-s4"]
+  class g_putnam_1966_a6_s4 open;
+  click g_putnam_1966_a6_s4 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6-s4.lean" "putnam-1966-a6-s4 — open"
   g_putnam_1966_b1["putnam-1966-b1"]
   class g_putnam_1966_b1 blocked;
   click g_putnam_1966_b1 "https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1.lean" "putnam-1966-b1 — blocked"
@@ -216,6 +231,10 @@ flowchart LR
   g_putnam_1966_a1 --> g_putnam_1966_a1_s1
   g_putnam_1966_a1 --> g_putnam_1966_a1_s2
   g_putnam_1966_a1 --> g_putnam_1966_a1_s3
+  g_putnam_1966_a6 --> g_putnam_1966_a6_s1
+  g_putnam_1966_a6 --> g_putnam_1966_a6_s2
+  g_putnam_1966_a6 --> g_putnam_1966_a6_s3
+  g_putnam_1966_a6 --> g_putnam_1966_a6_s4
   g_putnam_1966_b1 --> g_putnam_1966_b1_s1
   g_putnam_1966_b1 --> g_putnam_1966_b1_s2
   g_putnam_1966_b1 --> g_putnam_1966_b1_s3
@@ -245,7 +264,7 @@ flowchart LR
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s1
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s2
   g_sq_add_sq_eq_three_mul_sq_s4_s3 --> g_sq_add_sq_eq_three_mul_sq_s4_s3_s3
-  cluster_open(["open · 199"])
+  cluster_open(["open · 198"])
   class cluster_open open;
   cluster_translated(["translated · 9"])
   class cluster_translated translated;
@@ -423,7 +442,10 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`putnam-1966-a2`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a2.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1966-a4`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a4.lean) | open | 4 | — | — | — | — | — |
 | [`putnam-1966-a5`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a5.lean) | open | 4 | — | — | — | — | — |
-| [`putnam-1966-a6`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6.lean) | open | 4 | — | — | — | — | — |
+| [`putnam-1966-a6-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6-s1.lean) | open | 1 | — | — | — | — | — |
+| [`putnam-1966-a6-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6-s2.lean) | open | 1 | — | — | — | — | — |
+| [`putnam-1966-a6-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6-s3.lean) | open | 1 | — | — | — | — | — |
+| [`putnam-1966-a6-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6-s4.lean) | open | 1 | — | — | — | — | — |
 | [`putnam-1966-b1-s3-s1`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s3-s1.lean) | open | 1 | — | — | — | — | — |
 | [`putnam-1966-b1-s3-s2`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s3-s2.lean) | open | 1 | — | — | — | — | — |
 | [`putnam-1966-b1-s3-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s3-s3.lean) | open | 1 | — | — | — | — | — |
@@ -489,6 +511,7 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`putnam-1962-b5`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1962-b5.lean) | blocked | 4 | — | — | — | — | — |
 | [`putnam-1965-b6`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1965-b6.lean) | blocked | 4 | — | — | — | — | — |
 | [`putnam-1966-a1`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a1.lean) | blocked | 4 | — | — | — | — | — |
+| [`putnam-1966-a6`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-a6.lean) | blocked | 4 | — | — | — | — | — |
 | [`putnam-1966-b1`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1.lean) | blocked | 4 | — | — | — | — | — |
 | [`putnam-1966-b1-s3`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s3.lean) | blocked | 1 | — | — | — | — | — |
 | [`putnam-1966-b1-s4`](https://github.com/agenticsnz/eureka/blob/main/goals/putnam-1966-b1-s4.lean) | blocked | 1 | — | — | — | — | — |
@@ -1976,13 +1999,13 @@ Legend: proved #c6f6d5 · open #e2e8f0 · blocked #feebc8 · flagged #fed7d7 · 
 | [`gself-pow-two-pow-fourteen-add-pow-five`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-five.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6782](https://github.com/agenticsnz/eureka/pull/6782) | 2026-06-26 |
 | [`gself-pow-two-pow-fourteen-add-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-four.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6783](https://github.com/agenticsnz/eureka/pull/6783) | 2026-06-26 |
 | [`gself-pow-two-pow-fourteen-add-pow-nine`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-nine.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6784](https://github.com/agenticsnz/eureka/pull/6784) | 2026-06-26 |
-| [`gself-pow-two-pow-fourteen-add-pow-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-seven.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#6786](https://github.com/agenticsnz/eureka/pull/6786) | 2026-06-26 |
-| [`gself-pow-two-pow-fourteen-add-pow-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-six.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#6787](https://github.com/agenticsnz/eureka/pull/6787) | 2026-06-26 |
+| [`gself-pow-two-pow-fourteen-add-pow-seven`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-seven.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6786](https://github.com/agenticsnz/eureka/pull/6786) | 2026-06-26 |
+| [`gself-pow-two-pow-fourteen-add-pow-six`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-six.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6787](https://github.com/agenticsnz/eureka/pull/6787) | 2026-06-26 |
 | [`gself-pow-two-pow-fourteen-add-pow-ten`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-ten.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6788](https://github.com/agenticsnz/eureka/pull/6788) | 2026-06-26 |
 | [`gself-pow-two-pow-fourteen-add-pow-thirteen`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-thirteen.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6789](https://github.com/agenticsnz/eureka/pull/6789) | 2026-06-26 |
 | [`gself-pow-two-pow-fourteen-add-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-three.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6790](https://github.com/agenticsnz/eureka/pull/6790) | 2026-06-26 |
 | [`gself-pow-two-pow-fourteen-add-pow-twelve`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-twelve.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6791](https://github.com/agenticsnz/eureka/pull/6791) | 2026-06-26 |
-| [`gself-pow-two-pow-fourteen-add-pow-two`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-two.lean) | proved | 1 | mac-158f | ohdearquant · `template-ring-cofactor` | Chris Barlow | [#6794](https://github.com/agenticsnz/eureka/pull/6794) | 2026-06-26 |
+| [`gself-pow-two-pow-fourteen-add-pow-two`](https://github.com/agenticsnz/eureka/blob/main/goals/gself-pow-two-pow-fourteen-add-pow-two.lean) | proved | 1 | mac-158f | ohdearquant · `sympy` | Chris Barlow | [#6794](https://github.com/agenticsnz/eureka/pull/6794) | 2026-06-26 |
 | [`gzmod-102-pow-nineteen-sub-pow-three`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-102-pow-nineteen-sub-pow-three.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5680](https://github.com/agenticsnz/eureka/pull/5680) | 2026-06-24 |
 | [`gzmod-102-pow-twenty-sub-pow-four`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-102-pow-twenty-sub-pow-four.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5681](https://github.com/agenticsnz/eureka/pull/5681) | 2026-06-24 |
 | [`gzmod-102-pow-twentyfive-sub-pow-nine`](https://github.com/agenticsnz/eureka/blob/main/goals/gzmod-102-pow-twentyfive-sub-pow-nine.lean) | proved | 1 | claude-web | chat-bit-01 · `decide` | Chris Barlow | [#5795](https://github.com/agenticsnz/eureka/pull/5795) | 2026-06-24 |
