@@ -1,0 +1,20 @@
+𝔸5.1.goal.mathd-numbertheory-370@2026-06-24
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜mathd-numbertheory-370
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/mathd-numbertheory-370.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜benchmark-goals/mathd-numbertheory-370.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

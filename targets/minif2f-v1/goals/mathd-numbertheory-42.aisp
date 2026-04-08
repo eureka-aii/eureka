@@ -1,0 +1,20 @@
+𝔸5.1.goal.mathd-numbertheory-42@2026-06-24
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜mathd-numbertheory-42
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/mathd-numbertheory-42.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/mathd-numbertheory-42.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
