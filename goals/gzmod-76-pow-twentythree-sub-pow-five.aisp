@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜gzmod-76-pow-twentythree-sub-pow-five
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/gzmod-76-pow-twentythree-sub-pow-five.md
+  src≜packages/eureka-archive-0063/backlog/gzmod-76-pow-twentythree-sub-pow-five.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/gzmod-76-pow-twentythree-sub-pow-five.lean
+  lean≜packages/eureka-archive-0063/goals/gzmod-76-pow-twentythree-sub-pow-five.lean
   sha≜3399fad8010977240a606405599d342965c7fcb51d4cb8c516a6394208a25473
   aff≜0
 }
