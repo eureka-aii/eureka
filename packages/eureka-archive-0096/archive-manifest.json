@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0096",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "3c4611334ae76c38a75b892214fcc08586c56198",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0096.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "gbinom-poly-nmulnp2mulnp4",
+      "module": "Eureka.GbinomPolyNmulnp2mulnp4"
+    },
+    {
+      "goal": "gbinom-poly-nmulnp4mulnp8",
+      "module": "Eureka.GbinomPolyNmulnp4mulnp8"
+    },
+    {
+      "goal": "gbinom-sp-0-1-5",
+      "module": "Eureka.GbinomSp015"
+    },
+    {
+      "goal": "gbinom-sp-0-1-8",
+      "module": "Eureka.GbinomSp018"
+    },
+    {
+      "goal": "gbinom-sp-0-2-7",
+      "module": "Eureka.GbinomSp027"
+    },
+    {
+      "goal": "gbinom-sp-0-1-4-5",
+      "module": "Eureka.GbinomSp0145"
+    },
+    {
+      "goal": "gbinom-sp-0-2-3-5",
+      "module": "Eureka.GbinomSp0235"
+    },
+    {
+      "goal": "alt-geometric-ratio-eight",
+      "module": "Eureka.AltGeometricRatioEight"
+    },
+    {
+      "goal": "alt-geometric-ratio-eighteen",
+      "module": "Eureka.AltGeometricRatioEighteen"
+    },
+    {
+      "goal": "alt-geometric-ratio-eighty",
+      "module": "Eureka.AltGeometricRatioEighty"
+    },
+    {
+      "goal": "alt-geometric-ratio-eleven",
+      "module": "Eureka.AltGeometricRatioEleven"
+    },
+    {
+      "goal": "alt-geometric-ratio-fifteen",
+      "module": "Eureka.AltGeometricRatioFifteen"
+    },
+    {
+      "goal": "alt-geometric-ratio-fifty",
+      "module": "Eureka.AltGeometricRatioFifty"
+    },
+    {
+      "goal": "alt-geometric-ratio-fiftyeight",
+      "module": "Eureka.AltGeometricRatioFiftyeight"
+    },
+    {
+      "goal": "alt-geometric-ratio-fiftyfive",
+      "module": "Eureka.AltGeometricRatioFiftyfive"
+    },
+    {
+      "goal": "alt-geometric-ratio-fiftyfour",
+      "module": "Eureka.AltGeometricRatioFiftyfour"
+    },
+    {
+      "goal": "alt-geometric-ratio-fiftynine",
+      "module": "Eureka.AltGeometricRatioFiftynine"
+    },
+    {
+      "goal": "alt-geometric-ratio-fiftyone",
+      "module": "Eureka.AltGeometricRatioFiftyone"
+    },
+    {
+      "goal": "alt-geometric-ratio-fiftyseven",
+      "module": "Eureka.AltGeometricRatioFiftyseven"
+    },
+    {
+      "goal": "alt-geometric-ratio-fiftysix",
+      "module": "Eureka.AltGeometricRatioFiftysix"
+    },
+    {
+      "goal": "alt-geometric-ratio-fiftythree",
+      "module": "Eureka.AltGeometricRatioFiftythree"
+    },
+    {
+      "goal": "alt-geometric-ratio-fiftytwo",
+      "module": "Eureka.AltGeometricRatioFiftytwo"
+    },
+    {
+      "goal": "alt-geometric-ratio-five",
+      "module": "Eureka.AltGeometricRatioFive"
+    },
+    {
+      "goal": "alt-geometric-ratio-forty",
+      "module": "Eureka.AltGeometricRatioForty"
+    },
+    {
+      "goal": "alt-geometric-ratio-fortyeight",
+      "module": "Eureka.AltGeometricRatioFortyeight"
+    },
+    {
+      "goal": "alt-geometric-ratio-fortyfive",
+      "module": "Eureka.AltGeometricRatioFortyfive"
+    },
+    {
+      "goal": "alt-geometric-ratio-fortyfour",
+      "module": "Eureka.AltGeometricRatioFortyfour"
+    },
+    {
+      "goal": "alt-geometric-ratio-fortynine",
+      "module": "Eureka.AltGeometricRatioFortynine"
+    },
+    {
+      "goal": "alt-geometric-ratio-fortyone",
+      "module": "Eureka.AltGeometricRatioFortyone"
+    },
+    {
+      "goal": "alt-geometric-ratio-fortyseven",
+      "module": "Eureka.AltGeometricRatioFortyseven"
+    },
+    {
+      "goal": "alt-geometric-ratio-fortysix",
+      "module": "Eureka.AltGeometricRatioFortysix"
+    },
+    {
+      "goal": "alt-geometric-ratio-fortythree",
+      "module": "Eureka.AltGeometricRatioFortythree"
+    },
+    {
+      "goal": "alt-geometric-ratio-fortytwo",
+      "module": "Eureka.AltGeometricRatioFortytwo"
+    },
+    {
+      "goal": "alt-geometric-ratio-four",
+      "module": "Eureka.AltGeometricRatioFour"
+    }
+  ]
+}
