@@ -1,0 +1,20 @@
+𝔸5.1.goal.pell-d3-fundamental-square-doubling@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pell-d3-fundamental-square-doubling
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/pell-d3-fundamental-square-doubling.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pell-d3-fundamental-square-doubling.lean
+  sha≜7047606465a638faea0e1e1c466b965389a8b1fa4f06b9e6bffd633b9e19b0c5
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

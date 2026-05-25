@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0094",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "b38dd9e7b03e6fe67cbad10d02b2e2cd3334dd64",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0094.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "gpow-sum-ten-pow-nineteen",
+      "module": "Eureka.GpowSumTenPowNineteen"
+    },
+    {
+      "goal": "gpow-sum-ten-pow-twenty",
+      "module": "Eureka.GpowSumTenPowTwenty"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-two",
+      "module": "Eureka.GpowSumElevenPowTwo"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-three",
+      "module": "Eureka.GpowSumElevenPowThree"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-four",
+      "module": "Eureka.GpowSumElevenPowFour"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-five",
+      "module": "Eureka.GpowSumElevenPowFive"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-six",
+      "module": "Eureka.GpowSumElevenPowSix"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-seven",
+      "module": "Eureka.GpowSumElevenPowSeven"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-eight",
+      "module": "Eureka.GpowSumElevenPowEight"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-nine",
+      "module": "Eureka.GpowSumElevenPowNine"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-ten",
+      "module": "Eureka.GpowSumElevenPowTen"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-eleven",
+      "module": "Eureka.GpowSumElevenPowEleven"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-twelve",
+      "module": "Eureka.GpowSumElevenPowTwelve"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-thirteen",
+      "module": "Eureka.GpowSumElevenPowThirteen"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-fourteen",
+      "module": "Eureka.GpowSumElevenPowFourteen"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-fifteen",
+      "module": "Eureka.GpowSumElevenPowFifteen"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-sixteen",
+      "module": "Eureka.GpowSumElevenPowSixteen"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-seventeen",
+      "module": "Eureka.GpowSumElevenPowSeventeen"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-eighteen",
+      "module": "Eureka.GpowSumElevenPowEighteen"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-nineteen",
+      "module": "Eureka.GpowSumElevenPowNineteen"
+    },
+    {
+      "goal": "gpow-sum-eleven-pow-twenty",
+      "module": "Eureka.GpowSumElevenPowTwenty"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-two",
+      "module": "Eureka.GpowSumTwelvePowTwo"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-three",
+      "module": "Eureka.GpowSumTwelvePowThree"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-four",
+      "module": "Eureka.GpowSumTwelvePowFour"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-five",
+      "module": "Eureka.GpowSumTwelvePowFive"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-six",
+      "module": "Eureka.GpowSumTwelvePowSix"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-seven",
+      "module": "Eureka.GpowSumTwelvePowSeven"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-eight",
+      "module": "Eureka.GpowSumTwelvePowEight"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-nine",
+      "module": "Eureka.GpowSumTwelvePowNine"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-ten",
+      "module": "Eureka.GpowSumTwelvePowTen"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-eleven",
+      "module": "Eureka.GpowSumTwelvePowEleven"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-twelve",
+      "module": "Eureka.GpowSumTwelvePowTwelve"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-thirteen",
+      "module": "Eureka.GpowSumTwelvePowThirteen"
+    },
+    {
+      "goal": "gpow-sum-twelve-pow-fourteen",
+      "module": "Eureka.GpowSumTwelvePowFourteen"
+    }
+  ]
+}

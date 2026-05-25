@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜pell-d2-no-small-nontrivial-y
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/pell-d2-no-small-nontrivial-y.md
+  src≜packages/eureka-archive-0009/backlog/pell-d2-no-small-nontrivial-y.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/pell-d2-no-small-nontrivial-y.lean
+  lean≜packages/eureka-archive-0009/goals/pell-d2-no-small-nontrivial-y.lean
   sha≜5e550c4cd63395d0c148c16528fc8e8b2c82141799410da1baae2c24079fe9ac
   aff≜-20
 }

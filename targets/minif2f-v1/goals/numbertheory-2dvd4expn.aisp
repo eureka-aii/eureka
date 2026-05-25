@@ -1,0 +1,20 @@
+𝔸5.1.goal.numbertheory-2dvd4expn@2026-06-24
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜numbertheory-2dvd4expn
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/numbertheory-2dvd4expn.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/numbertheory-2dvd4expn.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

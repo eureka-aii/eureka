@@ -1,0 +1,20 @@
+𝔸5.1.goal.pell-d3-rational-bound-above@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pell-d3-rational-bound-above
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/pell-d3-rational-bound-above.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pell-d3-rational-bound-above.lean
+  sha≜d5b2f85d6e28fd359509e8369ed6adfa7fe3070052d4f0134eb21efb3f2391a5
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

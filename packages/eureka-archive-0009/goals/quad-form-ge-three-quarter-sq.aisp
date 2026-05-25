@@ -1,0 +1,20 @@
+𝔸5.1.goal.quad-form-ge-three-quarter-sq@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜quad-form-ge-three-quarter-sq
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/quad-form-ge-three-quarter-sq.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/quad-form-ge-three-quarter-sq.lean
+  sha≜4330b2d25ab32ef89c0a1f7250b0c59593aa68d9a0828ec0443eafcb4b337f5e
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,8 @@
+𝔸5.1.lemma.9450b529649e@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜9450b529649efca9594e223e21ee6b266ea4cdec1ede4a5eb3433dd2ff9a2c89; goal≜sum-two-cubes-zmod-nine-ne-five; name≜sum_two_cubes_zmod_nine_ne_five}
+⟦Σ:Source⟧{src≜goals/sum-two-cubes-zmod-nine-ne-five.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜decide; attempts≜1}
+⟦Ε⟧⟨δ≜0.40;τ≜◊⁺⟩

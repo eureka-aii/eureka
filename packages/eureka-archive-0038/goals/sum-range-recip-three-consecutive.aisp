@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-recip-three-consecutive@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-recip-three-consecutive
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-recip-three-consecutive.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-recip-three-consecutive.lean
+  sha≜d0ac643899a4750e939d8d7e10d82c53007b8c764a0131f120b4657cfd0b918e
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

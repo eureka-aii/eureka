@@ -1,0 +1,8 @@
+𝔸5.1.run.sum-icc-three-k-sub-one-mul-two-pow-pred-closed.codex-0005.20260617t112833444003z-0cdbb1a8@2026-06-17
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260617t112833444003z-0cdbb1a8; goal≜sum-icc-three-k-sub-one-mul-two-pow-pred-closed; agent≜codex-0005; outcome≜proved}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜high}
+⟦Γ:Goal⟧{goal≜sum-icc-three-k-sub-one-mul-two-pow-pred-closed}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜254; ended≜2026-06-17T11:28:33Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜12dd469b3cfef7a0c29ecc3b79010d7d8644f193ff16c6f81f7ba87d264a53a4}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

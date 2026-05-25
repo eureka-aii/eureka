@@ -1,0 +1,9 @@
+𝔸5.1.run.putnam-1962-a3.afnz-zbook-b336.20260626t024144306882z-6dd7c3af@2026-06-26
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260626t024144306882z-6dd7c3af; goal≜putnam-1962-a3; agent≜afnz-zbook-b336; outcome≜failed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜max}
+⟦Γ:Goal⟧{goal≜putnam-1962-a3}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜4080; ended≜2026-06-26T02:41:44Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(claude call failed or timed out)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

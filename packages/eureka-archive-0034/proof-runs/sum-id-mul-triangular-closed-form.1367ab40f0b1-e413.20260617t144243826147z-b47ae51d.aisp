@@ -1,0 +1,8 @@
+𝔸5.1.run.sum-id-mul-triangular-closed-form.1367ab40f0b1-e413.20260617t144243826147z-b47ae51d@2026-06-17
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260617t144243826147z-b47ae51d; goal≜sum-id-mul-triangular-closed-form; agent≜1367ab40f0b1-e413; outcome≜proved}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜sum-id-mul-triangular-closed-form}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜493; ended≜2026-06-17T14:42:43Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜ce8b7c0a4ba1bf3129ae1b00ce3af9db3228e4703d893904acfefebb618cc56a}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

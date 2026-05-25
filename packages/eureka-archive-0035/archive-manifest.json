@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0035",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "73ac393cdd9dc60acf0153ecf8e5f43195b24a68",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0035.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "sum-range-choose-mul-k-mul-comp-eq",
+      "module": "Eureka.SumRangeChooseMulKMulCompEq"
+    },
+    {
+      "goal": "sum-range-compositions-count-eq-two-pow",
+      "module": "Eureka.SumRangeCompositionsCountEqTwoPow"
+    },
+    {
+      "goal": "sum-range-cube-sym-choose-sq-eq-zero",
+      "module": "Eureka.SumRangeCubeSymChooseSqEqZero"
+    },
+    {
+      "goal": "sum-range-disp-mul-choose-eq-zero",
+      "module": "Eureka.SumRangeDispMulChooseEqZero"
+    },
+    {
+      "goal": "sum-range-disp-mul-choose-sq-eq-zero",
+      "module": "Eureka.SumRangeDispMulChooseSqEqZero"
+    },
+    {
+      "goal": "sum-range-even-cols-eq-two-pow",
+      "module": "Eureka.SumRangeEvenColsEqTwoPow"
+    },
+    {
+      "goal": "sum-range-fib-mul-two-pow-rev-eq",
+      "module": "Eureka.SumRangeFibMulTwoPowRevEq"
+    },
+    {
+      "goal": "sum-range-fib-prod-shift-even-nat",
+      "module": "Eureka.SumRangeFibProdShiftEvenNat"
+    },
+    {
+      "goal": "sum-range-fib-sq-eq-prod",
+      "module": "Eureka.SumRangeFibSqEqProd"
+    },
+    {
+      "goal": "sum-range-fib-sq-mul-two-eq",
+      "module": "Eureka.SumRangeFibSqMulTwoEq"
+    },
+    {
+      "goal": "sum-range-fib-two-mul-succ-eq-fib-pred",
+      "module": "Eureka.SumRangeFibTwoMulSuccEqFibPred"
+    },
+    {
+      "goal": "sum-range-four-consecutive-product",
+      "module": "Eureka.SumRangeFourConsecutiveProduct"
+    },
+    {
+      "goal": "sum-range-four-mul-add-one",
+      "module": "Eureka.SumRangeFourMulAddOne"
+    },
+    {
+      "goal": "sum-range-half-even-row-choose-eq",
+      "module": "Eureka.SumRangeHalfEvenRowChooseEq"
+    },
+    {
+      "goal": "sum-range-id-mul-add-two",
+      "module": "Eureka.SumRangeIdMulAddTwo"
+    },
+    {
+      "goal": "sum-range-id-mul-choose-eq-half",
+      "module": "Eureka.SumRangeIdMulChooseEqHalf"
+    },
+    {
+      "goal": "gzmod-112-pow-twenty-sub-pow-eight",
+      "module": "Eureka.Gzmod112PowTwentySubPowEight"
+    },
+    {
+      "goal": "gzmod-120-pow-eighteen-sub-pow-six",
+      "module": "Eureka.Gzmod120PowEighteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-120-pow-eleven-sub-pow-seven",
+      "module": "Eureka.Gzmod120PowElevenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-120-pow-eleven-sub-pow-three",
+      "module": "Eureka.Gzmod120PowElevenSubPowThree"
+    },
+    {
+      "goal": "gzmod-120-pow-fifteen-sub-pow-seven",
+      "module": "Eureka.Gzmod120PowFifteenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-120-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Gzmod120PowFifteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-120-pow-fourteen-sub-pow-six",
+      "module": "Eureka.Gzmod120PowFourteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-120-pow-nine-sub-pow-five",
+      "module": "Eureka.Gzmod120PowNineSubPowFive"
+    },
+    {
+      "goal": "gzmod-120-pow-seven-sub-pow-three",
+      "module": "Eureka.Gzmod120PowSevenSubPowThree"
+    },
+    {
+      "goal": "gzmod-120-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod120PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-120-pow-thirteen-sub-pow-five",
+      "module": "Eureka.Gzmod120PowThirteenSubPowFive"
+    },
+    {
+      "goal": "gzmod-132-pow-eighteen-sub-pow-eight",
+      "module": "Eureka.Gzmod132PowEighteenSubPowEight"
+    },
+    {
+      "goal": "gzmod-132-pow-fifteen-sub-pow-five",
+      "module": "Eureka.Gzmod132PowFifteenSubPowFive"
+    },
+    {
+      "goal": "gzmod-132-pow-fourteen-sub-pow-four",
+      "module": "Eureka.Gzmod132PowFourteenSubPowFour"
+    },
+    {
+      "goal": "gzmod-132-pow-seventeen-sub-pow-seven",
+      "module": "Eureka.Gzmod132PowSeventeenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-132-pow-sixteen-sub-pow-six",
+      "module": "Eureka.Gzmod132PowSixteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-132-pow-thirteen-sub-pow-three",
+      "module": "Eureka.Gzmod132PowThirteenSubPowThree"
+    },
+    {
+      "goal": "gpow-sum-one-pow-two",
+      "module": "Eureka.GpowSumOnePowTwo"
+    }
+  ]
+}

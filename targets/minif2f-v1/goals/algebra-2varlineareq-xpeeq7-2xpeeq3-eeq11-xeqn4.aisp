@@ -1,0 +1,20 @@
+𝔸5.1.goal.algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4@2026-06-24
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/algebra-2varlineareq-xpeeq7-2xpeeq3-eeq11-xeqn4.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

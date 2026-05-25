@@ -1,0 +1,8 @@
+𝔸5.1.lemma.652da5852ede@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜652da5852ede46b51fde662a5c2c3f97746dcde4771e1762ac595f37fff0706c; goal≜sum-range-shifted-choose-eq-two-pow-sub-one; name≜sum_range_shifted_choose_eq_two_pow_sub_one}
+⟦Σ:Source⟧{src≜goals/sum-range-shifted-choose-eq-two-pow-sub-one.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

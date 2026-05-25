@@ -1,0 +1,8 @@
+𝔸5.1.lemma.643f1d2df24b@2026-06-17
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜643f1d2df24b572e5f1fbb18be08b35d4e8b169767da1df4de699e91a71e4667; goal≜alt-sum-range-choose-sq-eq-zero-odd; name≜alt_sum_range_choose_sq_eq_zero_odd}
+⟦Σ:Source⟧{src≜goals/alt-sum-range-choose-sq-eq-zero-odd.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜adam91holt; agent≜thebeast-ace7; provider≜codex; effort≜medium; attempts≜1; solve_s≜283}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜pell-d2-x-sq-congr-one-mod-eight
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/pell-d2-x-sq-congr-one-mod-eight.md
+  src≜packages/eureka-archive-0009/backlog/pell-d2-x-sq-congr-one-mod-eight.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/pell-d2-x-sq-congr-one-mod-eight.lean
+  lean≜packages/eureka-archive-0009/goals/pell-d2-x-sq-congr-one-mod-eight.lean
   sha≜d339d8b436311775ac8257e4721b887452a734c46a96d33b6bd32522b7f0a6a1
   aff≜-20
 }

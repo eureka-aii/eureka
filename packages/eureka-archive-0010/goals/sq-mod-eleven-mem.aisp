@@ -1,0 +1,20 @@
+𝔸5.1.goal.sq-mod-eleven-mem@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sq-mod-eleven-mem
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sq-mod-eleven-mem.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sq-mod-eleven-mem.lean
+  sha≜5c94e5c2575c32f443395482bd5c9c0c89eff4e8d311438f5602cd349afe2c00
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,8 @@
+𝔸5.1.lemma.ce82e254e8de@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜ce82e254e8defbb62797b2db5b9c12ba15a94d5f682285857f441e3ea96bce77; goal≜sum-range-recip-four-consec-product; name≜sum_range_recip_four_consec_product}
+⟦Σ:Source⟧{src≜goals/sum-range-recip-four-consec-product.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

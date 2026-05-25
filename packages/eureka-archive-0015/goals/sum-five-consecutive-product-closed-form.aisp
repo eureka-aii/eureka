@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-five-consecutive-product-closed-form@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-five-consecutive-product-closed-form
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-five-consecutive-product-closed-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-five-consecutive-product-closed-form.lean
+  sha≜5cd97b00b27e456b1805d46a62abee00914c573b83d2a68957bc8981dc31eb67
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

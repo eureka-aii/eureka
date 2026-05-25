@@ -1,0 +1,179 @@
+{
+  "block_id": "eureka-archive-0015",
+  "target_size": 40,
+  "proof_count": 40,
+  "status": "frozen",
+  "source_commit": "bd6e826771a24226e999855dd45238988eb6eda5",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0015.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "sum-centered-triangular-running-closed-form",
+      "module": "Eureka.SumCenteredTriangularRunningClosedForm"
+    },
+    {
+      "goal": "sum-cube-add-id-closed-form",
+      "module": "Eureka.SumCubeAddIdClosedForm"
+    },
+    {
+      "goal": "sum-decagonal-numbers-closed-form",
+      "module": "Eureka.SumDecagonalNumbersClosedForm"
+    },
+    {
+      "goal": "sum-decagonal-second-kind-closed-form",
+      "module": "Eureka.SumDecagonalSecondKindClosedForm"
+    },
+    {
+      "goal": "sum-even-cubes-eq-twice-square",
+      "module": "Eureka.SumEvenCubesEqTwiceSquare"
+    },
+    {
+      "goal": "sum-even-index-triangular-closed-form",
+      "module": "Eureka.SumEvenIndexTriangularClosedForm"
+    },
+    {
+      "goal": "sum-even-squares-faulhaber",
+      "module": "Eureka.SumEvenSquaresFaulhaber"
+    },
+    {
+      "goal": "sum-five-consecutive-product-closed-form",
+      "module": "Eureka.SumFiveConsecutiveProductClosedForm"
+    },
+    {
+      "goal": "sum-four-consecutive-eq-hyper-tetrahedral",
+      "module": "Eureka.SumFourConsecutiveEqHyperTetrahedral"
+    },
+    {
+      "goal": "sum-fourth-powers-eq",
+      "module": "Eureka.SumFourthPowersEq"
+    },
+    {
+      "goal": "sum-icc-five-k-sub-two-mul-three-pow-pred-closed",
+      "module": "Eureka.SumIccFiveKSubTwoMulThreePowPredClosed"
+    },
+    {
+      "goal": "sum-icc-k-mul-three-k-add-one-eq",
+      "module": "Eureka.SumIccKMulThreeKAddOneEq"
+    },
+    {
+      "goal": "sum-k-mul-k-add-two-closed-form",
+      "module": "Eureka.SumKMulKAddTwoClosedForm"
+    },
+    {
+      "goal": "sum-k-mul-succ-mul-two-k-succ",
+      "module": "Eureka.SumKMulSuccMulTwoKSucc"
+    },
+    {
+      "goal": "sum-k-mul-succ-sq-closed-form",
+      "module": "Eureka.SumKMulSuccSqClosedForm"
+    },
+    {
+      "goal": "sum-oblong-eq",
+      "module": "Eureka.SumOblongEq"
+    },
+    {
+      "goal": "sum-octagonal-eq",
+      "module": "Eureka.SumOctagonalEq"
+    },
+    {
+      "goal": "sum-octagonal-numbers-closed-form",
+      "module": "Eureka.SumOctagonalNumbersClosedForm"
+    },
+    {
+      "goal": "sum-octahedral-numbers-closed-form",
+      "module": "Eureka.SumOctahedralNumbersClosedForm"
+    },
+    {
+      "goal": "sum-odd-squares-eq",
+      "module": "Eureka.SumOddSquaresEq"
+    },
+    {
+      "goal": "sum-pentagonal-pyramidal-closed-form",
+      "module": "Eureka.SumPentagonalPyramidalClosedForm"
+    },
+    {
+      "goal": "sum-pentatope-triple-product",
+      "module": "Eureka.SumPentatopeTripleProduct"
+    },
+    {
+      "goal": "sum-quadruple-product-closed-form",
+      "module": "Eureka.SumQuadrupleProductClosedForm"
+    },
+    {
+      "goal": "sum-quintic-gnomon-eq-fifth-power",
+      "module": "Eureka.SumQuinticGnomonEqFifthPower"
+    },
+    {
+      "goal": "sum-range-cube-diff-eq-cube",
+      "module": "Eureka.SumRangeCubeDiffEqCube"
+    },
+    {
+      "goal": "sum-range-cube-mul-three-pow-closed",
+      "module": "Eureka.SumRangeCubeMulThreePowClosed"
+    },
+    {
+      "goal": "sum-range-four-cube-diff-eq",
+      "module": "Eureka.SumRangeFourCubeDiffEq"
+    },
+    {
+      "goal": "sum-range-id-mul-neg-two-pow-closed",
+      "module": "Eureka.SumRangeIdMulNegTwoPowClosed"
+    },
+    {
+      "goal": "sum-range-id-mul-three-pow-closed",
+      "module": "Eureka.SumRangeIdMulThreePowClosed"
+    },
+    {
+      "goal": "sum-range-k-sq-mul-five-pow-closed",
+      "module": "Eureka.SumRangeKSqMulFivePowClosed"
+    },
+    {
+      "goal": "sum-range-k-sq-mul-four-pow-closed",
+      "module": "Eureka.SumRangeKSqMulFourPowClosed"
+    },
+    {
+      "goal": "sum-range-odd-mul-three-pow",
+      "module": "Eureka.SumRangeOddMulThreePow"
+    },
+    {
+      "goal": "sum-range-recip-two-pow",
+      "module": "Eureka.SumRangeRecipTwoPow"
+    },
+    {
+      "goal": "sum-range-sq-mul-four-pow-closed",
+      "module": "Eureka.SumRangeSqMulFourPowClosed"
+    },
+    {
+      "goal": "sum-range-sq-mul-three-pow-closed",
+      "module": "Eureka.SumRangeSqMulThreePowClosed"
+    },
+    {
+      "goal": "sum-range-sq-mul-three-pow",
+      "module": "Eureka.SumRangeSqMulThreePow"
+    },
+    {
+      "goal": "sum-range-succ-mul-two-pow-eq-closed",
+      "module": "Eureka.SumRangeSuccMulTwoPowEqClosed"
+    },
+    {
+      "goal": "sum-range-two-mul-add-one",
+      "module": "Eureka.SumRangeTwoMulAddOne"
+    },
+    {
+      "goal": "sum-squares-eq-square-pyramidal",
+      "module": "Eureka.SumSquaresEqSquarePyramidal"
+    },
+    {
+      "goal": "sum-stella-octangula-closed-form",
+      "module": "Eureka.SumStellaOctangulaClosedForm"
+    }
+  ]
+}

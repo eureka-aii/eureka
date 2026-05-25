@@ -1,0 +1,8 @@
+𝔸5.1.run.sum-icc-id-mul-two-pow-pred.thebeast-ace7.20260617t133754891030z-d41fc83d@2026-06-17
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260617t133754891030z-d41fc83d; goal≜sum-icc-id-mul-two-pow-pred; agent≜thebeast-ace7; outcome≜proved}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜high}
+⟦Γ:Goal⟧{goal≜sum-icc-id-mul-two-pow-pred}
+⟦Λ:Metrics⟧{attempts≜2; solve_s≜293; ended≜2026-06-17T13:37:54Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜32656fe78c35026ad41f49cb3b52b6cc0822544656b8593b21ec4c77b0e3595c}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

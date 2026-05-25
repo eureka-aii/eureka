@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜dvd-210-pow-fifteen-sub-pow-three-s4
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜decompositions/dvd-210-pow-fifteen-sub-pow-three.oma-2-c50d.aisp
+  src≜packages/eureka-archive-0011/decompositions/dvd-210-pow-fifteen-sub-pow-three.oma-2-c50d.aisp
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/dvd-210-pow-fifteen-sub-pow-three-s4.lean
+  lean≜packages/eureka-archive-0011/goals/dvd-210-pow-fifteen-sub-pow-three-s4.lean
   sha≜dfdf724d83854a112462ff2d4ad095f25c358ac88502a09f7fff6f37c4b9f509
   aff≜-29
   depth≜1

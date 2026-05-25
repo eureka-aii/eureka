@@ -1,0 +1,8 @@
+𝔸5.1.lemma.795a5eaac204@2026-06-24
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜795a5eaac2047d3298900581857f0ab578a44c06b865ad158ebb6c283a25aace; goal≜sum-two-squares-zmod-twenty-ne-nineteen; name≜sum_two_squares_zmod_twenty_ne_nineteen}
+⟦Σ:Source⟧{src≜goals/sum-two-squares-zmod-twenty-ne-nineteen.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜decide; attempts≜1}
+⟦Ε⟧⟨δ≜0.40;τ≜◊⁺⟩

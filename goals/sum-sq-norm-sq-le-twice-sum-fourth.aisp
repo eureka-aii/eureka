@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-sq-norm-sq-le-twice-sum-fourth
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-sq-norm-sq-le-twice-sum-fourth.md
+  src≜packages/eureka-archive-0010/backlog/sum-sq-norm-sq-le-twice-sum-fourth.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-sq-norm-sq-le-twice-sum-fourth.lean
+  lean≜packages/eureka-archive-0010/goals/sum-sq-norm-sq-le-twice-sum-fourth.lean
   sha≜972f6b0fd588e63a6c747afca037e4b8bbdbaeb834f7622a1c0076db5ca330e5
   aff≜-10
 }

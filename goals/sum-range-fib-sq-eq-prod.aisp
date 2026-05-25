@@ -3,18 +3,18 @@
 ⟦Ω:Goal⟧{
   id≜sum-range-fib-sq-eq-prod
   phase≜prove
-  status≜open
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-range-fib-sq-eq-prod.md
+  src≜packages/eureka-archive-0035/backlog/sum-range-fib-sq-eq-prod.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-range-fib-sq-eq-prod.lean
-  sha≜∅
+  lean≜packages/eureka-archive-0035/goals/sum-range-fib-sq-eq-prod.lean
+  sha≜351173cf0ce2416d151cc4479253ef3c3f01afd7358b5c46fa9d2fec99199c8d
   aff≜-10
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

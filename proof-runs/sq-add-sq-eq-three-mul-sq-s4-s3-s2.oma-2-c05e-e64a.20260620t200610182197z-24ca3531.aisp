@@ -1,0 +1,9 @@
+𝔸5.1.run.sq-add-sq-eq-three-mul-sq-s4-s3-s2.oma-2-c05e-e64a.20260620t200610182197z-24ca3531@2026-06-20
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260620t200610182197z-24ca3531; goal≜sq-add-sq-eq-three-mul-sq-s4-s3-s2; agent≜oma-2-c05e-e64a; outcome≜failed}
+⟦Π:Provenance⟧{solver≜perttu; provider≜claude; model≜opus; effort≜max}
+⟦Γ:Goal⟧{goal≜sq-add-sq-eq-three-mul-sq-s4-s3-s2}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜578; ended≜2026-06-20T20:06:10Z; lessons≜3}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Δ:Lesson⟧{sig≜(no file was written at library/Eureka/SqAddSqEqThreeMulSqS4S3S2.lean)}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

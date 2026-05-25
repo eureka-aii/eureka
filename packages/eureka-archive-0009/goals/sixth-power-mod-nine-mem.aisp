@@ -1,0 +1,20 @@
+𝔸5.1.goal.sixth-power-mod-nine-mem@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sixth-power-mod-nine-mem
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sixth-power-mod-nine-mem.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sixth-power-mod-nine-mem.lean
+  sha≜573fa0195896ee1e4683180bdb47a116e12c224c617a017723bec1b557b0478a
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

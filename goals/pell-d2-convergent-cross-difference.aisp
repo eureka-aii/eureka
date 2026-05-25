@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜pell-d2-convergent-cross-difference
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/pell-d2-convergent-cross-difference.md
+  src≜packages/eureka-archive-0011/backlog/pell-d2-convergent-cross-difference.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/pell-d2-convergent-cross-difference.lean
+  lean≜packages/eureka-archive-0011/goals/pell-d2-convergent-cross-difference.lean
   sha≜501c5cf9f4c7062bb19ea849137d059e489109998c283d3404d5b454d6cbc444
   aff≜-9
 }

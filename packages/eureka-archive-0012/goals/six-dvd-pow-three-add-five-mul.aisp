@@ -1,0 +1,20 @@
+𝔸5.1.goal.six-dvd-pow-three-add-five-mul@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜six-dvd-pow-three-add-five-mul
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/six-dvd-pow-three-add-five-mul.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/six-dvd-pow-three-add-five-mul.lean
+  sha≜42575844f4616955fbc1368e1d51d0106e2738640912a5977fd4a857be4349a8
+  aff≜-29
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

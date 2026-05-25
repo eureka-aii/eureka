@@ -6,7 +6,7 @@
 | **Initiative** | eureka CI scalability and fork-safe verification |
 | **Proposed By** | eureka maintainers |
 | **Date** | 2026-06-16 |
-| **Status** | Proposed |
+| **Status** | Accepted |
 
 ## Context
 
@@ -185,3 +185,4 @@ operations plan.
 | Status | Approver | Date |
 |--------|----------|------|
 | Proposed | eureka maintainers | 2026-06-16 |
+| Accepted (implemented — Gate A job routing, #1915) | eureka maintainers | 2026-06-19 |

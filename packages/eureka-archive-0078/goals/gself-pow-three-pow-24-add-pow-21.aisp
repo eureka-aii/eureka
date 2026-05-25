@@ -1,0 +1,20 @@
+𝔸5.1.goal.gself-pow-three-pow-24-add-pow-21@2026-06-19
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gself-pow-three-pow-24-add-pow-21
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/gself-pow-three-pow-24-add-pow-21.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gself-pow-three-pow-24-add-pow-21.lean
+  sha≜df54ab166249da457dcdf33befca09aa0ac685ae20b10d397556da43e48ef449
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

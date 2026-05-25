@@ -6,7 +6,7 @@
 | **Initiative** | problem supply / swarm autonomy |
 | **Proposed By** | eureka maintainers |
 | **Date** | 2026-06-17 |
-| **Status** | Proposed |
+| **Status** | Accepted |
 
 ## Context
 
@@ -160,3 +160,4 @@ and a worktree-isolated prover, with full worktree isolation left as a follow-up
 | Status | Approver | Date |
 |--------|----------|------|
 | Proposed | eureka maintainers | 2026-06-17 |
+| Accepted (implemented — launcher sourcing arm, #2148) | eureka maintainers | 2026-06-19 |

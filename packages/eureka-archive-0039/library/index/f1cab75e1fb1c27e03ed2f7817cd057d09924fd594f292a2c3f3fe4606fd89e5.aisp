@@ -1,0 +1,8 @@
+𝔸5.1.lemma.f1cab75e1fb1@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜f1cab75e1fb1c27e03ed2f7817cd057d09924fd594f292a2c3f3fe4606fd89e5; goal≜sum-recip-times-sum-ge-nine; name≜sum_recip_times_sum_ge_nine}
+⟦Σ:Source⟧{src≜goals/sum-recip-times-sum-ge-nine.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

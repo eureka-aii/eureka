@@ -1,0 +1,8 @@
+𝔸5.1.lemma.e9a83ec7127c@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜e9a83ec7127c3e011b591758981f087df27ddbc26b87a1f4b09d57eb0d991ea4; goal≜sum-range-recip-odd-pair-step-two-eq-n-div; name≜sum_range_recip_odd_pair_step_two_eq_n_div}
+⟦Σ:Source⟧{src≜goals/sum-range-recip-odd-pair-step-two-eq-n-div.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

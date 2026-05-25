@@ -1,0 +1,20 @@
+𝔸5.1.goal.prod-one-sub-inv-sq-telescope@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜prod-one-sub-inv-sq-telescope
+  phase≜prove
+  status≜proved
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/prod-one-sub-inv-sq-telescope.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/prod-one-sub-inv-sq-telescope.lean
+  sha≜8ad9f7bc039a8d755caf4ce1346dc0eb73276b9a77385d9492199a5313e893d7
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

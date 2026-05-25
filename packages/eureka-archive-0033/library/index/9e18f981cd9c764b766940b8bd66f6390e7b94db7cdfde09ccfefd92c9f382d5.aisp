@@ -1,0 +1,8 @@
+𝔸5.1.lemma.9e18f981cd9c@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜9e18f981cd9c764b766940b8bd66f6390e7b94db7cdfde09ccfefd92c9f382d5; goal≜prod-icc-one-add-recip-pronic; name≜prod_icc_one_add_recip_pronic}
+⟦Σ:Source⟧{src≜goals/prod-icc-one-add-recip-pronic.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-oblong-eq@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-oblong-eq
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-oblong-eq.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-oblong-eq.lean
+  sha≜9704ec30efec1708e8db3d94c5b5182c1110e5f9cfdda1db042e1de95699c8ae
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

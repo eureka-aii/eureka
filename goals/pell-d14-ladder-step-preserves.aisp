@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜pell-d14-ladder-step-preserves
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/pell-d14-ladder-step-preserves.md
+  src≜packages/eureka-archive-0008/backlog/pell-d14-ladder-step-preserves.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/pell-d14-ladder-step-preserves.lean
+  lean≜packages/eureka-archive-0008/goals/pell-d14-ladder-step-preserves.lean
   sha≜3fd43737ae2fe061a7d26331089437ade2204a79336534c418b82679d3b2a5c4
   aff≜-10
 }

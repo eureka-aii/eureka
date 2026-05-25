@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-icc-k-div-three-shifted-consecutive-telescope@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-icc-k-div-three-shifted-consecutive-telescope
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-icc-k-div-three-shifted-consecutive-telescope.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-icc-k-div-three-shifted-consecutive-telescope.lean
+  sha≜2e079ccbf3f42668ae6f3caeaa74a419b01b7aaae75d49f0cd030683f7649af0
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.gcd-three-pow-succ-three-pow-add-one@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gcd-three-pow-succ-three-pow-add-one
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/gcd-three-pow-succ-three-pow-add-one.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gcd-three-pow-succ-three-pow-add-one.lean
+  sha≜85fcc952e2a4189a5ab1a4f205bd93bcd33e22aa0b5e4a3c2326d1057c6bb866
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

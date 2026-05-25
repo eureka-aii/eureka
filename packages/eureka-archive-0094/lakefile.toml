@@ -1,0 +1,19 @@
+name = "eurekaArchive0094"
+version = "0.1.0"
+keywords = ["math", "archive", "eureka"]
+defaultTargets = ["EurekaArchive0094"]
+
+[leanOptions]
+pp.unicode.fun = true
+autoImplicit = false
+relaxedAutoImplicit = false
+
+[[require]]
+name = "mathlib"
+scope = "leanprover-community"
+rev = "v4.30.0"
+
+[[lean_lib]]
+name = "EurekaArchive0094"
+srcDir = "library"
+globs = ["Eureka.+"]

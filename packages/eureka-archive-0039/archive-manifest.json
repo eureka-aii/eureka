@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0039",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "8276f2065de606097869d1a2846943d8df27b5c1",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0039.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "sum-two-cubes-zmod-nine-ne-four",
+      "module": "Eureka.SumTwoCubesZmodNineNeFour"
+    },
+    {
+      "goal": "sum-two-k-plus-one-div-sq-succ-sq-telescope",
+      "module": "Eureka.SumTwoKPlusOneDivSqSuccSqTelescope"
+    },
+    {
+      "goal": "sum-range-window-five-fib-eq-fib-diff-nat",
+      "module": "Eureka.SumRangeWindowFiveFibEqFibDiffNat"
+    },
+    {
+      "goal": "sum-range-window-four-fib-eq-fib-diff-nat",
+      "module": "Eureka.SumRangeWindowFourFibEqFibDiffNat"
+    },
+    {
+      "goal": "sum-recip-times-sum-ge-nine",
+      "module": "Eureka.SumRecipTimesSumGeNine"
+    },
+    {
+      "goal": "sum-rhombic-dodecahedral-eq-fourth-power",
+      "module": "Eureka.SumRhombicDodecahedralEqFourthPower"
+    },
+    {
+      "goal": "sum-square-pyramidal-eq-hyper",
+      "module": "Eureka.SumSquarePyramidalEqHyper"
+    },
+    {
+      "goal": "sum-star-numbers-closed-form",
+      "module": "Eureka.SumStarNumbersClosedForm"
+    },
+    {
+      "goal": "sum-tetrahedral-eq-pentatope",
+      "module": "Eureka.SumTetrahedralEqPentatope"
+    },
+    {
+      "goal": "sum-two-fourth-powers-zmod-sixteen-mem",
+      "module": "Eureka.SumTwoFourthPowersZmodSixteenMem"
+    },
+    {
+      "goal": "sum-vandermonde-diagonal-eq-choose",
+      "module": "Eureka.SumVandermondeDiagonalEqChoose"
+    },
+    {
+      "goal": "tangent-line-cube-trick",
+      "module": "Eureka.TangentLineCubeTrick"
+    },
+    {
+      "goal": "three-cubes-minus-three-prod-dvd-sum",
+      "module": "Eureka.ThreeCubesMinusThreeProdDvdSum"
+    },
+    {
+      "goal": "three-mul-fib-eq-fib-add-two-add-fib-sub-two",
+      "module": "Eureka.ThreeMulFibEqFibAddTwoAddFibSubTwo"
+    },
+    {
+      "goal": "two-cubes-zmod-nine-ne-three-four-five-six",
+      "module": "Eureka.TwoCubesZmodNineNeThreeFourFiveSix"
+    },
+    {
+      "goal": "two-fib-add-int",
+      "module": "Eureka.TwoFibAddInt"
+    },
+    {
+      "goal": "two-fourth-powers-zmod-five-ne-three-four",
+      "module": "Eureka.TwoFourthPowersZmodFiveNeThreeFour"
+    },
+    {
+      "goal": "two-mul-sum-icc-three-k-sub-two-eq-pentagonal",
+      "module": "Eureka.TwoMulSumIccThreeKSubTwoEqPentagonal"
+    },
+    {
+      "goal": "two-mul-sum-range-fib-triple-eq-fib-pred",
+      "module": "Eureka.TwoMulSumRangeFibTripleEqFibPred"
+    },
+    {
+      "goal": "two-squares-zmod-sixteen-ne-three-seven-eleven",
+      "module": "Eureka.TwoSquaresZmodSixteenNeThreeSevenEleven"
+    },
+    {
+      "goal": "gzmod-152-pow-twentyone-sub-pow-three",
+      "module": "Eureka.Gzmod152PowTwentyoneSubPowThree"
+    },
+    {
+      "goal": "gzmod-152-pow-twentyseven-sub-pow-nine",
+      "module": "Eureka.Gzmod152PowTwentysevenSubPowNine"
+    },
+    {
+      "goal": "gzmod-152-pow-twentysix-sub-pow-eight",
+      "module": "Eureka.Gzmod152PowTwentysixSubPowEight"
+    },
+    {
+      "goal": "gzmod-152-pow-twentythree-sub-pow-five",
+      "module": "Eureka.Gzmod152PowTwentythreeSubPowFive"
+    },
+    {
+      "goal": "gzmod-152-pow-twentytwo-sub-pow-four",
+      "module": "Eureka.Gzmod152PowTwentytwoSubPowFour"
+    },
+    {
+      "goal": "gzmod-156-pow-eighteen-sub-pow-six",
+      "module": "Eureka.Gzmod156PowEighteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-156-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Gzmod156PowFifteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-156-pow-nineteen-sub-pow-seven",
+      "module": "Eureka.Gzmod156PowNineteenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-156-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod156PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-156-pow-sixteen-sub-pow-four",
+      "module": "Eureka.Gzmod156PowSixteenSubPowFour"
+    },
+    {
+      "goal": "gzmod-156-pow-twenty-sub-pow-eight",
+      "module": "Eureka.Gzmod156PowTwentySubPowEight"
+    },
+    {
+      "goal": "gzmod-160-pow-fifteen-sub-pow-seven",
+      "module": "Eureka.Gzmod160PowFifteenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-160-pow-fourteen-sub-pow-six",
+      "module": "Eureka.Gzmod160PowFourteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-160-pow-sixteen-sub-pow-eight",
+      "module": "Eureka.Gzmod160PowSixteenSubPowEight"
+    }
+  ]
+}

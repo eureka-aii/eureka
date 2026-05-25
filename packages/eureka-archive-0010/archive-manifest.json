@@ -1,0 +1,179 @@
+{
+  "block_id": "eureka-archive-0010",
+  "target_size": 40,
+  "proof_count": 40,
+  "status": "frozen",
+  "source_commit": "bd6e826771a24226e999855dd45238988eb6eda5",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0010.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "sixth-power-mod-thirteen-mem",
+      "module": "Eureka.SixthPowerModThirteenMem"
+    },
+    {
+      "goal": "sq-mod-eight-mem",
+      "module": "Eureka.SqModEightMem"
+    },
+    {
+      "goal": "sq-mod-eleven-mem",
+      "module": "Eureka.SqModElevenMem"
+    },
+    {
+      "goal": "sq-mod-fifteen-mem",
+      "module": "Eureka.SqModFifteenMem"
+    },
+    {
+      "goal": "sq-mod-thirteen-mem",
+      "module": "Eureka.SqModThirteenMem"
+    },
+    {
+      "goal": "sum-cubes-sym-divisible-by-quadratic",
+      "module": "Eureka.SumCubesSymDivisibleByQuadratic"
+    },
+    {
+      "goal": "sum-fourth-powers-ge-cube-times-sum",
+      "module": "Eureka.SumFourthPowersGeCubeTimesSum"
+    },
+    {
+      "goal": "sum-icc-four-div-three-consec-odd-telescope",
+      "module": "Eureka.SumIccFourDivThreeConsecOddTelescope"
+    },
+    {
+      "goal": "sum-icc-k-div-three-shifted-consecutive-telescope",
+      "module": "Eureka.SumIccKDivThreeShiftedConsecutiveTelescope"
+    },
+    {
+      "goal": "sum-icc-k-mul-three-k-sub-one-eq",
+      "module": "Eureka.SumIccKMulThreeKSubOneEq"
+    },
+    {
+      "goal": "sum-icc-k-mul-two-k-sub-one-closed-form",
+      "module": "Eureka.SumIccKMulTwoKSubOneClosedForm"
+    },
+    {
+      "goal": "sum-icc-recip-four-consecutive-product-telescope",
+      "module": "Eureka.SumIccRecipFourConsecutiveProductTelescope"
+    },
+    {
+      "goal": "sum-icc-recip-k-sq-sub-one-telescope",
+      "module": "Eureka.SumIccRecipKSqSubOneTelescope"
+    },
+    {
+      "goal": "sum-icc-recip-km1-k-kp1-telescope",
+      "module": "Eureka.SumIccRecipKm1KKp1Telescope"
+    },
+    {
+      "goal": "sum-icc-three-div-three-k-sub-one-three-k-add-two-telescope",
+      "module": "Eureka.SumIccThreeDivThreeKSubOneThreeKAddTwoTelescope"
+    },
+    {
+      "goal": "sum-icc-three-k-add-two-div-triple-consecutive-telescope",
+      "module": "Eureka.SumIccThreeKAddTwoDivTripleConsecutiveTelescope"
+    },
+    {
+      "goal": "sum-icc-two-div-k-mul-k-add-two-telescope",
+      "module": "Eureka.SumIccTwoDivKMulKAddTwoTelescope"
+    },
+    {
+      "goal": "sum-icc-two-k-add-one-div-k-sq-succ-sq-telescope",
+      "module": "Eureka.SumIccTwoKAddOneDivKSqSuccSqTelescope"
+    },
+    {
+      "goal": "sum-nonagonal-closed-form",
+      "module": "Eureka.SumNonagonalClosedForm"
+    },
+    {
+      "goal": "sum-nonagonal-numbers-closed-form",
+      "module": "Eureka.SumNonagonalNumbersClosedForm"
+    },
+    {
+      "goal": "sum-sixth-power-two-var-ge-mixed-fourth-second",
+      "module": "Eureka.SumSixthPowerTwoVarGeMixedFourthSecond"
+    },
+    {
+      "goal": "sum-sq-ge-third-sq-sum",
+      "module": "Eureka.SumSqGeThirdSqSum"
+    },
+    {
+      "goal": "sum-sq-norm-sq-le-twice-sum-fourth",
+      "module": "Eureka.SumSqNormSqLeTwiceSumFourth"
+    },
+    {
+      "goal": "two-cube-sum-ge-sum-times-sumsq",
+      "module": "Eureka.TwoCubeSumGeSumTimesSumsq"
+    },
+    {
+      "goal": "two-var-sq-add-one-ge-cross-plus-sum",
+      "module": "Eureka.TwoVarSqAddOneGeCrossPlusSum"
+    },
+    {
+      "goal": "coprime-2n1-n1",
+      "module": "Eureka.Coprime2n1N1"
+    },
+    {
+      "goal": "cube-mod-nine",
+      "module": "Eureka.CubeModNine"
+    },
+    {
+      "goal": "discriminant-nonneg-s2",
+      "module": "Eureka.DiscriminantNonnegS2"
+    },
+    {
+      "goal": "discriminant-nonneg-s3",
+      "module": "Eureka.DiscriminantNonnegS3"
+    },
+    {
+      "goal": "discriminant-nonneg-s1",
+      "module": "Eureka.DiscriminantNonnegS1"
+    },
+    {
+      "goal": "discriminant-nonneg",
+      "module": "Eureka.DiscriminantNonneg"
+    },
+    {
+      "goal": "cube-mod-thirteen-mem",
+      "module": "Eureka.CubeModThirteenMem"
+    },
+    {
+      "goal": "dvd-30-pow-nine-sub-self",
+      "module": "Eureka.Dvd30PowNineSubSelf"
+    },
+    {
+      "goal": "dvd-66-pow-eleven-sub-self",
+      "module": "Eureka.Dvd66PowElevenSubSelf"
+    },
+    {
+      "goal": "dvd-nine-pow-nine-sub-pow-three",
+      "module": "Eureka.DvdNinePowNineSubPowThree"
+    },
+    {
+      "goal": "eight-sum-pow-four-ge-sum-pow-four",
+      "module": "Eureka.EightSumPowFourGeSumPowFour"
+    },
+    {
+      "goal": "fifth-power-mod-eleven",
+      "module": "Eureka.FifthPowerModEleven"
+    },
+    {
+      "goal": "constrained-sum-sq-ge-three",
+      "module": "Eureka.ConstrainedSumSqGeThree"
+    },
+    {
+      "goal": "four-not-dvd-sq-add-two",
+      "module": "Eureka.FourNotDvdSqAddTwo"
+    },
+    {
+      "goal": "four-var-cyclic-sos",
+      "module": "Eureka.FourVarCyclicSos"
+    }
+  ]
+}

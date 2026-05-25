@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-sq-mul-three-pow-closed@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-sq-mul-three-pow-closed
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-sq-mul-three-pow-closed.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-sq-mul-three-pow-closed.lean
+  sha≜3b53f1e4a4df25bbd08d88c6e340a30079311a283cfbabb39383f3b8b02bffd1
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

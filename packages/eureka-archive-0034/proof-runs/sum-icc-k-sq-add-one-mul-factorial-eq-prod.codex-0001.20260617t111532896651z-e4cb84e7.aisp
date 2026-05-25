@@ -1,0 +1,8 @@
+𝔸5.1.run.sum-icc-k-sq-add-one-mul-factorial-eq-prod.codex-0001.20260617t111532896651z-e4cb84e7@2026-06-17
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260617t111532896651z-e4cb84e7; goal≜sum-icc-k-sq-add-one-mul-factorial-eq-prod; agent≜codex-0001; outcome≜proved}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜medium}
+⟦Γ:Goal⟧{goal≜sum-icc-k-sq-add-one-mul-factorial-eq-prod}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜180; ended≜2026-06-17T11:15:32Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜16fc6d6d7b77d1592811e2ea51d7e4c44ee26f31b6544b1b572a4fe83347afa3}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

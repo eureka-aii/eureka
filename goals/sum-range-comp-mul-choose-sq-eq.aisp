@@ -3,18 +3,18 @@
 ⟦Ω:Goal⟧{
   id≜sum-range-comp-mul-choose-sq-eq
   phase≜prove
-  status≜open
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-range-comp-mul-choose-sq-eq.md
+  src≜packages/eureka-archive-0034/backlog/sum-range-comp-mul-choose-sq-eq.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-range-comp-mul-choose-sq-eq.lean
-  sha≜∅
+  lean≜packages/eureka-archive-0034/goals/sum-range-comp-mul-choose-sq-eq.lean
+  sha≜aa1462f79988493c7d280c105e2a839d323fc925cd84771087c10c2da9adaeef
   aff≜-10
 }
 ⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,8 @@
+𝔸5.1.lemma.be0f7de46786@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜be0f7de467866e5686c26cf9feac0b942fb0c80c1ba80e5ea451512a838241fc; goal≜telescoping-square-sum-coeff-seventynine; name≜telescoping_square_sum_coeff_seventynine}
+⟦Σ:Source⟧{src≜goals/telescoping-square-sum-coeff-seventynine.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.75;τ≜◊⁺⟩

@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-triangular-eq-tetrahedral@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-triangular-eq-tetrahedral
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-triangular-eq-tetrahedral.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-triangular-eq-tetrahedral.lean
+  sha≜d920a6b061a4d3c3e4e67938b73bc14856d69546c27aeaa6a7df532d6df9518e
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

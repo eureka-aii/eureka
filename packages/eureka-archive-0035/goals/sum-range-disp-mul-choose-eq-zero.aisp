@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-disp-mul-choose-eq-zero@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-disp-mul-choose-eq-zero
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-disp-mul-choose-eq-zero.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-disp-mul-choose-eq-zero.lean
+  sha≜e45ab9fc2aba10feced95147930b25fa26f6c99637a8172902b0c11c3f96f36d
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

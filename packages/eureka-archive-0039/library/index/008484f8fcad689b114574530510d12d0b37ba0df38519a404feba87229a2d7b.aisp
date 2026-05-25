@@ -1,0 +1,8 @@
+𝔸5.1.lemma.008484f8fcad@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜008484f8fcad689b114574530510d12d0b37ba0df38519a404feba87229a2d7b; goal≜tangent-line-cube-trick; name≜tangent_line_cube_trick}
+⟦Σ:Source⟧{src≜goals/tangent-line-cube-trick.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

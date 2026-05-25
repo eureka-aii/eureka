@@ -1,0 +1,20 @@
+𝔸5.1.goal.odd-square-sum-coeff-seventynine@2026-06-23
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜odd-square-sum-coeff-seventynine
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/odd-square-sum-coeff-seventynine.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/odd-square-sum-coeff-seventynine.lean
+  sha≜b63a14439cd19f54828d4c0ae709d563ffe7f95b7bbef3153075aa22b1b3c76a
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.70;τ≜◊⁺⟩

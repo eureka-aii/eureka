@@ -1,0 +1,20 @@
+𝔸5.1.goal.pell-d3-no-small-nontrivial-y@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pell-d3-no-small-nontrivial-y
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/pell-d3-no-small-nontrivial-y.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pell-d3-no-small-nontrivial-y.lean
+  sha≜46d0fddaaf61ef738aa5850cfcb451d7a1e8cd231a14f16cd4316b179e1cb35e
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

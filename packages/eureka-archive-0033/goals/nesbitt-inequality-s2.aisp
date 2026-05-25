@@ -1,0 +1,21 @@
+𝔸5.1.goal.nesbitt-inequality-s2@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜nesbitt-inequality-s2
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜decompositions/nesbitt-inequality.d337a70018c9-90fd.aisp
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/nesbitt-inequality-s2.lean
+  sha≜c825189d82bd965f2f4b82bc256e324bc03f7af5755e13aab5046ef0fec9092f
+  aff≜1
+  depth≜1
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

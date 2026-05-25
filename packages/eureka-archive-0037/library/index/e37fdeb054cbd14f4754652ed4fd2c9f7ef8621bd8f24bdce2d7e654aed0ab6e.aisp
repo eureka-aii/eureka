@@ -1,0 +1,8 @@
+𝔸5.1.lemma.e37fdeb054cb@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜e37fdeb054cbd14f4754652ed4fd2c9f7ef8621bd8f24bdce2d7e654aed0ab6e; goal≜sum-icc-choose-hockey-stick-s2; name≜sum_icc_choose_succ_right}
+⟦Σ:Source⟧{src≜goals/sum-icc-choose-hockey-stick-s2.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

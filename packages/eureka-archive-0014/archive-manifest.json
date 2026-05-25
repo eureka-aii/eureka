@@ -1,0 +1,179 @@
+{
+  "block_id": "eureka-archive-0014",
+  "target_size": 40,
+  "proof_count": 40,
+  "status": "frozen",
+  "source_commit": "bd6e826771a24226e999855dd45238988eb6eda5",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0014.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "dvd-252-pow-eight-sub-sq",
+      "module": "Eureka.Dvd252PowEightSubSq"
+    },
+    {
+      "goal": "dvd-255-pow-seventeen-sub-self",
+      "module": "Eureka.Dvd255PowSeventeenSubSelf"
+    },
+    {
+      "goal": "dvd-266-pow-nineteen-sub-self",
+      "module": "Eureka.Dvd266PowNineteenSubSelf"
+    },
+    {
+      "goal": "dvd-273-pow-fourteen-sub-sq",
+      "module": "Eureka.Dvd273PowFourteenSubSq"
+    },
+    {
+      "goal": "dvd-2730-pow-thirteen-sub-self",
+      "module": "Eureka.Dvd2730PowThirteenSubSelf"
+    },
+    {
+      "goal": "dvd-330-pow-twentythree-sub-pow-three",
+      "module": "Eureka.Dvd330PowTwentythreeSubPowThree"
+    },
+    {
+      "goal": "dvd-360-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Dvd360PowFifteenSubPowThree"
+    },
+    {
+      "goal": "dvd-455-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Dvd455PowFifteenSubPowThree"
+    },
+    {
+      "goal": "dvd-504-pow-nine-sub-pow-three",
+      "module": "Eureka.Dvd504PowNineSubPowThree"
+    },
+    {
+      "goal": "dvd-5040-seven-consecutive-product",
+      "module": "Eureka.Dvd5040SevenConsecutiveProduct"
+    },
+    {
+      "goal": "dvd-510-pow-fortynine-sub-pow-seventeen",
+      "module": "Eureka.Dvd510PowFortynineSubPowSeventeen"
+    },
+    {
+      "goal": "dvd-510-pow-nineteen-sub-pow-three",
+      "module": "Eureka.Dvd510PowNineteenSubPowThree"
+    },
+    {
+      "goal": "dvd-510-pow-thirtythree-sub-pow-seventeen",
+      "module": "Eureka.Dvd510PowThirtythreeSubPowSeventeen"
+    },
+    {
+      "goal": "dvd-510-pow-twentyone-sub-pow-five",
+      "module": "Eureka.Dvd510PowTwentyoneSubPowFive"
+    },
+    {
+      "goal": "dvd-546-pow-fourteen-sub-sq",
+      "module": "Eureka.Dvd546PowFourteenSubSq"
+    },
+    {
+      "goal": "dvd-630-pow-fourteen-sub-sq",
+      "module": "Eureka.Dvd630PowFourteenSubSq"
+    },
+    {
+      "goal": "dvd-66-pow-thirtyone-sub-pow-eleven",
+      "module": "Eureka.Dvd66PowThirtyoneSubPowEleven"
+    },
+    {
+      "goal": "dvd-6765-pow-fortyone-sub-self",
+      "module": "Eureka.Dvd6765PowFortyoneSubSelf"
+    },
+    {
+      "goal": "dvd-840-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Dvd840PowFifteenSubPowThree"
+    },
+    {
+      "goal": "dvd-870-pow-twentynine-sub-self",
+      "module": "Eureka.Dvd870PowTwentynineSubSelf"
+    },
+    {
+      "goal": "dvd-903-pow-fortythree-sub-self",
+      "module": "Eureka.Dvd903PowFortythreeSubSelf"
+    },
+    {
+      "goal": "dvd-910-pow-thirteen-sub-self",
+      "module": "Eureka.Dvd910PowThirteenSubSelf"
+    },
+    {
+      "goal": "dvd-910-pow-twentyfive-sub-pow-thirteen",
+      "module": "Eureka.Dvd910PowTwentyfiveSubPowThirteen"
+    },
+    {
+      "goal": "one-hundred-twenty-dvd-five-consecutive",
+      "module": "Eureka.OneHundredTwentyDvdFiveConsecutive"
+    },
+    {
+      "goal": "cheb-three-cube-ge-sum-times-sumsq",
+      "module": "Eureka.ChebThreeCubeGeSumTimesSumsq"
+    },
+    {
+      "goal": "cube-of-sum-le-nine-sum-cubes",
+      "module": "Eureka.CubeOfSumLeNineSumCubes"
+    },
+    {
+      "goal": "pairsum-sq-le-three-sum-sq-products",
+      "module": "Eureka.PairsumSqLeThreeSumSqProducts"
+    },
+    {
+      "goal": "prod-pair-sums-ge-eight-ninths-sum-prod",
+      "module": "Eureka.ProdPairSumsGeEightNinthsSumProd"
+    },
+    {
+      "goal": "ravi-product-le-abc",
+      "module": "Eureka.RaviProductLeAbc"
+    },
+    {
+      "goal": "schur-inequality-deg-one",
+      "module": "Eureka.SchurInequalityDegOne"
+    },
+    {
+      "goal": "sum-cubes-sq-le-three-sum-sixth",
+      "module": "Eureka.SumCubesSqLeThreeSumSixth"
+    },
+    {
+      "goal": "sum-sixth-ge-cyclic-quartic-sq",
+      "module": "Eureka.SumSixthGeCyclicQuarticSq"
+    },
+    {
+      "goal": "sum-sq-times-pairsum-ge-three-abc-sum",
+      "module": "Eureka.SumSqTimesPairsumGeThreeAbcSum"
+    },
+    {
+      "goal": "sumsq-times-recip-sq-ge-nine",
+      "module": "Eureka.SumsqTimesRecipSqGeNine"
+    },
+    {
+      "goal": "three-cubes-zmod-nine-ne-four-five",
+      "module": "Eureka.ThreeCubesZmodNineNeFourFive"
+    },
+    {
+      "goal": "sum-centered-cube-eq-biquadratic",
+      "module": "Eureka.SumCenteredCubeEqBiquadratic"
+    },
+    {
+      "goal": "sum-centered-hexagonal-eq-cube",
+      "module": "Eureka.SumCenteredHexagonalEqCube"
+    },
+    {
+      "goal": "sum-centered-octahedral-closed-form",
+      "module": "Eureka.SumCenteredOctahedralClosedForm"
+    },
+    {
+      "goal": "sum-centered-square-numbers-closed-form",
+      "module": "Eureka.SumCenteredSquareNumbersClosedForm"
+    },
+    {
+      "goal": "sum-centered-tetrahedral-closed-form",
+      "module": "Eureka.SumCenteredTetrahedralClosedForm"
+    }
+  ]
+}

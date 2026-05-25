@@ -6,7 +6,7 @@
 | **Initiative** | verification capacity / throughput |
 | **Proposed By** | eureka maintainers |
 | **Date** | 2026-06-17 |
-| **Status** | Proposed |
+| **Status** | Accepted |
 
 ## Context
 
@@ -140,3 +140,4 @@ documented fast-follow via the same planner.
 | Status | Approver | Date |
 |--------|----------|------|
 | Proposed | eureka maintainers | 2026-06-17 |
+| Accepted (implemented — sharded replay, now the required Gate A job, #1917) | eureka maintainers | 2026-06-19 |

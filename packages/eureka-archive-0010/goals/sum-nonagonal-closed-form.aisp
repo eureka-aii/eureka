@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-nonagonal-closed-form@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-nonagonal-closed-form
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-nonagonal-closed-form.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-nonagonal-closed-form.lean
+  sha≜fb7c8318cd42ce44586fe8c4dfebfd4c8b220d78f4156fe763fc6e9bf1177834
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

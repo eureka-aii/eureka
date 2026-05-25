@@ -1,0 +1,8 @@
+𝔸5.1.lemma.e4d8f420421d@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜e4d8f420421dedbb214aadb516df990fd9818fff1dd85d3b788a5e361b21730e; goal≜arith-series-sum-coeff-seventeen; name≜arith_series_sum_coeff_seventeen}
+⟦Σ:Source⟧{src≜goals/arith-series-sum-coeff-seventeen.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.55;τ≜◊⁺⟩

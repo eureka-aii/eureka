@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-one-div-succ-mul-add-four-telescope@2026-06-14
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-one-div-succ-mul-add-four-telescope
+  phase≜prove
+  status≜proved
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-one-div-succ-mul-add-four-telescope.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-one-div-succ-mul-add-four-telescope.lean
+  sha≜86398a116845d2c5721c1ebba0754fcf23c5c09b81f17eb1ba47b5eceaa52b65
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

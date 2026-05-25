@@ -1,0 +1,20 @@
+𝔸5.1.goal.gcd-fib-add-two-eq-gcd-fib-succ@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gcd-fib-add-two-eq-gcd-fib-succ
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/gcd-fib-add-two-eq-gcd-fib-succ.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gcd-fib-add-two-eq-gcd-fib-succ.lean
+  sha≜6078a1d0a9e163095b8bf600311609308c6e1a7eb0e42c583aee984ca3e8072a
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

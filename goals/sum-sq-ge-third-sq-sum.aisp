@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-sq-ge-third-sq-sum
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-sq-ge-third-sq-sum.md
+  src≜packages/eureka-archive-0010/backlog/sum-sq-ge-third-sq-sum.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-sq-ge-third-sq-sum.lean
+  lean≜packages/eureka-archive-0010/goals/sum-sq-ge-third-sq-sum.lean
   sha≜e58ec693f8bc84a5f4288e1f8c63bc0f3ef7cad108b2790df1390b66f0fca927
   aff≜-10
 }

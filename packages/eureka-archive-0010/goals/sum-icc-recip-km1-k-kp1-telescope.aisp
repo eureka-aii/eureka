@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-icc-recip-km1-k-kp1-telescope@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-icc-recip-km1-k-kp1-telescope
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-icc-recip-km1-k-kp1-telescope.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-icc-recip-km1-k-kp1-telescope.lean
+  sha≜768e3228e9fff24d2245b709f1b4f98ae9347fb585237a7601dc23207f171080
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

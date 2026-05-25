@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-id-mul-add-two@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-id-mul-add-two
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-id-mul-add-two.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-id-mul-add-two.lean
+  sha≜7857f2aabafa4e872b3044c71404660886e1dc1bb98b83eaffba8b3578d23596
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

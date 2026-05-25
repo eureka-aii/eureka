@@ -1,0 +1,8 @@
+𝔸5.1.run.putnam-1966-b4.afnz-zbook-b336.20260626t011058223576z-4dd46925@2026-06-26
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260626t011058223576z-4dd46925; goal≜putnam-1966-b4; agent≜afnz-zbook-b336; outcome≜decomposed}
+⟦Π:Provenance⟧{solver≜cgbarlow; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜putnam-1966-b4}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜852; ended≜2026-06-26T01:10:58Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜∅}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜ggeom-pred-pow-eleven-sub-one
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜1
 }
 ⟦Σ:Source⟧{
-  src≜backlog/ggeom-pred-pow-eleven-sub-one.md
+  src≜packages/eureka-archive-0017/backlog/ggeom-pred-pow-eleven-sub-one.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/ggeom-pred-pow-eleven-sub-one.lean
+  lean≜packages/eureka-archive-0017/goals/ggeom-pred-pow-eleven-sub-one.lean
   sha≜3a4bd7be09847c4eea4fc30fcaa918feb0f69d0141237ff2b6f7a79f1c6cb998
   aff≜0
 }

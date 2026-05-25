@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0061",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "41b9ee32feaa2e14654074af7f50e10492e220ce",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0061.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "gself-pow-30-add-pow-thirteen",
+      "module": "Eureka.GselfPow30AddPowThirteen"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-fourteen",
+      "module": "Eureka.GselfPow30AddPowFourteen"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-fifteen",
+      "module": "Eureka.GselfPow30AddPowFifteen"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-sixteen",
+      "module": "Eureka.GselfPow30AddPowSixteen"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-seventeen",
+      "module": "Eureka.GselfPow30AddPowSeventeen"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-eighteen",
+      "module": "Eureka.GselfPow30AddPowEighteen"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-nineteen",
+      "module": "Eureka.GselfPow30AddPowNineteen"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-twenty",
+      "module": "Eureka.GselfPow30AddPowTwenty"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-21",
+      "module": "Eureka.GselfPow30AddPow21"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-22",
+      "module": "Eureka.GselfPow30AddPow22"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-23",
+      "module": "Eureka.GselfPow30AddPow23"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-24",
+      "module": "Eureka.GselfPow30AddPow24"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-25",
+      "module": "Eureka.GselfPow30AddPow25"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-26",
+      "module": "Eureka.GselfPow30AddPow26"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-27",
+      "module": "Eureka.GselfPow30AddPow27"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-28",
+      "module": "Eureka.GselfPow30AddPow28"
+    },
+    {
+      "goal": "gself-pow-30-add-pow-29",
+      "module": "Eureka.GselfPow30AddPow29"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-two",
+      "module": "Eureka.GselfPowTwoPow21AddPowTwo"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-three",
+      "module": "Eureka.GselfPowTwoPow21AddPowThree"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-four",
+      "module": "Eureka.GselfPowTwoPow21AddPowFour"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-five",
+      "module": "Eureka.GselfPowTwoPow21AddPowFive"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-six",
+      "module": "Eureka.GselfPowTwoPow21AddPowSix"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-seven",
+      "module": "Eureka.GselfPowTwoPow21AddPowSeven"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-eight",
+      "module": "Eureka.GselfPowTwoPow21AddPowEight"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-nine",
+      "module": "Eureka.GselfPowTwoPow21AddPowNine"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-ten",
+      "module": "Eureka.GselfPowTwoPow21AddPowTen"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-eleven",
+      "module": "Eureka.GselfPowTwoPow21AddPowEleven"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-twelve",
+      "module": "Eureka.GselfPowTwoPow21AddPowTwelve"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-thirteen",
+      "module": "Eureka.GselfPowTwoPow21AddPowThirteen"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-fourteen",
+      "module": "Eureka.GselfPowTwoPow21AddPowFourteen"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-fifteen",
+      "module": "Eureka.GselfPowTwoPow21AddPowFifteen"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-sixteen",
+      "module": "Eureka.GselfPowTwoPow21AddPowSixteen"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-seventeen",
+      "module": "Eureka.GselfPowTwoPow21AddPowSeventeen"
+    },
+    {
+      "goal": "gself-pow-two-pow-21-add-pow-eighteen",
+      "module": "Eureka.GselfPowTwoPow21AddPowEighteen"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+𝔸5.1.goal.algebra-2rootsintpoly-am10tap11eqasqpam110@2026-06-24
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜algebra-2rootsintpoly-am10tap11eqasqpam110
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/algebra-2rootsintpoly-am10tap11eqasqpam110.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/algebra-2rootsintpoly-am10tap11eqasqpam110.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

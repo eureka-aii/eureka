@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-odd-div-two-pow@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-odd-div-two-pow
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-odd-div-two-pow.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-odd-div-two-pow.lean
+  sha≜697c8589b7259bb7b8368f2e115f12b81326bff796fa6e03d22993d79328ef8a
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

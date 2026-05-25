@@ -1,0 +1,20 @@
+𝔸5.1.goal.gcd-factorial-succ-eq-factorial@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gcd-factorial-succ-eq-factorial
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/gcd-factorial-succ-eq-factorial.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gcd-factorial-succ-eq-factorial.lean
+  sha≜2e37000c5449248ba58b231974c96c2d1a7f66be09d9757ae7be7826b26b2ee0
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

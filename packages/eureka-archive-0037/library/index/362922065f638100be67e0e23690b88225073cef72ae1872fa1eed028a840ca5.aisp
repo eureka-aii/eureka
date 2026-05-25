@@ -1,0 +1,8 @@
+𝔸5.1.lemma.362922065f63@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜362922065f638100be67e0e23690b88225073cef72ae1872fa1eed028a840ca5; goal≜sum-range-k-sub-one-div-factorial-telescope; name≜sum_range_k_sub_one_div_factorial_telescope}
+⟦Σ:Source⟧{src≜goals/sum-range-k-sub-one-div-factorial-telescope.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

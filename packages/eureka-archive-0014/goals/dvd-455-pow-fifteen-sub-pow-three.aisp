@@ -1,0 +1,20 @@
+𝔸5.1.goal.dvd-455-pow-fifteen-sub-pow-three@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜dvd-455-pow-fifteen-sub-pow-three
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/dvd-455-pow-fifteen-sub-pow-three.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/dvd-455-pow-fifteen-sub-pow-three.lean
+  sha≜864f45a6ed9a049c24c49e5397bffee834c94429179fc5637593d7b2f0896e04
+  aff≜-19
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

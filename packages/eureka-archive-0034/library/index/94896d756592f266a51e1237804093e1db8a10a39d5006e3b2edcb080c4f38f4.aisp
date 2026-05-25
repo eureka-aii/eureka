@@ -1,0 +1,8 @@
+𝔸5.1.lemma.94896d756592@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜94896d756592f266a51e1237804093e1db8a10a39d5006e3b2edcb080c4f38f4; goal≜sum-range-catalan-mul-catalan-eq-catalan-succ; name≜sum_range_catalan_mul_catalan_eq_catalan_succ}
+⟦Σ:Source⟧{src≜goals/sum-range-catalan-mul-catalan-eq-catalan-succ.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

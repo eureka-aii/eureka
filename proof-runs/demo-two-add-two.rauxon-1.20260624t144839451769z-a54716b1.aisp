@@ -1,0 +1,8 @@
+𝔸5.1.run.demo-two-add-two.rauxon-1.20260624t144839451769z-a54716b1@2026-06-24
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260624t144839451769z-a54716b1; goal≜demo-two-add-two; agent≜rauxon-1; outcome≜proved}
+⟦Π:Provenance⟧{solver≜Rauxon; provider≜claude; model≜opus; effort≜high}
+⟦Γ:Goal⟧{goal≜demo-two-add-two}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜335; ended≜2026-06-24T14:48:39Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜63c0493265cda616baf086dcf2b22bd33e6266d6f7f22275ffc5c32e1f9bee05}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

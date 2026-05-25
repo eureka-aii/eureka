@@ -1,0 +1,8 @@
+𝔸5.1.run.gpow-diff-four-pow-fourteen.mac-158f.20260619t093107245746z-6a115fe0@2026-06-19
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260619t093107245746z-6a115fe0; goal≜gpow-diff-four-pow-fourteen; agent≜mac-158f; outcome≜proved}
+⟦Π:Provenance⟧{solver≜ohdearquant; provider≜claude; model≜template-ring-cofactor}
+⟦Γ:Goal⟧{goal≜gpow-diff-four-pow-fourteen}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜0; ended≜2026-06-19T09:31:07Z}
+⟦Σ:Artifact⟧{sha≜5080be63a3846f0dd8b694d6b96969c0189b53fad789092bc4a696eaf720ea48}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

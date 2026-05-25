@@ -1,0 +1,20 @@
+𝔸5.1.goal.gcd-threen-n7-dvd-twentyone@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gcd-threen-n7-dvd-twentyone
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/gcd-threen-n7-dvd-twentyone.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gcd-threen-n7-dvd-twentyone.lean
+  sha≜5e7e046b17bc0a279807df171d6fa5420d5b84799ec33173e3ad9f179eeab7f2
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

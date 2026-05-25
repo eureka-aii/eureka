@@ -1,0 +1,8 @@
+𝔸5.1.lemma.bf9a03b0ca11@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜bf9a03b0ca1183978c74091e93df3eb87ebd6abaea55e17277fbc0f446a05dcb; goal≜sum-pentagonal-running-eq-pyramidal; name≜sum_pentagonal_running_eq_pyramidal}
+⟦Σ:Source⟧{src≜goals/sum-pentagonal-running-eq-pyramidal.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

@@ -1,0 +1,8 @@
+𝔸5.1.lemma.9fcea28e6e62@2026-06-23
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜9fcea28e6e62a90f1cbf330a395cf6b9c825f5c61925a24ed6fc83b70d983cfd; goal≜alt-geometric-ratio-twelve; name≜alt_geometric_ratio_twelve}
+⟦Σ:Source⟧{src≜goals/alt-geometric-ratio-twelve.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜chat-bit-01; agent≜claude-web; provider≜lean; model≜ring; attempts≜1}
+⟦Ε⟧⟨δ≜0.85;τ≜◊⁺⟩

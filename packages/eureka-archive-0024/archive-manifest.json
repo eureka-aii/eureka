@@ -1,0 +1,179 @@
+{
+  "block_id": "eureka-archive-0024",
+  "target_size": 40,
+  "proof_count": 40,
+  "status": "frozen",
+  "source_commit": "b2d827f61643c397e2230e962c79644c942146e8",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0024.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "gzmod-24-pow-36-sub-pow-22",
+      "module": "Eureka.Gzmod24Pow36SubPow22"
+    },
+    {
+      "goal": "gzmod-264-pow-36-sub-pow-26",
+      "module": "Eureka.Gzmod264Pow36SubPow26"
+    },
+    {
+      "goal": "gzmod-240-pow-36-sub-pow-32",
+      "module": "Eureka.Gzmod240Pow36SubPow32"
+    },
+    {
+      "goal": "gzmod-24-pow-37-sub-pow-three",
+      "module": "Eureka.Gzmod24Pow37SubPowThree"
+    },
+    {
+      "goal": "gzmod-24-pow-37-sub-pow-eleven",
+      "module": "Eureka.Gzmod24Pow37SubPowEleven"
+    },
+    {
+      "goal": "gzmod-24-pow-37-sub-pow-23",
+      "module": "Eureka.Gzmod24Pow37SubPow23"
+    },
+    {
+      "goal": "gzmod-264-pow-37-sub-pow-27",
+      "module": "Eureka.Gzmod264Pow37SubPow27"
+    },
+    {
+      "goal": "gzmod-240-pow-37-sub-pow-33",
+      "module": "Eureka.Gzmod240Pow37SubPow33"
+    },
+    {
+      "goal": "gzmod-24-pow-37-sub-pow-35",
+      "module": "Eureka.Gzmod24Pow37SubPow35"
+    },
+    {
+      "goal": "gzmod-24-pow-38-sub-pow-four",
+      "module": "Eureka.Gzmod24Pow38SubPowFour"
+    },
+    {
+      "goal": "gzmod-24-pow-38-sub-pow-twelve",
+      "module": "Eureka.Gzmod24Pow38SubPowTwelve"
+    },
+    {
+      "goal": "gzmod-24-pow-38-sub-pow-24",
+      "module": "Eureka.Gzmod24Pow38SubPow24"
+    },
+    {
+      "goal": "gzmod-264-pow-38-sub-pow-28",
+      "module": "Eureka.Gzmod264Pow38SubPow28"
+    },
+    {
+      "goal": "gzmod-24-pow-38-sub-pow-36",
+      "module": "Eureka.Gzmod24Pow38SubPow36"
+    },
+    {
+      "goal": "gzmod-24-pow-39-sub-pow-five",
+      "module": "Eureka.Gzmod24Pow39SubPowFive"
+    },
+    {
+      "goal": "gzmod-24-pow-39-sub-pow-thirteen",
+      "module": "Eureka.Gzmod24Pow39SubPowThirteen"
+    },
+    {
+      "goal": "gzmod-264-pow-39-sub-pow-29",
+      "module": "Eureka.Gzmod264Pow39SubPow29"
+    },
+    {
+      "goal": "gzmod-24-pow-39-sub-pow-37",
+      "module": "Eureka.Gzmod24Pow39SubPow37"
+    },
+    {
+      "goal": "gzmod-12-pow-40-sub-pow-two",
+      "module": "Eureka.Gzmod12Pow40SubPowTwo"
+    },
+    {
+      "goal": "gzmod-24-pow-40-sub-pow-six",
+      "module": "Eureka.Gzmod24Pow40SubPowSix"
+    },
+    {
+      "goal": "gzmod-24-pow-40-sub-pow-fourteen",
+      "module": "Eureka.Gzmod24Pow40SubPowFourteen"
+    },
+    {
+      "goal": "gzmod-24-pow-40-sub-pow-26",
+      "module": "Eureka.Gzmod24Pow40SubPow26"
+    },
+    {
+      "goal": "gzmod-264-pow-40-sub-pow-30",
+      "module": "Eureka.Gzmod264Pow40SubPow30"
+    },
+    {
+      "goal": "gzmod-24-pow-40-sub-pow-38",
+      "module": "Eureka.Gzmod24Pow40SubPow38"
+    },
+    {
+      "goal": "gzmod-24-pow-41-sub-pow-three",
+      "module": "Eureka.Gzmod24Pow41SubPowThree"
+    },
+    {
+      "goal": "gzmod-24-pow-41-sub-pow-seven",
+      "module": "Eureka.Gzmod24Pow41SubPowSeven"
+    },
+    {
+      "goal": "gzmod-24-pow-41-sub-pow-fifteen",
+      "module": "Eureka.Gzmod24Pow41SubPowFifteen"
+    },
+    {
+      "goal": "gzmod-24-pow-41-sub-pow-27",
+      "module": "Eureka.Gzmod24Pow41SubPow27"
+    },
+    {
+      "goal": "gzmod-264-pow-41-sub-pow-31",
+      "module": "Eureka.Gzmod264Pow41SubPow31"
+    },
+    {
+      "goal": "gzmod-240-pow-41-sub-pow-37",
+      "module": "Eureka.Gzmod240Pow41SubPow37"
+    },
+    {
+      "goal": "gzmod-24-pow-41-sub-pow-39",
+      "module": "Eureka.Gzmod24Pow41SubPow39"
+    },
+    {
+      "goal": "gzmod-24-pow-42-sub-pow-four",
+      "module": "Eureka.Gzmod24Pow42SubPowFour"
+    },
+    {
+      "goal": "gzmod-24-pow-42-sub-pow-eight",
+      "module": "Eureka.Gzmod24Pow42SubPowEight"
+    },
+    {
+      "goal": "gzmod-24-pow-42-sub-pow-sixteen",
+      "module": "Eureka.Gzmod24Pow42SubPowSixteen"
+    },
+    {
+      "goal": "gzmod-24-pow-42-sub-pow-28",
+      "module": "Eureka.Gzmod24Pow42SubPow28"
+    },
+    {
+      "goal": "gzmod-264-pow-42-sub-pow-32",
+      "module": "Eureka.Gzmod264Pow42SubPow32"
+    },
+    {
+      "goal": "gzmod-240-pow-42-sub-pow-38",
+      "module": "Eureka.Gzmod240Pow42SubPow38"
+    },
+    {
+      "goal": "gzmod-24-pow-42-sub-pow-40",
+      "module": "Eureka.Gzmod24Pow42SubPow40"
+    },
+    {
+      "goal": "gzmod-24-pow-43-sub-pow-nine",
+      "module": "Eureka.Gzmod24Pow43SubPowNine"
+    },
+    {
+      "goal": "gzmod-24-pow-43-sub-pow-seventeen",
+      "module": "Eureka.Gzmod24Pow43SubPowSeventeen"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+𝔸5.1.goal.pairwise-product-sum-sq-ge-three-abc-sum@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pairwise-product-sum-sq-ge-three-abc-sum
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/pairwise-product-sum-sq-ge-three-abc-sum.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pairwise-product-sum-sq-ge-three-abc-sum.lean
+  sha≜20de29a8789594664dc7f0bf035e3d5102ee0dfa45e7d93ad3a5d27081047e0f
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

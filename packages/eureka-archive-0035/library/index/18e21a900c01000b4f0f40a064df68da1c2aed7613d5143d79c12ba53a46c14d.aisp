@@ -1,0 +1,8 @@
+𝔸5.1.lemma.18e21a900c01@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜18e21a900c01000b4f0f40a064df68da1c2aed7613d5143d79c12ba53a46c14d; goal≜sum-range-cube-sym-choose-sq-eq-zero; name≜sum_range_cube_sym_choose_sq_eq_zero}
+⟦Σ:Source⟧{src≜goals/sum-range-cube-sym-choose-sq-eq-zero.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

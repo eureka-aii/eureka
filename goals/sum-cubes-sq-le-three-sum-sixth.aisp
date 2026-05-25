@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-cubes-sq-le-three-sum-sixth
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜3
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-cubes-sq-le-three-sum-sixth.md
+  src≜packages/eureka-archive-0014/backlog/sum-cubes-sq-le-three-sum-sixth.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-cubes-sq-le-three-sum-sixth.lean
+  lean≜packages/eureka-archive-0014/goals/sum-cubes-sq-le-three-sum-sixth.lean
   sha≜de56eb0dac771d8607508c5e7bc7f14dd22ac2e62ec3d6296375dcc4b7a1bd28
   aff≜-20
 }

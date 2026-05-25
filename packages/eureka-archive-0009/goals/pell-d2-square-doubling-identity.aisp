@@ -1,0 +1,20 @@
+𝔸5.1.goal.pell-d2-square-doubling-identity@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜pell-d2-square-doubling-identity
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/pell-d2-square-doubling-identity.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/pell-d2-square-doubling-identity.lean
+  sha≜6e0fa6a05ff53bbfcd4f768935bff435aca932345f206ca9351e80578fa7848f
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

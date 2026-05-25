@@ -1,0 +1,8 @@
+𝔸5.1.run.sum-icc-k-sub-one-div-factorial-eq-one-sub.thebeast-ace7.20260617t140120394197z-7f3fc084@2026-06-17
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260617t140120394197z-7f3fc084; goal≜sum-icc-k-sub-one-div-factorial-eq-one-sub; agent≜thebeast-ace7; outcome≜proved}
+⟦Π:Provenance⟧{solver≜adam91holt; provider≜codex; effort≜xhigh}
+⟦Γ:Goal⟧{goal≜sum-icc-k-sub-one-div-factorial-eq-one-sub}
+⟦Λ:Metrics⟧{attempts≜3; solve_s≜990; ended≜2026-06-17T14:01:20Z; lessons≜0}
+⟦Σ:Artifact⟧{sha≜a4f7a2e5113b0c2b6a73e2b8ce183f1c0fe3a0851b91854946fb5aff19f4a31c}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

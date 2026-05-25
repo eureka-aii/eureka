@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-compositions-count-eq-two-pow@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-compositions-count-eq-two-pow
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-compositions-count-eq-two-pow.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-compositions-count-eq-two-pow.lean
+  sha≜f5ac49d824b9b4abd93761f12cefdd8884c6eba89e9f7622a5c86aba040e50ca
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

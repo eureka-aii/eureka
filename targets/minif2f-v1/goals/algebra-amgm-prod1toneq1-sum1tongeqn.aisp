@@ -1,0 +1,20 @@
+𝔸5.1.goal.algebra-amgm-prod1toneq1-sum1tongeqn@2026-06-24
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜algebra-amgm-prod1toneq1-sum1tongeqn
+  phase≜prove
+  status≜open
+  difficulty≜4
+}
+⟦Σ:Source⟧{
+  src≜backlog/algebra-amgm-prod1toneq1-sum1tongeqn.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/algebra-amgm-prod1toneq1-sum1tongeqn.lean
+  sha≜∅
+  aff≜-20
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

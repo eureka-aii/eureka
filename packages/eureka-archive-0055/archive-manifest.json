@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0055",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "4dfb3310b15a71c8118c9a8637375999ac55d9ff",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0055.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "gzmod-420-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod420PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-44-pow-fifteen-sub-pow-five",
+      "module": "Eureka.Gzmod44PowFifteenSubPowFive"
+    },
+    {
+      "goal": "gzmod-44-pow-fourteen-sub-pow-four",
+      "module": "Eureka.Gzmod44PowFourteenSubPowFour"
+    },
+    {
+      "goal": "gzmod-44-pow-seventeen-sub-pow-seven",
+      "module": "Eureka.Gzmod44PowSeventeenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-44-pow-sixteen-sub-pow-six",
+      "module": "Eureka.Gzmod44PowSixteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-44-pow-thirteen-sub-pow-three",
+      "module": "Eureka.Gzmod44PowThirteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-45-pow-eighteen-sub-pow-six",
+      "module": "Eureka.Gzmod45PowEighteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-45-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Gzmod45PowFifteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-45-pow-nineteen-sub-pow-seven",
+      "module": "Eureka.Gzmod45PowNineteenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-45-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod45PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-45-pow-sixteen-sub-pow-four",
+      "module": "Eureka.Gzmod45PowSixteenSubPowFour"
+    },
+    {
+      "goal": "gzmod-455-pow-eighteen-sub-pow-six",
+      "module": "Eureka.Gzmod455PowEighteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-455-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Gzmod455PowFifteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-455-pow-nineteen-sub-pow-seven",
+      "module": "Eureka.Gzmod455PowNineteenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-455-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod455PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-455-pow-sixteen-sub-pow-four",
+      "module": "Eureka.Gzmod455PowSixteenSubPowFour"
+    },
+    {
+      "goal": "gzmod-468-pow-eighteen-sub-pow-six",
+      "module": "Eureka.Gzmod468PowEighteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-468-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Gzmod468PowFifteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-468-pow-nineteen-sub-pow-seven",
+      "module": "Eureka.Gzmod468PowNineteenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-468-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod468PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-468-pow-sixteen-sub-pow-four",
+      "module": "Eureka.Gzmod468PowSixteenSubPowFour"
+    },
+    {
+      "goal": "gzmod-480-pow-thirteen-sub-pow-five",
+      "module": "Eureka.Gzmod480PowThirteenSubPowFive"
+    },
+    {
+      "goal": "gzmod-504-pow-nine-sub-pow-three",
+      "module": "Eureka.Gzmod504PowNineSubPowThree"
+    },
+    {
+      "goal": "gzmod-504-pow-sixteen-sub-pow-four",
+      "module": "Eureka.Gzmod504PowSixteenSubPowFour"
+    },
+    {
+      "goal": "gzmod-51-pow-nineteen-sub-pow-three",
+      "module": "Eureka.Gzmod51PowNineteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-51-pow-twenty-sub-pow-four",
+      "module": "Eureka.Gzmod51PowTwentySubPowFour"
+    },
+    {
+      "goal": "gzmod-51-pow-twentyone-sub-pow-five",
+      "module": "Eureka.Gzmod51PowTwentyoneSubPowFive"
+    },
+    {
+      "goal": "gzmod-51-pow-twentythree-sub-pow-seven",
+      "module": "Eureka.Gzmod51PowTwentythreeSubPowSeven"
+    },
+    {
+      "goal": "gzmod-51-pow-twentytwo-sub-pow-six",
+      "module": "Eureka.Gzmod51PowTwentytwoSubPowSix"
+    },
+    {
+      "goal": "gzmod-52-pow-eighteen-sub-pow-six",
+      "module": "Eureka.Gzmod52PowEighteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-52-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Gzmod52PowFifteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-52-pow-nineteen-sub-pow-seven",
+      "module": "Eureka.Gzmod52PowNineteenSubPowSeven"
+    },
+    {
+      "goal": "gzmod-52-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod52PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-52-pow-sixteen-sub-pow-four",
+      "module": "Eureka.Gzmod52PowSixteenSubPowFour"
+    }
+  ]
+}

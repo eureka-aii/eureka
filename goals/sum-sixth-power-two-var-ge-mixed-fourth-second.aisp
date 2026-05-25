@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜sum-sixth-power-two-var-ge-mixed-fourth-second
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/sum-sixth-power-two-var-ge-mixed-fourth-second.md
+  src≜packages/eureka-archive-0010/backlog/sum-sixth-power-two-var-ge-mixed-fourth-second.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/sum-sixth-power-two-var-ge-mixed-fourth-second.lean
+  lean≜packages/eureka-archive-0010/goals/sum-sixth-power-two-var-ge-mixed-fourth-second.lean
   sha≜89dc7c4d840c2610f69c8fd6517749fb2f2997e6385c731ebf460aab9a37bae6
   aff≜-10
 }

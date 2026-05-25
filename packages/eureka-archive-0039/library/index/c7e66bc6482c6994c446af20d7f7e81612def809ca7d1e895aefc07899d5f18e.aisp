@@ -1,0 +1,8 @@
+𝔸5.1.lemma.c7e66bc6482c@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜c7e66bc6482c6994c446af20d7f7e81612def809ca7d1e895aefc07899d5f18e; goal≜two-squares-zmod-sixteen-ne-three-seven-eleven; name≜two_squares_zmod_sixteen_ne_three_seven_eleven}
+⟦Σ:Source⟧{src≜goals/two-squares-zmod-sixteen-ne-three-seven-eleven.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

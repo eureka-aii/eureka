@@ -1,0 +1,7 @@
+𝔸5.1.goal.combibench-v1-suite@2026-06-24
+γ≔eureka.goal
+⟦Ω:Goal⟧{id≜combibench-v1-suite;phase≜prove;status≜open;difficulty≜0}
+⟦Σ:Source⟧{src≜backlog/combibench-v1-suite.md}
+⟦Γ:Deps⟧{deps≜⟨⟩}
+⟦Λ:Artifact⟧{lean≜goals/combibench-v1-suite.lean;sha≜∅}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

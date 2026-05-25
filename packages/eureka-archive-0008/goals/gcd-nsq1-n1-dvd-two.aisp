@@ -1,0 +1,20 @@
+𝔸5.1.goal.gcd-nsq1-n1-dvd-two@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜gcd-nsq1-n1-dvd-two
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/gcd-nsq1-n1-dvd-two.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/gcd-nsq1-n1-dvd-two.lean
+  sha≜43b513bf79e0f7909d4e33cd0392a6bf7197d4721a37a0d3123ae268408b9c49
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

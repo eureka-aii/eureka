@@ -1,0 +1,8 @@
+𝔸5.1.lemma.dca47ed1c90a@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜dca47ed1c90ac960f332c7fb4c03a014e455b5fb5bd281ca522d620a664292c6; goal≜sum-range-odd-cubes; name≜sum_range_odd_cubes}
+⟦Σ:Source⟧{src≜goals/sum-range-odd-cubes.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

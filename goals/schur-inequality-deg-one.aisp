@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜schur-inequality-deg-one
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜4
 }
 ⟦Σ:Source⟧{
-  src≜backlog/schur-inequality-deg-one.md
+  src≜packages/eureka-archive-0014/backlog/schur-inequality-deg-one.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/schur-inequality-deg-one.lean
+  lean≜packages/eureka-archive-0014/goals/schur-inequality-deg-one.lean
   sha≜f451c1454a323c201ec57e4a746906564e583bc938c8426fb1ed4ab4ad0249de
   aff≜-20
 }

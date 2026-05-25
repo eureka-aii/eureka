@@ -1,0 +1,20 @@
+𝔸5.1.goal.cube-mod-twentyseven-mem@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜cube-mod-twentyseven-mem
+  phase≜prove
+  status≜proved
+  difficulty≜3
+}
+⟦Σ:Source⟧{
+  src≜backlog/cube-mod-twentyseven-mem.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/cube-mod-twentyseven-mem.lean
+  sha≜f29b0f2a3c35dcde225a81232ab5546ae6533db4fa28ae87f356a13c547c4283
+  aff≜-9
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

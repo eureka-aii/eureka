@@ -1,0 +1,8 @@
+𝔸5.1.lemma.820abb7d5b15@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜820abb7d5b1573e9da371af18a0df9b2b6bd804c83d62b26cbddd0a52283160c; goal≜sum-range-recip-four-step-residue-one; name≜sum_range_recip_four_step_residue_one}
+⟦Σ:Source⟧{src≜goals/sum-range-recip-four-step-residue-one.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

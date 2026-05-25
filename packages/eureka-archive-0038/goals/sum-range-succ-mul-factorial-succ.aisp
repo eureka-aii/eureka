@@ -1,0 +1,20 @@
+𝔸5.1.goal.sum-range-succ-mul-factorial-succ@2026-06-15
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜sum-range-succ-mul-factorial-succ
+  phase≜prove
+  status≜proved
+  difficulty≜2
+}
+⟦Σ:Source⟧{
+  src≜backlog/sum-range-succ-mul-factorial-succ.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/sum-range-succ-mul-factorial-succ.lean
+  sha≜fdcc2c7836ac0db191216bb21cfefe18acff1a78e8c51a54931bb02f7be45f93
+  aff≜-10
+}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

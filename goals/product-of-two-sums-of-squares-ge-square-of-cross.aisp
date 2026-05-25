@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜product-of-two-sums-of-squares-ge-square-of-cross
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/product-of-two-sums-of-squares-ge-square-of-cross.md
+  src≜packages/eureka-archive-0009/backlog/product-of-two-sums-of-squares-ge-square-of-cross.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/product-of-two-sums-of-squares-ge-square-of-cross.lean
+  lean≜packages/eureka-archive-0009/goals/product-of-two-sums-of-squares-ge-square-of-cross.lean
   sha≜96e043a3fbf7b83a9fd5785f5745be82cf1d13ff8706c77dadd3ae0ddc630cff
   aff≜-10
 }

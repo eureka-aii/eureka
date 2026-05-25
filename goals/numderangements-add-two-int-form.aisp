@@ -3,17 +3,17 @@
 ⟦Ω:Goal⟧{
   id≜numderangements-add-two-int-form
   phase≜prove
-  status≜proved
+  status≜archived
   difficulty≜2
 }
 ⟦Σ:Source⟧{
-  src≜backlog/numderangements-add-two-int-form.md
+  src≜packages/eureka-archive-0011/backlog/numderangements-add-two-int-form.md
 }
 ⟦Γ:Deps⟧{
   deps≜⟨⟩
 }
 ⟦Λ:Artifact⟧{
-  lean≜goals/numderangements-add-two-int-form.lean
+  lean≜packages/eureka-archive-0011/goals/numderangements-add-two-int-form.lean
   sha≜c9574c88ec264770fe74ce0988e8bae9b34b33392feb33b5b3eed6244a18dcba
   aff≜-9
 }

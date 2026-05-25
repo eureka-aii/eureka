@@ -1,0 +1,8 @@
+𝔸5.1.run.gpow-sum-six-pow-eight.mac-158f.20260619t032300731549z-26ffc135@2026-06-19
+γ≔eureka.proof.run
+⟦Ω:Run⟧{id≜20260619t032300731549z-26ffc135; goal≜gpow-sum-six-pow-eight; agent≜mac-158f; outcome≜proved}
+⟦Π:Provenance⟧{solver≜ohdearquant; provider≜claude; model≜template-ring-cofactor}
+⟦Γ:Goal⟧{goal≜gpow-sum-six-pow-eight}
+⟦Λ:Metrics⟧{attempts≜1; solve_s≜0; ended≜2026-06-19T03:23:00Z}
+⟦Σ:Artifact⟧{sha≜a8a5294b48a22d3790fe2f8bf0ef4a7e176c05afe9e36710cf6b803e542509a8}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩

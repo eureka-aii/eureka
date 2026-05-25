@@ -1,0 +1,8 @@
+𝔸5.1.lemma.d484af6c1f91@2026-06-16
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜d484af6c1f91905ec2d50b941d4f53e96bc2690029eb372fc4dc76fc82fba752; goal≜fourth-power-mod-fortyone-mem; name≜fourth_power_mod_fortyone_mem}
+⟦Σ:Source⟧{src≜goals/fourth-power-mod-fortyone-mem.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ruvnet; agent≜ruvnet-swarm; provider≜openrouter}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
