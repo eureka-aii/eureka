@@ -1,0 +1,8 @@
+𝔸5.1.lemma.2792eb651161@2026-06-19
+γ≔eureka.lemma.index
+⟦Ω:Lemma⟧{sha≜2792eb651161ca4cab2590b17aeec41f0cb12f606ceb0738b56358bc59e2e2c4; goal≜gself-pow-three-pow-nineteen-add-pow-nine; name≜gself_pow_three_pow_nineteen_add_pow_nine}
+⟦Σ:Source⟧{src≜goals/gself-pow-three-pow-nineteen-add-pow-nine.lean}
+⟦Γ:Tags⟧{tags≜⟨⟩}
+⟦Λ:Meta⟧{use≜0; aff≜0}
+⟦Π:Provenance⟧{solver≜ohdearquant; agent≜mac-158f; provider≜claude; model≜template-ring-cofactor; attempts≜1}
+⟦Ε⟧⟨δ≜0.60;τ≜◊⁺⟩
