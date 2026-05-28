@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0098",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "a349e0135c117bdd2e39abaf66efe82ed47d4a65",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0098.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-six",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowSix"
+    },
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-seven",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowSeven"
+    },
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-eight",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowEight"
+    },
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-nine",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowNine"
+    },
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-eleven",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowEleven"
+    },
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-twelve",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowTwelve"
+    },
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-thirteen",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowThirteen"
+    },
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-fourteen",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowFourteen"
+    },
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-fifteen",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowFifteen"
+    },
+    {
+      "goal": "gself-pow-three-pow-seventeen-add-pow-sixteen",
+      "module": "Eureka.GselfPowThreePowSeventeenAddPowSixteen"
+    },
+    {
+      "goal": "gself-pow-three-pow-nineteen-add-pow-three",
+      "module": "Eureka.GselfPowThreePowNineteenAddPowThree"
+    },
+    {
+      "goal": "gself-pow-three-pow-nineteen-add-pow-four",
+      "module": "Eureka.GselfPowThreePowNineteenAddPowFour"
+    },
+    {
+      "goal": "gself-pow-three-pow-nineteen-add-pow-six",
+      "module": "Eureka.GselfPowThreePowNineteenAddPowSix"
+    },
+    {
+      "goal": "gself-pow-three-pow-nineteen-add-pow-seven",
+      "module": "Eureka.GselfPowThreePowNineteenAddPowSeven"
+    },
+    {
+      "goal": "gself-pow-three-pow-nineteen-add-pow-eight",
+      "module": "Eureka.GselfPowThreePowNineteenAddPowEight"
+    },
+    {
+      "goal": "gself-pow-three-pow-nineteen-add-pow-nine",
+      "module": "Eureka.GselfPowThreePowNineteenAddPowNine"
+    },
+    {
+      "goal": "gself-pow-three-pow-nineteen-add-pow-thirteen",
+      "module": "Eureka.GselfPowThreePowNineteenAddPowThirteen"
+    },
+    {
+      "goal": "gself-pow-three-pow-nineteen-add-pow-fourteen",
+      "module": "Eureka.GselfPowThreePowNineteenAddPowFourteen"
+    },
+    {
+      "goal": "gself-pow-three-pow-30-add-pow-nine",
+      "module": "Eureka.GselfPowThreePow30AddPowNine"
+    },
+    {
+      "goal": "alt-geometric-ratio-fourteen",
+      "module": "Eureka.AltGeometricRatioFourteen"
+    },
+    {
+      "goal": "alt-geometric-ratio-nine",
+      "module": "Eureka.AltGeometricRatioNine"
+    },
+    {
+      "goal": "alt-geometric-ratio-nineteen",
+      "module": "Eureka.AltGeometricRatioNineteen"
+    },
+    {
+      "goal": "alt-geometric-ratio-one",
+      "module": "Eureka.AltGeometricRatioOne"
+    },
+    {
+      "goal": "alt-geometric-ratio-seven",
+      "module": "Eureka.AltGeometricRatioSeven"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventeen",
+      "module": "Eureka.AltGeometricRatioSeventeen"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventy",
+      "module": "Eureka.AltGeometricRatioSeventy"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventyeight",
+      "module": "Eureka.AltGeometricRatioSeventyeight"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventyfive",
+      "module": "Eureka.AltGeometricRatioSeventyfive"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventyfour",
+      "module": "Eureka.AltGeometricRatioSeventyfour"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventynine",
+      "module": "Eureka.AltGeometricRatioSeventynine"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventyone",
+      "module": "Eureka.AltGeometricRatioSeventyone"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventyseven",
+      "module": "Eureka.AltGeometricRatioSeventyseven"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventysix",
+      "module": "Eureka.AltGeometricRatioSeventysix"
+    },
+    {
+      "goal": "alt-geometric-ratio-seventythree",
+      "module": "Eureka.AltGeometricRatioSeventythree"
+    }
+  ]
+}
