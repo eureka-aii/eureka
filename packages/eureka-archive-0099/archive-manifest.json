@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0099",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "41f6f7549cfa523d93e134152da6fd69e2d52114",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0099.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "alt-geometric-ratio-seventytwo",
+      "module": "Eureka.AltGeometricRatioSeventytwo"
+    },
+    {
+      "goal": "alt-geometric-ratio-six",
+      "module": "Eureka.AltGeometricRatioSix"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixteen",
+      "module": "Eureka.AltGeometricRatioSixteen"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixty",
+      "module": "Eureka.AltGeometricRatioSixty"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixtyeight",
+      "module": "Eureka.AltGeometricRatioSixtyeight"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixtyfive",
+      "module": "Eureka.AltGeometricRatioSixtyfive"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixtyfour",
+      "module": "Eureka.AltGeometricRatioSixtyfour"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixtynine",
+      "module": "Eureka.AltGeometricRatioSixtynine"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixtyone",
+      "module": "Eureka.AltGeometricRatioSixtyone"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixtyseven",
+      "module": "Eureka.AltGeometricRatioSixtyseven"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixtysix",
+      "module": "Eureka.AltGeometricRatioSixtysix"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixtythree",
+      "module": "Eureka.AltGeometricRatioSixtythree"
+    },
+    {
+      "goal": "alt-geometric-ratio-sixtytwo",
+      "module": "Eureka.AltGeometricRatioSixtytwo"
+    },
+    {
+      "goal": "alt-geometric-ratio-ten",
+      "module": "Eureka.AltGeometricRatioTen"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirteen",
+      "module": "Eureka.AltGeometricRatioThirteen"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirty",
+      "module": "Eureka.AltGeometricRatioThirty"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirtyeight",
+      "module": "Eureka.AltGeometricRatioThirtyeight"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirtyfive",
+      "module": "Eureka.AltGeometricRatioThirtyfive"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirtyfour",
+      "module": "Eureka.AltGeometricRatioThirtyfour"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirtynine",
+      "module": "Eureka.AltGeometricRatioThirtynine"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirtyone",
+      "module": "Eureka.AltGeometricRatioThirtyone"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirtyseven",
+      "module": "Eureka.AltGeometricRatioThirtyseven"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirtysix",
+      "module": "Eureka.AltGeometricRatioThirtysix"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirtythree",
+      "module": "Eureka.AltGeometricRatioThirtythree"
+    },
+    {
+      "goal": "alt-geometric-ratio-thirtytwo",
+      "module": "Eureka.AltGeometricRatioThirtytwo"
+    },
+    {
+      "goal": "alt-geometric-ratio-three",
+      "module": "Eureka.AltGeometricRatioThree"
+    },
+    {
+      "goal": "alt-geometric-ratio-twelve",
+      "module": "Eureka.AltGeometricRatioTwelve"
+    },
+    {
+      "goal": "alt-geometric-ratio-twenty",
+      "module": "Eureka.AltGeometricRatioTwenty"
+    },
+    {
+      "goal": "alt-geometric-ratio-twentyeight",
+      "module": "Eureka.AltGeometricRatioTwentyeight"
+    },
+    {
+      "goal": "alt-geometric-ratio-twentyfive",
+      "module": "Eureka.AltGeometricRatioTwentyfive"
+    },
+    {
+      "goal": "alt-geometric-ratio-twentyfour",
+      "module": "Eureka.AltGeometricRatioTwentyfour"
+    },
+    {
+      "goal": "alt-geometric-ratio-twentynine",
+      "module": "Eureka.AltGeometricRatioTwentynine"
+    },
+    {
+      "goal": "alt-geometric-ratio-twentyone",
+      "module": "Eureka.AltGeometricRatioTwentyone"
+    },
+    {
+      "goal": "alt-geometric-ratio-twentyseven",
+      "module": "Eureka.AltGeometricRatioTwentyseven"
+    }
+  ]
+}
