@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0100",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "057b2df48e4a37da8bf414071d9b6b9bb814f3fb",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0100.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "alt-geometric-ratio-twentysix",
+      "module": "Eureka.AltGeometricRatioTwentysix"
+    },
+    {
+      "goal": "alt-geometric-ratio-twentythree",
+      "module": "Eureka.AltGeometricRatioTwentythree"
+    },
+    {
+      "goal": "alt-geometric-ratio-twentytwo",
+      "module": "Eureka.AltGeometricRatioTwentytwo"
+    },
+    {
+      "goal": "alt-geometric-ratio-two",
+      "module": "Eureka.AltGeometricRatioTwo"
+    },
+    {
+      "goal": "arith-series-sum-coeff-eight",
+      "module": "Eureka.ArithSeriesSumCoeffEight"
+    },
+    {
+      "goal": "arith-series-sum-coeff-eighteen",
+      "module": "Eureka.ArithSeriesSumCoeffEighteen"
+    },
+    {
+      "goal": "arith-series-sum-coeff-eighty",
+      "module": "Eureka.ArithSeriesSumCoeffEighty"
+    },
+    {
+      "goal": "arith-series-sum-coeff-eleven",
+      "module": "Eureka.ArithSeriesSumCoeffEleven"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fifteen",
+      "module": "Eureka.ArithSeriesSumCoeffFifteen"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fifty",
+      "module": "Eureka.ArithSeriesSumCoeffFifty"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fiftyeight",
+      "module": "Eureka.ArithSeriesSumCoeffFiftyeight"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fiftyfive",
+      "module": "Eureka.ArithSeriesSumCoeffFiftyfive"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fiftyfour",
+      "module": "Eureka.ArithSeriesSumCoeffFiftyfour"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fiftynine",
+      "module": "Eureka.ArithSeriesSumCoeffFiftynine"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fiftyone",
+      "module": "Eureka.ArithSeriesSumCoeffFiftyone"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fiftyseven",
+      "module": "Eureka.ArithSeriesSumCoeffFiftyseven"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fiftysix",
+      "module": "Eureka.ArithSeriesSumCoeffFiftysix"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fiftythree",
+      "module": "Eureka.ArithSeriesSumCoeffFiftythree"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fiftytwo",
+      "module": "Eureka.ArithSeriesSumCoeffFiftytwo"
+    },
+    {
+      "goal": "arith-series-sum-coeff-five",
+      "module": "Eureka.ArithSeriesSumCoeffFive"
+    },
+    {
+      "goal": "arith-series-sum-coeff-forty",
+      "module": "Eureka.ArithSeriesSumCoeffForty"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fortyeight",
+      "module": "Eureka.ArithSeriesSumCoeffFortyeight"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fortyfive",
+      "module": "Eureka.ArithSeriesSumCoeffFortyfive"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fortyfour",
+      "module": "Eureka.ArithSeriesSumCoeffFortyfour"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fortynine",
+      "module": "Eureka.ArithSeriesSumCoeffFortynine"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fortyone",
+      "module": "Eureka.ArithSeriesSumCoeffFortyone"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fortyseven",
+      "module": "Eureka.ArithSeriesSumCoeffFortyseven"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fortysix",
+      "module": "Eureka.ArithSeriesSumCoeffFortysix"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fortythree",
+      "module": "Eureka.ArithSeriesSumCoeffFortythree"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fortytwo",
+      "module": "Eureka.ArithSeriesSumCoeffFortytwo"
+    },
+    {
+      "goal": "arith-series-sum-coeff-four",
+      "module": "Eureka.ArithSeriesSumCoeffFour"
+    },
+    {
+      "goal": "arith-series-sum-coeff-fourteen",
+      "module": "Eureka.ArithSeriesSumCoeffFourteen"
+    },
+    {
+      "goal": "arith-series-sum-coeff-nine",
+      "module": "Eureka.ArithSeriesSumCoeffNine"
+    },
+    {
+      "goal": "arith-series-sum-coeff-nineteen",
+      "module": "Eureka.ArithSeriesSumCoeffNineteen"
+    }
+  ]
+}
