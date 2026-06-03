@@ -1,0 +1,20 @@
+𝔸5.1.goal.faulhaber-cube-sum-coeff-sixtyeight@2026-06-23
+γ≔eureka.goal
+⟦Ω:Goal⟧{
+  id≜faulhaber-cube-sum-coeff-sixtyeight
+  phase≜prove
+  status≜proved
+  difficulty≜1
+}
+⟦Σ:Source⟧{
+  src≜backlog/faulhaber-cube-sum-coeff-sixtyeight.md
+}
+⟦Γ:Deps⟧{
+  deps≜⟨⟩
+}
+⟦Λ:Artifact⟧{
+  lean≜goals/faulhaber-cube-sum-coeff-sixtyeight.lean
+  sha≜d3bff2c09fd97e1430e44318218a7d7985603a159374abfa3775a25a8a34327b
+  aff≜0
+}
+⟦Ε⟧⟨δ≜0.85;τ≜◊⁺⟩
