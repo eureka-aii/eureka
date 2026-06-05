@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0104",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "080f2306522d7d6bfd8b8f90b90b17917edfde0c",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0104.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "faulhaber-cube-sum-coeff-sixtysix",
+      "module": "Eureka.FaulhaberCubeSumCoeffSixtysix"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-sixtythree",
+      "module": "Eureka.FaulhaberCubeSumCoeffSixtythree"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-sixtytwo",
+      "module": "Eureka.FaulhaberCubeSumCoeffSixtytwo"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-ten",
+      "module": "Eureka.FaulhaberCubeSumCoeffTen"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirteen",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirteen"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirty",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirty"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirtyeight",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirtyeight"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirtyfive",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirtyfive"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirtyfour",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirtyfour"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirtynine",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirtynine"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirtyone",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirtyone"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirtyseven",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirtyseven"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirtysix",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirtysix"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirtythree",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirtythree"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-thirtytwo",
+      "module": "Eureka.FaulhaberCubeSumCoeffThirtytwo"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-three",
+      "module": "Eureka.FaulhaberCubeSumCoeffThree"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twelve",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwelve"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twenty",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwenty"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twentyeight",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwentyeight"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twentyfive",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwentyfive"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twentyfour",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwentyfour"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twentynine",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwentynine"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twentyone",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwentyone"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twentyseven",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwentyseven"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twentysix",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwentysix"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twentythree",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwentythree"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-twentytwo",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwentytwo"
+    },
+    {
+      "goal": "faulhaber-cube-sum-coeff-two",
+      "module": "Eureka.FaulhaberCubeSumCoeffTwo"
+    },
+    {
+      "goal": "faulhaber-quartic-sum-coeff-eight",
+      "module": "Eureka.FaulhaberQuarticSumCoeffEight"
+    },
+    {
+      "goal": "faulhaber-quartic-sum-coeff-eighteen",
+      "module": "Eureka.FaulhaberQuarticSumCoeffEighteen"
+    },
+    {
+      "goal": "faulhaber-quartic-sum-coeff-eleven",
+      "module": "Eureka.FaulhaberQuarticSumCoeffEleven"
+    },
+    {
+      "goal": "faulhaber-quartic-sum-coeff-fifteen",
+      "module": "Eureka.FaulhaberQuarticSumCoeffFifteen"
+    },
+    {
+      "goal": "faulhaber-quartic-sum-coeff-fifty",
+      "module": "Eureka.FaulhaberQuarticSumCoeffFifty"
+    },
+    {
+      "goal": "faulhaber-quartic-sum-coeff-fiftyeight",
+      "module": "Eureka.FaulhaberQuarticSumCoeffFiftyeight"
+    }
+  ]
+}
