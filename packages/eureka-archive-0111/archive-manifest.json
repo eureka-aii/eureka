@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0111",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "e05b62d8c992d05070ddeee7919825d6c5511b5e",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0111.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "faulhaber-square-sum-coeff-thirtythree",
+      "module": "Eureka.FaulhaberSquareSumCoeffThirtythree"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-thirtytwo",
+      "module": "Eureka.FaulhaberSquareSumCoeffThirtytwo"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-three",
+      "module": "Eureka.FaulhaberSquareSumCoeffThree"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twelve",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwelve"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twenty",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwenty"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twentyeight",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwentyeight"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twentyfive",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwentyfive"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twentyfour",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwentyfour"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twentynine",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwentynine"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twentyone",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwentyone"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twentyseven",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwentyseven"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twentysix",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwentysix"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twentythree",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwentythree"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-twentytwo",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwentytwo"
+    },
+    {
+      "goal": "faulhaber-square-sum-coeff-two",
+      "module": "Eureka.FaulhaberSquareSumCoeffTwo"
+    },
+    {
+      "goal": "geometric-series-ratio-eight",
+      "module": "Eureka.GeometricSeriesRatioEight"
+    },
+    {
+      "goal": "geometric-series-ratio-eighteen",
+      "module": "Eureka.GeometricSeriesRatioEighteen"
+    },
+    {
+      "goal": "geometric-series-ratio-eighty",
+      "module": "Eureka.GeometricSeriesRatioEighty"
+    },
+    {
+      "goal": "geometric-series-ratio-eleven",
+      "module": "Eureka.GeometricSeriesRatioEleven"
+    },
+    {
+      "goal": "geometric-series-ratio-fifteen",
+      "module": "Eureka.GeometricSeriesRatioFifteen"
+    },
+    {
+      "goal": "geometric-series-ratio-fifty",
+      "module": "Eureka.GeometricSeriesRatioFifty"
+    },
+    {
+      "goal": "geometric-series-ratio-fiftyeight",
+      "module": "Eureka.GeometricSeriesRatioFiftyeight"
+    },
+    {
+      "goal": "geometric-series-ratio-fiftyfive",
+      "module": "Eureka.GeometricSeriesRatioFiftyfive"
+    },
+    {
+      "goal": "geometric-series-ratio-fiftyfour",
+      "module": "Eureka.GeometricSeriesRatioFiftyfour"
+    },
+    {
+      "goal": "geometric-series-ratio-fiftynine",
+      "module": "Eureka.GeometricSeriesRatioFiftynine"
+    },
+    {
+      "goal": "geometric-series-ratio-fiftyone",
+      "module": "Eureka.GeometricSeriesRatioFiftyone"
+    },
+    {
+      "goal": "geometric-series-ratio-fiftyseven",
+      "module": "Eureka.GeometricSeriesRatioFiftyseven"
+    },
+    {
+      "goal": "geometric-series-ratio-fiftysix",
+      "module": "Eureka.GeometricSeriesRatioFiftysix"
+    },
+    {
+      "goal": "geometric-series-ratio-fiftythree",
+      "module": "Eureka.GeometricSeriesRatioFiftythree"
+    },
+    {
+      "goal": "geometric-series-ratio-fiftytwo",
+      "module": "Eureka.GeometricSeriesRatioFiftytwo"
+    },
+    {
+      "goal": "geometric-series-ratio-five",
+      "module": "Eureka.GeometricSeriesRatioFive"
+    },
+    {
+      "goal": "geometric-series-ratio-forty",
+      "module": "Eureka.GeometricSeriesRatioForty"
+    },
+    {
+      "goal": "geometric-series-ratio-fortyeight",
+      "module": "Eureka.GeometricSeriesRatioFortyeight"
+    },
+    {
+      "goal": "geometric-series-ratio-fortyfive",
+      "module": "Eureka.GeometricSeriesRatioFortyfive"
+    }
+  ]
+}
