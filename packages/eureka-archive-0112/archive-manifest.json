@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0112",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "1d1c4b49ea88f7321f8375f5608bd4c23688c87b",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0112.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "geometric-series-ratio-fortyfour",
+      "module": "Eureka.GeometricSeriesRatioFortyfour"
+    },
+    {
+      "goal": "geometric-series-ratio-fortynine",
+      "module": "Eureka.GeometricSeriesRatioFortynine"
+    },
+    {
+      "goal": "geometric-series-ratio-fortyone",
+      "module": "Eureka.GeometricSeriesRatioFortyone"
+    },
+    {
+      "goal": "geometric-series-ratio-fortyseven",
+      "module": "Eureka.GeometricSeriesRatioFortyseven"
+    },
+    {
+      "goal": "geometric-series-ratio-fortysix",
+      "module": "Eureka.GeometricSeriesRatioFortysix"
+    },
+    {
+      "goal": "geometric-series-ratio-fortythree",
+      "module": "Eureka.GeometricSeriesRatioFortythree"
+    },
+    {
+      "goal": "geometric-series-ratio-fortytwo",
+      "module": "Eureka.GeometricSeriesRatioFortytwo"
+    },
+    {
+      "goal": "geometric-series-ratio-four",
+      "module": "Eureka.GeometricSeriesRatioFour"
+    },
+    {
+      "goal": "geometric-series-ratio-fourteen",
+      "module": "Eureka.GeometricSeriesRatioFourteen"
+    },
+    {
+      "goal": "geometric-series-ratio-nine",
+      "module": "Eureka.GeometricSeriesRatioNine"
+    },
+    {
+      "goal": "geometric-series-ratio-nineteen",
+      "module": "Eureka.GeometricSeriesRatioNineteen"
+    },
+    {
+      "goal": "geometric-series-ratio-seven",
+      "module": "Eureka.GeometricSeriesRatioSeven"
+    },
+    {
+      "goal": "geometric-series-ratio-seventeen",
+      "module": "Eureka.GeometricSeriesRatioSeventeen"
+    },
+    {
+      "goal": "geometric-series-ratio-seventy",
+      "module": "Eureka.GeometricSeriesRatioSeventy"
+    },
+    {
+      "goal": "geometric-series-ratio-seventyeight",
+      "module": "Eureka.GeometricSeriesRatioSeventyeight"
+    },
+    {
+      "goal": "geometric-series-ratio-seventyfive",
+      "module": "Eureka.GeometricSeriesRatioSeventyfive"
+    },
+    {
+      "goal": "geometric-series-ratio-seventyfour",
+      "module": "Eureka.GeometricSeriesRatioSeventyfour"
+    },
+    {
+      "goal": "geometric-series-ratio-seventynine",
+      "module": "Eureka.GeometricSeriesRatioSeventynine"
+    },
+    {
+      "goal": "geometric-series-ratio-seventyone",
+      "module": "Eureka.GeometricSeriesRatioSeventyone"
+    },
+    {
+      "goal": "geometric-series-ratio-seventyseven",
+      "module": "Eureka.GeometricSeriesRatioSeventyseven"
+    },
+    {
+      "goal": "geometric-series-ratio-seventysix",
+      "module": "Eureka.GeometricSeriesRatioSeventysix"
+    },
+    {
+      "goal": "geometric-series-ratio-seventythree",
+      "module": "Eureka.GeometricSeriesRatioSeventythree"
+    },
+    {
+      "goal": "geometric-series-ratio-seventytwo",
+      "module": "Eureka.GeometricSeriesRatioSeventytwo"
+    },
+    {
+      "goal": "geometric-series-ratio-six",
+      "module": "Eureka.GeometricSeriesRatioSix"
+    },
+    {
+      "goal": "geometric-series-ratio-sixteen",
+      "module": "Eureka.GeometricSeriesRatioSixteen"
+    },
+    {
+      "goal": "geometric-series-ratio-sixty",
+      "module": "Eureka.GeometricSeriesRatioSixty"
+    },
+    {
+      "goal": "geometric-series-ratio-sixtyeight",
+      "module": "Eureka.GeometricSeriesRatioSixtyeight"
+    },
+    {
+      "goal": "geometric-series-ratio-sixtyfive",
+      "module": "Eureka.GeometricSeriesRatioSixtyfive"
+    },
+    {
+      "goal": "geometric-series-ratio-sixtyfour",
+      "module": "Eureka.GeometricSeriesRatioSixtyfour"
+    },
+    {
+      "goal": "geometric-series-ratio-sixtynine",
+      "module": "Eureka.GeometricSeriesRatioSixtynine"
+    },
+    {
+      "goal": "geometric-series-ratio-sixtyone",
+      "module": "Eureka.GeometricSeriesRatioSixtyone"
+    },
+    {
+      "goal": "geometric-series-ratio-sixtyseven",
+      "module": "Eureka.GeometricSeriesRatioSixtyseven"
+    },
+    {
+      "goal": "geometric-series-ratio-sixtysix",
+      "module": "Eureka.GeometricSeriesRatioSixtysix"
+    },
+    {
+      "goal": "geometric-series-ratio-sixtythree",
+      "module": "Eureka.GeometricSeriesRatioSixtythree"
+    }
+  ]
+}
