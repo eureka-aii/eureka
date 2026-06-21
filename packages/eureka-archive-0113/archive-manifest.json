@@ -1,0 +1,155 @@
+{
+  "block_id": "eureka-archive-0113",
+  "target_size": 40,
+  "proof_count": 34,
+  "status": "frozen",
+  "source_commit": "4bbe72f99b98bd3eb2dcb7df10937435c79f3909",
+  "validation_commit": null,
+  "pins": {
+    "lean_toolchain": "leanprover/lean4:v4.30.0",
+    "mathlib": "v4.30.0"
+  },
+  "notes": [
+    "ADR-041 proof archive block 0113.",
+    "Whole decomposition trees + standalone proved goals only (invariant A).",
+    "Active goal records remain as archived metadata pointing at this package."
+  ],
+  "goals": [
+    {
+      "goal": "geometric-series-ratio-sixtytwo",
+      "module": "Eureka.GeometricSeriesRatioSixtytwo"
+    },
+    {
+      "goal": "geometric-series-ratio-ten",
+      "module": "Eureka.GeometricSeriesRatioTen"
+    },
+    {
+      "goal": "geometric-series-ratio-thirteen",
+      "module": "Eureka.GeometricSeriesRatioThirteen"
+    },
+    {
+      "goal": "geometric-series-ratio-thirty",
+      "module": "Eureka.GeometricSeriesRatioThirty"
+    },
+    {
+      "goal": "geometric-series-ratio-thirtyeight",
+      "module": "Eureka.GeometricSeriesRatioThirtyeight"
+    },
+    {
+      "goal": "geometric-series-ratio-thirtyfive",
+      "module": "Eureka.GeometricSeriesRatioThirtyfive"
+    },
+    {
+      "goal": "geometric-series-ratio-thirtyfour",
+      "module": "Eureka.GeometricSeriesRatioThirtyfour"
+    },
+    {
+      "goal": "geometric-series-ratio-thirtynine",
+      "module": "Eureka.GeometricSeriesRatioThirtynine"
+    },
+    {
+      "goal": "geometric-series-ratio-thirtyone",
+      "module": "Eureka.GeometricSeriesRatioThirtyone"
+    },
+    {
+      "goal": "geometric-series-ratio-thirtyseven",
+      "module": "Eureka.GeometricSeriesRatioThirtyseven"
+    },
+    {
+      "goal": "geometric-series-ratio-thirtysix",
+      "module": "Eureka.GeometricSeriesRatioThirtysix"
+    },
+    {
+      "goal": "geometric-series-ratio-thirtythree",
+      "module": "Eureka.GeometricSeriesRatioThirtythree"
+    },
+    {
+      "goal": "geometric-series-ratio-thirtytwo",
+      "module": "Eureka.GeometricSeriesRatioThirtytwo"
+    },
+    {
+      "goal": "geometric-series-ratio-three",
+      "module": "Eureka.GeometricSeriesRatioThree"
+    },
+    {
+      "goal": "geometric-series-ratio-twelve",
+      "module": "Eureka.GeometricSeriesRatioTwelve"
+    },
+    {
+      "goal": "geometric-series-ratio-twenty",
+      "module": "Eureka.GeometricSeriesRatioTwenty"
+    },
+    {
+      "goal": "geometric-series-ratio-twentyeight",
+      "module": "Eureka.GeometricSeriesRatioTwentyeight"
+    },
+    {
+      "goal": "geometric-series-ratio-twentyfive",
+      "module": "Eureka.GeometricSeriesRatioTwentyfive"
+    },
+    {
+      "goal": "geometric-series-ratio-twentyfour",
+      "module": "Eureka.GeometricSeriesRatioTwentyfour"
+    },
+    {
+      "goal": "geometric-series-ratio-twentynine",
+      "module": "Eureka.GeometricSeriesRatioTwentynine"
+    },
+    {
+      "goal": "geometric-series-ratio-twentyone",
+      "module": "Eureka.GeometricSeriesRatioTwentyone"
+    },
+    {
+      "goal": "geometric-series-ratio-twentyseven",
+      "module": "Eureka.GeometricSeriesRatioTwentyseven"
+    },
+    {
+      "goal": "geometric-series-ratio-twentysix",
+      "module": "Eureka.GeometricSeriesRatioTwentysix"
+    },
+    {
+      "goal": "geometric-series-ratio-twentythree",
+      "module": "Eureka.GeometricSeriesRatioTwentythree"
+    },
+    {
+      "goal": "geometric-series-ratio-twentytwo",
+      "module": "Eureka.GeometricSeriesRatioTwentytwo"
+    },
+    {
+      "goal": "geometric-series-ratio-two",
+      "module": "Eureka.GeometricSeriesRatioTwo"
+    },
+    {
+      "goal": "gzmod-102-pow-nineteen-sub-pow-three",
+      "module": "Eureka.Gzmod102PowNineteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-102-pow-twenty-sub-pow-four",
+      "module": "Eureka.Gzmod102PowTwentySubPowFour"
+    },
+    {
+      "goal": "gzmod-102-pow-twentyone-sub-pow-five",
+      "module": "Eureka.Gzmod102PowTwentyoneSubPowFive"
+    },
+    {
+      "goal": "gzmod-102-pow-twentytwo-sub-pow-six",
+      "module": "Eureka.Gzmod102PowTwentytwoSubPowSix"
+    },
+    {
+      "goal": "gzmod-105-pow-eighteen-sub-pow-six",
+      "module": "Eureka.Gzmod105PowEighteenSubPowSix"
+    },
+    {
+      "goal": "gzmod-105-pow-fifteen-sub-pow-three",
+      "module": "Eureka.Gzmod105PowFifteenSubPowThree"
+    },
+    {
+      "goal": "gzmod-105-pow-seventeen-sub-pow-five",
+      "module": "Eureka.Gzmod105PowSeventeenSubPowFive"
+    },
+    {
+      "goal": "gzmod-105-pow-sixteen-sub-pow-four",
+      "module": "Eureka.Gzmod105PowSixteenSubPowFour"
+    }
+  ]
+}
